@@ -8,14 +8,14 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-11-28.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-11-29.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-11-25 | [CMS INDUSLAW advises catering firm Focus Prism on investment](https://news.google.com/rss/articles/CBMiYkFVX3lxTE40NzFFaGpTSVVYTFBDV3hZcDV6QnBEczdaUXBtY3dpdFRqY3liNlZvMkFiU1NiRWdWZVRjT2JRbHpVNmdXT0NWUGdfR0dLLWs5RTR3ZkJ6dVdwSGNOcFMzbnl3?oc=5) | Law.asia |
 | 2026-11-25 | [Fox & Mandal advises Asian Games medallist on brand deal](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RcU5MNS03bXdQUElTSjBFbWVZX19nb1F6M3lkX2xsNXgwMU9wa1pJcmZ3d3RBUW5MUldhMFRJdEZGUlZEZEh0M3V5a3FLaEhyRWdVZDZYZFpWQkJBazRv?oc=5) | Law.asia |
 | 2026-11-24 | [Kshama Ravikumar joins Chandhiok to lead Bengaluru office](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GTlVNNDkyR0x6Um91VUhfZS1kdmpENHJuUVFxMjNDLS1lS0w0ekIxVS1WdnNLQ3R1NUJjWFlCRk8xdHAwMTV1OFd2TWZMZkFBMC1idzluUzNsVWxGa2FoUmlPSHpmMGZ6V2c?oc=5) | Law.asia |
-| 2026-11-20 | [Jindal lines up USD1bn for Botswana power plant finance deal](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vd2NmQm8zeExOa2EzbnRFRWU3QTJ4V0pwRmtVWENPdWdhTUxyYlJfSUI1Ylg4NDhBSkt2T1QycTFseFRtanI4azg2aWhJdzh4TXo4eDVDd1VXNUNXaUtv?oc=5) | Law.asia |
+| 2026-11-20 | [Anupriya Awasthi Appointed Assistant Vice President – HR at FINAGG Technologies Private Limited](https://news.google.com/rss/articles/CBMiswFBVV95cUxQa0QwQlJ1akFOdmZ0ZUtWdW5zQjJ6Y015Y0Q0Q3VLcWlTb1RYWHhOd09LVnp3WERHdkR5MEN4blh6TU5USHNTMDQzWEJ2VjFYSmh6Z2pxeFBEQXVkZmRyUl9xOW52a2E5VUlPWVczLUc1aERzWXVmeDNTelVBSklEcUNKdmt2NkE3UjVWWW5QN1dvdjEtMkkwdWQ1d1hpRkUtOHFQMzdMcEJQMUphRDhSejBQTQ?oc=5) | https://hrtoday.in/ |
 | 2026-11-19 | [BW Legal World Unveils Compendium of 325+ Most Influential Women Lawyers in India](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSDlpSFRSWFh2MlJnNWtjcnhOaDJNSHFtZkpiMklqeFBKQkpscDBMTllIYmwxZ2ZGTmFjR0N5S0FPMmg3YUVjTzNxNlZjdmhLUm81VnNiQXo3WTlLall1bjMtaVZwRlV0S3p3a2RmeERRUDU0OXBoVW1od3pKU3JBRDgzNW9jd2xMWjNudHczTlY1R0NiWEw0aXVhUXpnVU44eWh3dEVCVkxtYURVWkQ4TE5yTUhsdmlZdzlHamM1RDdPUQ?oc=5) | BW Legal World |
 | 2026-11-19 | [Ruchi Diwakar joins JSA as real estate partner](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fbV92LU5zYk5sSXpPd29ZU2Z0d1NxWno1RjRTc2VzdWVKM3hmcDhySDdUSk5Bb2dZU3dNbzRsVzN5N0E2cXZ3Y2NIb1dNdnpyMnZJ?oc=5) | Law.asia |
 | 2026-11-12 | [6th Annual Symposium on Pop Culture and International Law: Ownership of a Style - Ghibli-Style Generation and the Limits of Copyright within the Territorial Framework](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTW1DdFowMm9ZMWhTZlpFM0Vqbi13NkZGQnZoYU5WMkF2RnUxckxkRFZvNFFhVnEwYjVEaldJdVllNUVCM1BCM3YtNGlUcUN0M2hkV3Z5X0VCUUJPbkM2eTludzlDQ2twX1I2aHM2WFZCdk1pcWNDNFg4VkNoeFJIM3NHMjAxMnN2b2RrVkZ4RUJKYnhCNzRKMl9VaVVMZ3c1d3RMM19LeXZIRjdYS0NEZlNfblo5SUtfYnNmeE9wa2xMYXlDVWFHbndtWHpnMV9TNkFWQ2VGbUE?oc=5) | Opinio Juris |

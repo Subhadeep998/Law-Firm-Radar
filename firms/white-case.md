@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-11-28.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-11-29.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -30,11 +30,11 @@
 | 2026-11-27 | [White & Case advises Tyro Group on As de Pic’s acquisition](https://news.google.com/rss/articles/CBMimgFBVV95cUxPX0M0MjZwdDdYUzQtSUt3VzBfZUcyaHZRUWRiM3pIREgxQTVWeGRyVkxQZ3o3REJsR3JRTm9NYUZ6em0tdk5Fdm1SUXFuVEFMMktvQ2lYR0gydm9iQUxZR0FWTGFfVkctYTR4Q1NDdjhMNlNVRU11YURDRDVlazlNaG1kZU5mUDNQTm00WVdLUk13SWNtdTQ2S2d3?oc=5) | White & Case LLP |
 | 2026-11-27 | [White & Case advises Amplifon on permanent funding for GN Hearing acquisition through €600 million bond offering and €1.2 billion credit facility](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMVlqSXhJV05TSHVKcTh1RnBMa0FEZ3gydGc5VDFzdVhuNWFmWFJpcVU2eUxDV0ppNGRUeUs0ZTl1V3EwSnc3a090VFUzZDc5NmNKdzFZRHFhaWlfanpXYmdaaTNZbE1ITU0yR1g4ekI2cXpHd3RoM3BqcTIxTFRKbEp6MmE0VUQyQ1lsVlFad09zb05XQjhvdkFyeTBxajRaOGlsS3lBem9DUlpBeGlzOW5QRy1XM0FCTHFTZHVR?oc=5) | White & Case LLP |
 | 2026-11-26 | [White & Case Hires Weil Partners To Boost EU Antitrust](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xeXlLSE5QTXF2NXlYaU9aVEpwTGV6WWI4OVA3Z055TXROa0tvSUw3X3hKS0JvNHk0bGpZTW5BMjJCeEVDZFg4eE9VRXJLaTlRSmQwS1VPNUlGSjU1OGfSAV5BVV95cUxPcXl5S0hOUE1xdjV5WGlPWlRKcExlelliODlQN2dOeU10TmtLb0lMN194SktCbzR5NGxqWU1uQTIyQnhFQ2RYOHhPVUVyS2k5UUpkMEtVTzVJRko1NThn?oc=5) | Law360 |
-| 2026-11-26 | [White & Case advises EIF on two synthetic securitisations, mobilising €1.3 billion for SME finance](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ3YxX0x5ODRhNXpQYUQ4Y2V6cDBRT0tlaGo2QVpCUnphcDFWWElvQUhscGZpcUQzNTdPcHFjbTZJSjFOLWg5dy1Id2szUloxYUFUa1E5eFlERUNvZ0ptYzNMOXdBcEpuX0c3N0pGNVJ2c2puZ25EYnRSVkN1djkzZTMxZnRXZlIzV3ZYd0lJVzdrc19raF9CWFlkUjNNWFVOa1ZWLU9vRXpZTElfcmtfZjJDcFhiOEdvQ2pTSFlEcw?oc=5) | White & Case LLP |
 | 2026-11-26 | [White & Case Adds Former New York Fed Counsel David Sewell To Its Financial Regulatory Team](https://news.google.com/rss/articles/CBMirgFBVV95cUxPOU00TWRQMHBrM3pwVlJYbHplaGdubTVZajl5d1FFZGNwdGxhQkJKQml6U3UzYnEyR2ZIM3JGUGF5ZXF3ZnZTOEZyTE8wOVR3UkpMTUtzZDV0MUdaVjRFN2hrUjF4aEhJdzh3S2JJY1ZmZkdlTVN1d01hMXdXM2JCOGM5dEx3Yml3UmR6OGVsX0dpTk13R282Ym1TeV9qdGcwMjRoYmlLSGJ5RWJEUGc?oc=5) | Pulse 2.0 |
+| 2026-11-26 | [White & Case advises EIF on two synthetic securitisations, mobilising €1.3 billion for SME finance](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ3YxX0x5ODRhNXpQYUQ4Y2V6cDBRT0tlaGo2QVpCUnphcDFWWElvQUhscGZpcUQzNTdPcHFjbTZJSjFOLWg5dy1Id2szUloxYUFUa1E5eFlERUNvZ0ptYzNMOXdBcEpuX0c3N0pGNVJ2c2puZ25EYnRSVkN1djkzZTMxZnRXZlIzV3ZYd0lJVzdrc19raF9CWFlkUjNNWFVOa1ZWLU9vRXpZTElfcmtfZjJDcFhiOEdvQ2pTSFlEcw?oc=5) | White & Case LLP |
 | 2026-11-25 | [White & Case advises founding shareholder on Federation Studios’ conciliation agreement](https://news.google.com/rss/articles/CBMitwFBVV95cUxONF8tMXVlX1dtUWhyN0hwendNTV9BN0V0TWN3Zlo1MnpkU2VaZlkzcWhXdm03RG82el96dG5lRHd5NHB3Tk9rY3FxeERrVkxaaTBsUU1iT0J4bzRtcmQzcnpvcEkyUHZxcy1MSkFOT2hIZkFWWDdHZ3lNZkg1OVREeGwxZDlzSHJJWGF1YTdNSXQzb3NrYVhXUTlvNERtc0lMME83dFdYd3NOclRJSWMzbEtlRWtmeHc?oc=5) | White & Case LLP |
+| 2026-11-25 | [Diane Lamarche](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QWGt2RENVbF9CVVluQ0RJM25BM3VQdjJtbS0xM1VJZ21HcGt4T3gxNzBISjhGQUNkSW5QLS1aRW5Pb2NSS3YwM2NSbGYyWFZlWVNPUU9TbjdyYXc?oc=5) | White & Case LLP |
 | 2026-11-25 | [White & Case advises Hasko on SEK 4.2 billion Nasdaq Stockholm IPO](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQW1NSnd2ZTVZcWcwczlQYUxuUWF6VXpFRjhhY0xuU2JYbGl5NEIwZWszTWFBNGlRS1RyYTFSNlBtVTFpYzIwd2ZuU1ZWRlEyTlFXMDFWVWV3UHVMbDVhaTI5MHRqaHpCTmV2WTNxb0RPUmJ2MUttQ2JJZ1lwNXJ2OFBmYlh3NGFHV0RhZDZib3h2cmtEV3o5OGl1di0zdXFyZkpSMjZVX2I?oc=5) | White & Case LLP |
-| 2026-11-25 | [Diligent \| Corporate Governance in Europe 2026](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWjdIZEc4MmdFYWdaWW9lLXFNalkyTWR5azFHVW92cUtyWEdaQVhQWDBjT2QzWFItWFRfb2xrX2o5MGR6TmUyc0VpdzRaMUJncTVWYmg0OXE1dDZZQ0VYanJhMGN4SzdFZG4zV3FjakZrSklkTS1MaGJudmd0MFh5MHdENjFWdEswTkNCRl9CcHh1UQ?oc=5) | White & Case LLP |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
