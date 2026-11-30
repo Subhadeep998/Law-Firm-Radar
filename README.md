@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/Subhadeep998/Law-Firm-Radar/actions/workflows/daily.yml"><img src="https://img.shields.io/github/actions/workflow/status/Subhadeep998/Law-Firm-Radar/daily.yml?style=flat-square&label=daily%20news&labelColor=0D0F12" alt="Daily news"></a>
   <img src="https://img.shields.io/badge/firms-30-F2463A?style=flat-square&labelColor=0D0F12" alt="30 firms">
-  <img src="https://img.shields.io/badge/updated-29 Nov 2026-00CCBB?style=flat-square&labelColor=0D0F12" alt="Last updated">
+  <img src="https://img.shields.io/badge/updated-30 Nov 2026-00CCBB?style=flat-square&labelColor=0D0F12" alt="Last updated">
   <a href="https://github.com/Subhadeep998/Law-Firm-Radar/stargazers"><img src="https://img.shields.io/github/stars/Subhadeep998/Law-Firm-Radar?style=flat-square&color=E6B85C&labelColor=0D0F12" alt="Stars"></a>
 </p>
 
@@ -28,16 +28,16 @@
 
 | Date | Firm | Headline |
 |:--|:--|:--|
-| 2026-11-29 | [**Kirkland & Ellis**](firms/kirkland-ellis.md) | [AI disruption puts private equity’s law firm deals on hold](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMHF6a2Rrb3NUcERQcThTZUN1TmNpV0VxLS1Bd3J3NDhHQS1iUFNLVXBObUNnck5WY2xrTUVEc05HVVpMUW5jRTVTbjVyb05VWWV5TDBoXy1ZSVdtTTdNa21MdUJSWnVGWWt4d1FDUF9WNUwwZjVUYXExcW9lWW1SUWw0YVZCMHcxSGFGN2NtdDk1N2hMTVhIbXBzcml5WDVqS2Z2U2VzSXM1UjRkNzFkTldEMHAzS1gtMU44aDJlX24?oc=5) |
-| 2026-11-29 | [**Skadden**](firms/skadden.md) | [Daily Briefing: Weil Gotshal Bankruptcy Chief Takes Team to Skadden](https://news.google.com/rss/articles/CBMirwFBVV95cUxPOHRQRXg1UFI5N3ZsN2FBLTh3V01zZWZxMHBfaVU5c2tFV19qU1VrNHR6LVBrWFBjekYxdjUyQkstNFlpcHhJQ2tVdUtvQUw1OVVuZHNYb2RZRGdkTmY2QlF1elBtMnJCSkNtckNmTXFWWVVRQzZHMWd3elB4Y3RyUEd5WERnRkNUTWs1LWFrcTFOaGJSemVGUnBhbWpQZjdIZW5YNUdEb0ZKb1VOQzFv?oc=5) |
-| 2026-11-29 | [**Sullivan & Cromwell**](firms/sullivan-cromwell.md) | [Limit orders only and next-day trade dates: the rules investors and companies face when US stocks trade overnight](https://news.google.com/rss/articles/CBMijwFBVV95cUxQLUlLRnNfZWxzOWtJeGU3MGFLNUNEa09EOG03ZExsZG9KS3BhaE84Q2J2SkpFYTBHNkR0Mml6elBJQ3hjY1N6MHUxeWdNZGlFc0VRT0dsMGRDSzd3aVZxRzZMZDkwZFEwYmZ6ejRUdFF2Wlk0ZlV0anpBOV9mNkNSSS1DbjFFOEc3YS1UZUU3VQ?oc=5) |
+| 2026-11-29 | [**Kirkland & Ellis**](firms/kirkland-ellis.md) | [Kirkland & Ellis faces investor backlash over private equity deals](https://news.google.com/rss/articles/CBMihgFBVV95cUxPcmdWcnBROUdiX3REMl9vQ0EwRTFFa2RPNTNvalBQTkMxUnR1anZ3UTRmMVk3Qk9OQzMyVy1wT05TZjdRMXgtSzJHbjc3cFVhRlVkTndSTTNnX1pGRXdoRlFNOWR3N05yOHBkMVRfc1VLNF9zRG05a1I1WEFQU0J2czd4UDFBQQ?oc=5) |
+| 2026-11-29 | [**Clifford Chance**](firms/clifford-chance.md) | [Clifford Chance advises Actis on its first renewable energy investment in Poland](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM29QS0F0a09LYlp0MnBvY0hiN3BnaVlMU0cyb3ZDQmxxTWxOS0tYU1VSMUt1OXI2MloxV1dBY29GQWJKTGh2dHlON190NXZtbkFtcmkzR3NQTGZsekI1Y1M0NloxakRMd2sxTUJtMHI5a19HZmZsTFA4T2hPUEY4MXNfeXZwMk5DWFpHUDNvZzVCVWFTd0t2ZkRmSm1wWmhPY29kb1o5U2U?oc=5) |
+| 2026-11-29 | [**Linklaters**](firms/linklaters.md) | [Linklaters advises on Big Caring Group’s MYR 2.03bn IPO in Malaysia](https://news.google.com/rss/articles/CBMilgFBVV95cUxNbVZPZ2NRU2hCOUVsQnpXb1FMQmw5UmVySHFuRWh3QmlfR0FTSnBlTnBEQXVPdDB1NEhoNVBOYUNRdUdQck9Vc1ZGNS1jT0pxUGdNcEVTZURaTTlhYm83MDc3ejBQakF5Z21Wbjh2djNrS2JRWHo2N01EeGdzeVB0VlQ5d083MkQtM0c1MmxEbW5Ucmxaa0E?oc=5) |
+| 2026-11-29 | [**Bird & Bird**](firms/bird-bird.md) | [What Is the Opposition Period for Trademarks in Germany: A Founder's Deadline Plan](https://news.google.com/rss/articles/CBMinAFBVV95cUxOY0ZfXzMza21jX2JvNGdoUHh2SXB0ODVZT1hTdU5vRkV0V1EtWUZQOUc0ZDdOX0F5RXR5dXpUU0pyWERFX2ZCZnJiQi1yWmF5MnFYWmN4YTlhUTFLQ2lpakVpNHlMLVBuMXlrNE5wc3JncE1MX0w5QmlDSEpjVG5rSXJSZEY5LVdTZXZHdFFGNWtKZEhvTklmRWEyQmU?oc=5) |
 | 2026-11-29 | [**Cyril Amarchand Mangaldas**](firms/cyril-amarchand-mangaldas.md) | [Tata Trusts vs. Tata Sons: Thirteen Senior Advocates, four law firms battle it out in Bombay High Court](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd092VlZfZjAwdnB6Y19oUzJVanlaZFRsWGkxd2tLSUN5VW5YOHBReFIyeTBwUXB5cGRDTUNNS3J3bTRFTlhobFN1UUsxa0ZPZXprcnFUaUNMQUZQQkJHRzJHejl2eTVLWGNRbExOZ2NHSFdvMlBGM2lCM043cWx6ZXRaQnRYYjZLMU01ZVAwWUxFM3psZHpmTmhaUWg1a3ptV0tLVzRfenltdjRZS1NOSzhoLUJ6clhVWHNmTF9RVkdfeWtYSUIxM0hqYjJ0NXg1WFHSAd8BQVVfeXFMTzVwWDl4T013V19xakFPYTk2czFmRzFydWNqM2Q4VlUwbkduRjhfSWdyRE82VXFBYWQyX2NTc3Z4QVptRDFvUUJJQjVtQi1UYmo3X2JHZ2RMXy1BZXpienZIY3psZklybUJ3M1hiY0ZEVWVPNHRZLTR1Sm5Vc2hzdWpmZXRxekZOd2hxWE5kYk5TV0g3SFpLRDFXcm9vR2FvVFJqUlBhRlNjcElFRURMcVJYbHBMbnR6N3BMc2RfYTNmRFdPb1VDc2RYN1d6bU9PTXVuUHZwU3FVLWMxYVB1MA?oc=5) |
 | 2026-11-28 | [**Latham & Watkins**](firms/latham-watkins.md) | [Latham & Watkins Recruits Freshfields Partner Marvin Knapp For Its Hamburg Restructuring Practice](https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWlUX2Z6QzlfZEpaWHUxcnU0a1FfQ28yU05HajhNT3Jrcm04S1hCT194elNKcDhSUnRVcTlneHRDYUE2Mnh2cU5iVEdhc0dTMEU0ejRnTWE3amItYWRwLUlFR3ZiNGQwb1BEaDBYSjM4ZDgwSmQybC1Ib3BCcmZfeHA2ZHBXYW91VzY4bHJqU2hxUnAySVd1Z194OV9XTElvdzRwaUZBZFp0cWxxczFOb1M4enN4Zw?oc=5) |
+| 2026-11-28 | [**Sullivan & Cromwell**](firms/sullivan-cromwell.md) | [New to The Street Show #782 Premieres Tonight on Bloomberg Television with Sullivan & Cromwell's Frank Aquila, Stewards, Robo.ai and Roadzen](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVUpaS2E2Mk1HRE1Kc3N1NGhGM2w1N2VWY2NYMm1RWTFVSV9pV2FYcF95MjNaMEFLeG9RazJ6NFdPRUJfWUdBNG1vTDFlbFJvS3ZLaEx6QjdYV2FIT3doMGQ1VGl1LVY4Y0hRZGdHb1d5Mm8yQWlZUG1scE43aTVpYXpvZnFKaGtrYk5NcWlZN2h6dEVmbVBEempuX1Q0ams?oc=5) |
 | 2026-11-28 | [**Freshfields**](firms/freshfields.md) | [Latham & Watkins Recruits Freshfields Partner Marvin Knapp For Its Hamburg Restructuring Practice](https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWlUX2Z6QzlfZEpaWHUxcnU0a1FfQ28yU05HajhNT3Jrcm04S1hCT194elNKcDhSUnRVcTlneHRDYUE2Mnh2cU5iVEdhc0dTMEU0ejRnTWE3amItYWRwLUlFR3ZiNGQwb1BEaDBYSjM4ZDgwSmQybC1Ib3BCcmZfeHA2ZHBXYW91VzY4bHJqU2hxUnAySVd1Z194OV9XTElvdzRwaUZBZFp0cWxxczFOb1M4enN4Zw?oc=5) |
-| 2026-11-28 | [**Shardul Amarchand Mangaldas & Co.**](firms/shardul-amarchand-mangaldas-co.md) | [SAM Advises on ₹354.95 Crore Sale of Diamond Plaza Mall, Kolkata \| SCC Times](https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlNscVpReGR6NmNodWJFU2s3ejRNMFJFbkRBUGVoSWxpQ05HRlNZUXRONjdDMkpoZ0Y0SUFfZU9XeHBvaUxua3pLYlZEVmczOWEyaTQ5bmd2TWJYS0l5eUF6TDFTNkcyaVFGZG1sMF9uMENWX2t4YU44UlcxRnFlY3RNd3ZmRTRYU2tlTlczckZwOXpkcDJuUF84VHNia1JIaWp3YzlUZWVlUHpFWWItVDg0Y3JFc2VpZXoydnZXZ2RxN0pLU1JKdkFIUTJMNUU?oc=5) |
+| 2026-11-28 | [**Shardul Amarchand Mangaldas & Co.**](firms/shardul-amarchand-mangaldas-co.md) | [Cyril Amarchand Mangaldas advises the Placement Agents on the INR 2500 Crore QIP by Urban Company Ltd.](https://news.google.com/rss/articles/CBMixgFBVV95cUxNUl9TNXBHclIxdE96RFhYd0hXazdQaFp0UjZDbGNhQ2pPeFlOelZ4REFxRG9jaWFvUzFHa1FZM0tVV3pUR252aHBtb2VLclA1V1AxV0RmSElCVl9vbTBJRWhDXzlHRjVWdDczbnlpVzVaZU83eWZYcU5wZ3pyZmJLWUJpM1dFTVlKSW5XRWhTb3VTaUZiM3lSWUI1SkZ3QTJmbVA4UURyM1dCQS1RcmtUWUIxbHY5WkZPdDh0X1hqd1dtUDJJUHc?oc=5) |
 | 2026-11-28 | [**Trilegal**](firms/trilegal.md) | [Trilegal Advised Meganet Technologies Global On INR 7,400 million Proposed IPO](https://news.google.com/rss/articles/CBMitAFBVV95cUxOdGIxYVM2MXpXa1hkXzRNX1ZBcDE5cHRGVjRndFVjYmpYX2ZKcjM2eHhJS2dCZldQdzdIemEyTTNwbUdkZ3RJSFNTSUlwb1hYd19Kd1J5SnNsSlVUQ0lfNW42eXJpam1hbzdyVDFCQ2ZlY2dsc3Q4RlBYZ1hFYXhjRGd0NWx6MzdyNE5WM19qZ2hkcDUtZ0FsSjZlTkRNQnltcHgyMWJsYUZ4SDl5Ri1vbWIydljSAboBQVVfeXFMTThQLV9ZYlg1NjQtdmdzUkIyMW85bXg2bUFxZncybHpRR0hnTGVLT2g1eS1OaTN2Mi1ETXlhU2k3R0RVZE5xdWZWU0JwNlhyWG1US0tSXzA4WFpnRks1dEZvcUc0UjR2TWlGRFNXNkhwSjltUkkyOTdCa0ZoczNueVh3dS1pTjMwV21mckYtc2RXNlcyMU1QSkI2SkRHOG9sVmhlakN3eUtjTS1xLXZrZXh1cjdONFNabl9n?oc=5) |
-| 2026-11-28 | [**IndusLaw**](firms/induslaw.md) | [CMS INDUSLAW advises Modine Manufacturing Company on USD 1 billion global transaction with Gentherm](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMzVoR3haM2hUV0lPX1cwNTU0dGh1WkZKcEpVXzhVU0pCNWxXNDRGWG8ybWlCMkFmMTRPMTlpN2kweE9rdXQzckE0bjVraGZXN2JNeHA4aV80Z1B4a3drRnZfR1ZROGhpQzhUTkYyemNrUUJzTHJTNzF5YlU0WS15WnZGSWNhUDM5WTFDM2hKN2swUkVObDV4X3Q0bXZpakZCT081N3FfeHFZcVNhU2RrajJkZGNpVVpWZzFpUnllakM5a292aHlwcGllLVdJWE41cWFrNVd6OV8yaDg?oc=5) |
-| 2026-11-27 | [**Sidley Austin**](firms/sidley-austin.md) | [Trading Places: Sidley’s Weil raid, EdenTree’s new boss](https://news.google.com/rss/articles/CBMirwFBVV95cUxPanEtYzhpaGtFRjlGQWhpX0pJR1RNYXBYUkZlNFRWa0Jwa0dCN2syUE9JcVhRc1FUU2xOdVJTdzVJSl9Sdk9PS2VtTVp0Zk92ODFKUloyY2U5c1FuQ3VISjNLM1dkWlctMndiT1lFdGtpUTVjaUtoRl9DT0hfYzRKU2hEUHR4dlNKTXhybTl1WUdxVGpGaXRYb2kxdGxLd2czOGZBaXhvN05za1QtZWtn?oc=5) |
 
 <p align="right"><a href="NEWS.md"><b>Full daily digest →</b></a></p>
 
@@ -62,11 +62,11 @@
 |:--|:--|:--|--:|
 | [**Kirkland & Ellis**](https://www.kirkland.com) | Corporate, private equity | [Open →](firms/kirkland-ellis.md) | 10 |
 | [**Latham & Watkins**](https://www.lw.com) | Corporate, litigation | [Open →](firms/latham-watkins.md) | 10 |
-| [**Skadden**](https://www.skadden.com) | M&A, securities | [Open →](firms/skadden.md) | 10 |
+| [**Skadden**](https://www.skadden.com) | M&A, securities | [Open →](firms/skadden.md) | 9 |
 | [**Cravath, Swaine & Moore**](https://www.cravath.com) | Corporate law, litigation | [Open →](firms/cravath-swaine-moore.md) | 10 |
-| [**Sullivan & Cromwell**](https://www.sullcrom.com) | Corporate, financial regulation | [Open →](firms/sullivan-cromwell.md) | 10 |
-| [**Gibson, Dunn & Crutcher**](https://www.gibsondunn.com) | Litigation, corporate law | [Open →](firms/gibson-dunn-crutcher.md) | 9 |
-| [**Sidley Austin**](https://www.sidley.com) | Healthcare, regulatory, corporate | [Open →](firms/sidley-austin.md) | 9 |
+| [**Sullivan & Cromwell**](https://www.sullcrom.com) | Corporate, financial regulation | [Open →](firms/sullivan-cromwell.md) | 7 |
+| [**Gibson, Dunn & Crutcher**](https://www.gibsondunn.com) | Litigation, corporate law | [Open →](firms/gibson-dunn-crutcher.md) | 10 |
+| [**Sidley Austin**](https://www.sidley.com) | Healthcare, regulatory, corporate | [Open →](firms/sidley-austin.md) | 10 |
 | [**White & Case**](https://www.whitecase.com) | International transactions | [Open →](firms/white-case.md) | 10 |
 | [**Ropes & Gray**](https://www.ropesgray.com) | Life sciences, private equity | [Open →](firms/ropes-gray.md) | 10 |
 | [**Cooley**](https://www.cooley.com) | Technology, venture capital | [Open →](firms/cooley.md) | 10 |
@@ -92,7 +92,7 @@
 |:--|:--|:--|--:|
 | [**Cyril Amarchand Mangaldas**](https://www.cyrilshroff.com) | Corporate, regulatory law | [Open →](firms/cyril-amarchand-mangaldas.md) | 10 |
 | [**Shardul Amarchand Mangaldas & Co.**](https://www.amsshardul.com) | Corporate, disputes | [Open →](firms/shardul-amarchand-mangaldas-co.md) | 10 |
-| [**AZB & Partners**](https://www.azbpartners.com) | M&A, competition, regulatory | [Open →](firms/azb-partners.md) | 9 |
+| [**AZB & Partners**](https://www.azbpartners.com) | M&A, competition, regulatory | [Open →](firms/azb-partners.md) | 8 |
 | [**Khaitan & Co**](https://www.khaitanco.com) | Corporate, commercial law | [Open →](firms/khaitan-co.md) | 10 |
 | [**Trilegal**](https://trilegal.com) | Corporate, technology law | [Open →](firms/trilegal.md) | 7 |
 | [**JSA Advocates & Solicitors**](https://www.jsalaw.com) | Corporate, regulatory law | [Open →](firms/jsa-advocates-solicitors.md) | — |
