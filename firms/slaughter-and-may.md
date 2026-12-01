@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-11-30.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-01.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,16 +25,16 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-01 | [Explained: Why Bradford's school halal meat policy is back in the spotlight](https://news.google.com/rss/articles/CBMiowFBVV95cUxPbTRmYS1sRkpOenp4TTdja1lCODQ5OUd2MklYcHVsaGNQYXFqRmxqNUtmc3dPa21wYk1fTk9kYURJTlN6ZnNVTURMeGR1Y0N0cXd0Vi1wMGROYUh6MDlGbHhSOHRNNFhWRGNPRTRVcUg2bzBfNDVDRlYwZ2FCWjJjdVNpeFpFenIzT3RWeG5kM1NMRU1kY25qLVVQQnB4dzhyM2lF?oc=5) | Telegraph and Argus |
 | 2026-11-30 | [Magic Circle Law Firms: The Five Firms, Their Pay and the Silver Circle in 2026](https://news.google.com/rss/articles/CBMiW0FVX3lxTE15SHJyMlJzYWpZZHU1clBVaHhWQm9KRWdxVFh2XzF2cjVINFpqa2phdVNHZWxCX1dCd1JSdURKQ0wwNDdwNC02ajk5OHVsZkJTcjNUYTl3OWJud0k?oc=5) | Legal Desire |
 | 2026-11-30 | [Social Mobility Index 2026 led by law and professional services firms](https://news.google.com/rss/articles/CBMibkFVX3lxTE5wbkNlQmZudGY0S2xCWV8zT3J2dFRtRmhQUWhGVklNWDlmeEs4MVllRE1LdlYxZVVHRzluTk9wdlo5SXhOc2xtTms3eVl2MlVMUjl6Ql9DY2tzZzRqZlpTelplVkltX3dLR3NMY3Zn?oc=5) | Personnel Today |
 | 2026-11-30 | [Guernsey law firms climb rankings of advisers to UK-listed companies](https://news.google.com/rss/articles/CBMitAFBVV95cUxONllndEl1eEM0NTJVMW1LcEJ2NF9acnctcDE2YWhKTHQyVEEwVC1wd0oyV1RMR3ZmVXBrMUFVX0EzM3RYQy1vWGhTbm5WcXJVLWlna3UxeVVrcG1OOVhoYjg1RUExdzh3NVhZTUJWV2p3M1V6c2d1bEhFZGJPeHJwZ0lFaF80X3lUUmhfd1pPSGxEUndKYXZXcmFvWldyNmJPU2UzUThGdVI0UEM3WkF1RVZQRkg?oc=5) | Bailiwick Express |
 | 2026-11-30 | [Carey Olsen Climbs to Joint Third in LSE Rankings](https://news.google.com/rss/articles/CBMiigFBVV95cUxQT1FuUkZZeUd5YUh1T0ZIV0tTNXlza1QtcWt6S3BYbEIzT19PRkxZT0NTTEtreG1Yeld2QjZmNUhoVnpzMlVLZlhrMmw5UnJORmMtaGFiVUhJYVR2eEpfQTNaOTQ0d2wzRWRxTjFnT19oSjRXR1RNbndyTmJHR3JxRXRmTkhFNjZoY2c?oc=5) | Wisevoter |
+| 2026-11-27 | [Cyber risk and resilience management: FCA, PRA and Bank of England consult on new guidance (via Passle)](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdVQteVJjbWxhNUhMeHFyQ0JJaHZ2bkE3azYtV3RsMlNTdzVQWEdjc0lCclZXWW44WHNDcm9ld0NLQVRhaW9YU3JQeDFNN2doT1QwNEFsYjBEcWludkFPb3dvSVBhNUFqWmU3a3RYTEFhQkNRaEFsbFM3ZzA3Tkstc0l4bmtxZmY1QXdrRVRMbFc4cFN4LVVuTmE3UldfX3hUZ2pxVEswSm1SLTNqVzBSZHdReFZVVTN6NW85ME5XVGFSVHdvcFpR?oc=5) | Slaughter and May |
 | 2026-11-27 | [Agentic AI in the spotlight as pressure grows for new UK AI laws (via Passle)](https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjEwN29INkZYT3NzYjVaWXhhaHpGYXBqSXNCRlFrSkIya01ZdV9lei10Sm01eW52ZE1rQjhvRkVyVjBHV3dWTFNUdmJGY2V2SnZpYXFUZ2o1UlVYNlp2eWVjTGVRelZ0WDRHVmY1T1lBUm5zMGQ4b0I4T2FZeERvSkJzLTZ5QUpnbnJIUnJNaGliNFRMYXVMVnc2aHlXN1RuNS1FNGFWOUFJRmQtTjk2ZV9TWQ?oc=5) | Slaughter and May |
-| 2026-11-27 | [One in ten organisations have no GDPR data protection training in place, research finds](https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXhOQ2NJd3QxRmhGcm8yNnF1TVk1V3RLTFJtX1A0WWJSUzY1VUQxUFl0UTJSejVLVWltMzczZGZoR3daaDVkek9CQXhCd29KNGFpblpGZDdzekRKaTJidEFnZTJQeDk3cWIyNktLVTN2TmdBOW9tMmNLNnRWLUdWYm0tNXUxT2VMeHhZNkVUSmNpWnI3ckY4OFhQMXhWaXRmMi12NUpyQmZlZTJO?oc=5) | HR News |
 | 2026-11-26 | [Ashurst Perkins Coie heavyweight Bagshaw heads to King & Spalding](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc0RTWXJZUExzMGsxYVRfbkppS3RQTVpSa09MYlI3ODhRVjRLby1VYlo3N3JFYzlDNE8zQzNuaU5PQVpBWkxETVVqam1YZWZEY3dPb0VOektWcU81czZPWkVlLVM3Z1BWRFNqT1NHOURSOTFiU2JweF9rbEttNTRWRHgxcDRMVTFUUmxrVVVWLVc2dFRnZ1VMYkRhXzZWS09KZlZCTmIwLVhWdw?oc=5) | Financial News London |
 | 2026-11-25 | [🗽 Why Anthropic’s New York IPO helped UK law firms (at least for now)](https://news.google.com/rss/articles/CBMif0FVX3lxTE5GTWZOMTlCZ2k1TmFheHp1UkltRUFRdy1KWDU2eS1ycDNNdDBBS0xJVVNXVllwSmhKWExGeF8wNGxlUzFzYjctUEp6b00xR0JNWkxBSmV5TTQweng1THdnWFpGMVdFWHFZM1Uzdk5HR1ZZMENlTnBxRTkxMzJWaFk?oc=5) | LittleLaw |
-| 2026-11-24 | [More details emerge in dispute between Labour MP and xAI over Grok deepfakes (via Passle)](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRncwMXV1c1o2amM0bmR4M1lFMDA1eG5aUnhFaE53dzhFTll6cWNBc0htSi1IdjFiWnViVTRYRl9mNlkzaDBudmJNVXB4dlZaWDBSVnNEaEgxanV0ZU1fZ2twY2Y1ZmlGTHFCRDQ1Z0NIWjA0Si1aWUlRdG1RNU1sYVdmdHRMdERmMjF2MS1WZjcwaExlajd4cC15SjJkVFo5WVZYNTdrQlkwRTRVaFVDRUUxM2hUcDNyRE5qaDhuN3M2LUU?oc=5) | Slaughter and May |
-| 2026-11-24 | [Wendy Law](https://news.google.com/rss/articles/CBMidEFVX3lxTFBwNWNWU2RCUnJ0Z3dySkZVRWNkX1d4QTRpRU9tSm1kOThQT3JJUEZoMlZNMWFmaVBhbndaWUotNEE5LUpYOTdaTDdfOWttNjJ5aDJCZ2pvd3ZVVjA0WFllOGJCVHFxWmZsXzNob2FrcnVqWTJm?oc=5) | Prestige Online - Singapore |
+| 2026-11-25 | [Gemma Chan Net Worth](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVktnNXEzYkxyc3BCYzRzMV9LTnNSdmF1X1lkVkVoQVlkYWl3OVBtUVZyNjZYd3o5MVAyZ2Z4dG5jcXJtZ0tVYWpnSmtDVm9fUHVIaUcyYXBQSm9uaE5SWV9FVW1sR2wzTjVUU0hmaVE2MFBYLU5iQjdNV09WV3hFV2pBSWtnQXNNOGc?oc=5) | Celebrity Net Worth |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

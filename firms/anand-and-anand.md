@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-11-30.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-01.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,14 +25,15 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-01 | [Foreign sanctions and pretrial enforcement in India](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FVTl4WDJpVV9VMEs5b1kwS2I1LUxhbDMtd0FkYmRFdmZBazhjRWZiazh0Mk9VYklwYWpURmRtZlZiN29qVFpmRnVkLU9IY2tKcU5MRm9mOUI1R0Y3ZkhJQ2lB?oc=5) | Law.asia |
+| 2026-12-01 | [India enhances foreign investment framework](https://news.google.com/rss/articles/CBMibkFVX3lxTE9EZGlkZzZMcUhvczJYb2ZjN1llVWRlNWFfS2lScmtPdC1CT0xjaVVveV93UEs5ZWY2QTlfM3ZtZENPYmUyZGhLNWNaYmFfNnFiTUttVE5aa2IzMmptcWFkQXphR25seTNncTlNUTF3?oc=5) | Law.asia |
+| 2026-12-01 | [JCM manual puts energy projects on timetable](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpbWoyc09pMW9vOWU1TS1uOHhqcXZIMDRFaHVtOUxIcXhIeUhMcUNnVkMybUxlZEVjVXNxYVZ0RUI1Y1BSd1I5WTdSdVFoOVlTaDRvTnd2b3F6TE5jbl9IYjhybw?oc=5) | Law.asia |
+| 2026-12-01 | [Aegis Logistics raises USD375m via QIP, secures Tristar deal](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QWjl6VlRZdHRPaXBRUTdUTElra25UTC1RRW5uYUYwUUZ5RjRMX3hTYzVGallvYTFuNS1SYlcxaFItY0wtZ1JBVUNqVzBsaFV6N09fcG5IU0lZQk91TGEwX3RGWQ?oc=5) | Law.asia |
+| 2026-12-01 | [India-Japan alliance drives EAAS adoption](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xaEEyX09yTzZyTl9qTS04dHRGYUxDbWlhNWlIUVpXZ1VoNkdIVW4zWWRIZGlXdGV6QjZ2ZHIwd2xPYXJwU0lOTmp5MDJVeFVsbjJxRUJJak1PYkJYdWUyZlFWZ2FKdzA?oc=5) | Law.asia |
 | 2026-11-30 | [Inttl Advocare’s Hemant Singh gets INTA President’s Award](https://news.google.com/rss/articles/CBMiYkFVX3lxTE93MkpfTkFBQVZmSjhlSERXVUw0Y015OVZYLXFwR0t6emcwZGRwbWxYamJHZnViZnRiZDJoLTJSNU0wZ3V1ZEJyX0VEWGdyNDVaQWVjRkx3ejR5bWtWVHNaMFNn?oc=5) | Law.asia |
 | 2026-11-30 | [Anupriya Awasthi Appointed Assistant Vice President – HR at FINAGG Technologies Private Limited](https://news.google.com/rss/articles/CBMiswFBVV95cUxQa0QwQlJ1akFOdmZ0ZUtWdW5zQjJ6Y015Y0Q0Q3VLcWlTb1RYWHhOd09LVnp3WERHdkR5MEN4blh6TU5USHNTMDQzWEJ2VjFYSmh6Z2pxeFBEQXVkZmRyUl9xOW52a2E5VUlPWVczLUc1aERzWXVmeDNTelVBSklEcUNKdmt2NkE3UjVWWW5QN1dvdjEtMkkwdWQ1d1hpRkUtOHFQMzdMcEJQMUphRDhSejBQTQ?oc=5) | https://hrtoday.in/ |
-| 2026-11-26 | [Limits of GST First Appellate Authority: Binding Precedents, Remand and Additional Evidence](https://news.google.com/rss/articles/CBMivwFBVV95cUxOU2I3Q01fWXlyOW0tMDJEb3pDMThjN2FrR0k1NE1qc2hLQnhjNTdsMlIwbmdfVHFkbVhZemViS01LX1JabzhPRURQcVpwUzNHX0RkSWlhTkl2SHlrZmloUWlkN3hBb0hzdHRZYUZkalljallXenVBdkJQYk9sbDBNZFlLQ3ZfSURHczlGRWtwUW44QUhXU3hLc1l3cjhrZDNfRzBkTG5lQWxQTGhqMnc5dEJZT1hXbWhHSnh3bkFCMA?oc=5) | TaxGuru |
 | 2026-11-25 | [CMS INDUSLAW advises catering firm Focus Prism on investment](https://news.google.com/rss/articles/CBMiYkFVX3lxTE40NzFFaGpTSVVYTFBDV3hZcDV6QnBEczdaUXBtY3dpdFRqY3liNlZvMkFiU1NiRWdWZVRjT2JRbHpVNmdXT0NWUGdfR0dLLWs5RTR3ZkJ6dVdwSGNOcFMzbnl3?oc=5) | Law.asia |
 | 2026-11-25 | [Fox & Mandal advises Asian Games medallist on brand deal](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RcU5MNS03bXdQUElTSjBFbWVZX19nb1F6M3lkX2xsNXgwMU9wa1pJcmZ3d3RBUW5MUldhMFRJdEZGUlZEZEh0M3V5a3FLaEhyRWdVZDZYZFpWQkJBazRv?oc=5) | Law.asia |
-| 2026-11-24 | [Kshama Ravikumar joins Chandhiok to lead Bengaluru office](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GTlVNNDkyR0x6Um91VUhfZS1kdmpENHJuUVFxMjNDLS1lS0w0ekIxVS1WdnNLQ3R1NUJjWFlCRk8xdHAwMTV1OFd2TWZMZkFBMC1idzluUzNsVWxGa2FoUmlPSHpmMGZ6V2c?oc=5) | Law.asia |
-| 2026-11-24 | [Mumbai court denies bail plea in forex fraud case](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TNHJ2T1pTVFUwNGRKaWctYjQ5WE5EeXhueEl2ZFQ2Wl90OVBwYWtuY2l4RUprcUxpdFBVWUV3WEVBa2JrY3lzLXhBY19XMGliRm54M0YtMWxvcEoxbl9neGF4Z28tQQ?oc=5) | Law.asia |
-| 2026-11-24 | [Cryptic Appellate Orders Cannot Stand: GSTAT Kolkata Enforces Reasoned Decisions Under Section 107(12)](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWDd0TDJmWll1THlVM3lDTV9CVWtMcXVKZXRmSVFJOHZVZHJaTS1BZWFKQjhobFprb250d1BydFpTb05CX3ZCVzlWaHBkZXpQVW9DLU9RRDZ1Q0hFbzBhY0FXV1RrQXQtcnVXZkFuRGtZNVRLcW9fbG1oaVhTdTdZbUpuOHhFekFIcExaaDlIU3NfNW1wWklhdTlvV2tpcmQyNkc0T1paeEFhc1BWZGNpVHRNSVFpUGNMcndKMlVrU0h2ZFN5blRYZGJNNHVqNlF0aUVCRFgzUnZXQUpSWkVxSGZB?oc=5) | CAclubindia |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
