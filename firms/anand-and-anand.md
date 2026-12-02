@@ -8,16 +8,16 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-01.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-02.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-02 | [AnantLaw hires disputes partner to lead new Indore office](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjeDhBR3p3cGJTM3VhV3hkdncta3c3RENJVDYycVRJSjM5aDZranpYYWxWb2RPU3Z5a1VWY0dRYklRdUVKczVXSS1NU3NUdzNMckU0MWNMWDBvWE1pMkE?oc=5) | Law.asia |
+| 2026-12-01 | [Aegis Logistics raises USD375m via QIP, secures Tristar deal](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QWjl6VlRZdHRPaXBRUTdUTElra25UTC1RRW5uYUYwUUZ5RjRMX3hTYzVGallvYTFuNS1SYlcxaFItY0wtZ1JBVUNqVzBsaFV6N09fcG5IU0lZQk91TGEwX3RGWQ?oc=5) | Law.asia |
 | 2026-11-30 | [Inttl Advocare’s Hemant Singh gets INTA President’s Award](https://news.google.com/rss/articles/CBMiYkFVX3lxTE93MkpfTkFBQVZmSjhlSERXVUw0Y015OVZYLXFwR0t6emcwZGRwbWxYamJHZnViZnRiZDJoLTJSNU0wZ3V1ZEJyX0VEWGdyNDVaQWVjRkx3ejR5bWtWVHNaMFNn?oc=5) | Law.asia |
-| 2026-11-25 | [CMS INDUSLAW advises catering firm Focus Prism on investment](https://news.google.com/rss/articles/CBMiYkFVX3lxTE40NzFFaGpTSVVYTFBDV3hZcDV6QnBEczdaUXBtY3dpdFRqY3liNlZvMkFiU1NiRWdWZVRjT2JRbHpVNmdXT0NWUGdfR0dLLWs5RTR3ZkJ6dVdwSGNOcFMzbnl3?oc=5) | Law.asia |
 | 2026-11-25 | [Fox & Mandal advises Asian Games medallist on brand deal](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RcU5MNS03bXdQUElTSjBFbWVZX19nb1F6M3lkX2xsNXgwMU9wa1pJcmZ3d3RBUW5MUldhMFRJdEZGUlZEZEh0M3V5a3FLaEhyRWdVZDZYZFpWQkJBazRv?oc=5) | Law.asia |
 | 2026-11-19 | [BW Legal World Unveils Compendium of 325+ Most Influential Women Lawyers in India](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSDlpSFRSWFh2MlJnNWtjcnhOaDJNSHFtZkpiMklqeFBKQkpscDBMTllIYmwxZ2ZGTmFjR0N5S0FPMmg3YUVjTzNxNlZjdmhLUm81VnNiQXo3WTlLall1bjMtaVZwRlV0S3p3a2RmeERRUDU0OXBoVW1od3pKU3JBRDgzNW9jd2xMWjNudHczTlY1R0NiWEw0aXVhUXpnVU44eWh3dEVCVkxtYURVWkQ4TE5yTUhsdmlZdzlHamM1RDdPUQ?oc=5) | BW Legal World |
 | 2026-11-19 | [Ruchi Diwakar joins JSA as real estate partner](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fbV92LU5zYk5sSXpPd29ZU2Z0d1NxWno1RjRTc2VzdWVKM3hmcDhySDdUSk5Bb2dZU3dNbzRsVzN5N0E2cXZ3Y2NIb1dNdnpyMnZJ?oc=5) | Law.asia |
-| 2026-11-17 | [Sharma de-links from Dentons Link Legal](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzTnVodHMxY3hiMm5CR0lyQnQ3d2dRcmtnczROTVhEVkRCZ3ppSDEzaVRlS0dGLUNub1JETS1ycFdFQ1pNakdaZzZoRk0wWnFiMU9IZTVRRk5adw?oc=5) | Law.asia |
 | 2026-11-12 | [6th Annual Symposium on Pop Culture and International Law: Ownership of a Style - Ghibli-Style Generation and the Limits of Copyright within the Territorial Framework](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTW1DdFowMm9ZMWhTZlpFM0Vqbi13NkZGQnZoYU5WMkF2RnUxckxkRFZvNFFhVnEwYjVEaldJdVllNUVCM1BCM3YtNGlUcUN0M2hkV3Z5X0VCUUJPbkM2eTludzlDQ2twX1I2aHM2WFZCdk1pcWNDNFg4VkNoeFJIM3NHMjAxMnN2b2RrVkZ4RUJKYnhCNzRKMl9VaVVMZ3c1d3RMM19LeXZIRjdYS0NEZlNfblo5SUtfYnNmeE9wa2xMYXlDVWFHbndtWHpnMV9TNkFWQ2VGbUE?oc=5) | Opinio Juris |
 | 2026-11-09 | [Treatment of legacy personal data under the DPDPA](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPUlA1VjdhQ0lfUFNJTk5CS0p1WmxGUU1FNk5TVEdxOXg2RHkydElpcnV0cXlRdXpnWlVQVHBwRWdUZ3BVcHdYX25GVGY3Rll5VlRtbFN6QlFWUQ?oc=5) | Law.asia |
 
@@ -25,6 +25,8 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-02 | [AnantLaw hires disputes partner to lead new Indore office](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjeDhBR3p3cGJTM3VhV3hkdncta3c3RENJVDYycVRJSjM5aDZranpYYWxWb2RPU3Z5a1VWY0dRYklRdUVKczVXSS1NU3NUdzNMckU0MWNMWDBvWE1pMkE?oc=5) | Law.asia |
+| 2026-12-02 | [Capital injection](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2MEV6dEFSNEZzbXRkYk5SdVZHLWdvTmdsdXB6ZFVZQlJvU0wyOGhRZzFhT1ltMlBIaHByd0hyQmx4b3M4SW1WRWpmMTczR1dYOGVtTlNFMk1aX2xYejZFN19xUkdjUHFkNFB3RjZB?oc=5) | Law.asia |
 | 2026-12-01 | [Foreign sanctions and pretrial enforcement in India](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FVTl4WDJpVV9VMEs5b1kwS2I1LUxhbDMtd0FkYmRFdmZBazhjRWZiazh0Mk9VYklwYWpURmRtZlZiN29qVFpmRnVkLU9IY2tKcU5MRm9mOUI1R0Y3ZkhJQ2lB?oc=5) | Law.asia |
 | 2026-12-01 | [India enhances foreign investment framework](https://news.google.com/rss/articles/CBMibkFVX3lxTE9EZGlkZzZMcUhvczJYb2ZjN1llVWRlNWFfS2lScmtPdC1CT0xjaVVveV93UEs5ZWY2QTlfM3ZtZENPYmUyZGhLNWNaYmFfNnFiTUttVE5aa2IzMmptcWFkQXphR25seTNncTlNUTF3?oc=5) | Law.asia |
 | 2026-12-01 | [JCM manual puts energy projects on timetable](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpbWoyc09pMW9vOWU1TS1uOHhqcXZIMDRFaHVtOUxIcXhIeUhMcUNnVkMybUxlZEVjVXNxYVZ0RUI1Y1BSd1I5WTdSdVFoOVlTaDRvTnd2b3F6TE5jbl9IYjhybw?oc=5) | Law.asia |
@@ -32,8 +34,6 @@
 | 2026-12-01 | [India-Japan alliance drives EAAS adoption](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xaEEyX09yTzZyTl9qTS04dHRGYUxDbWlhNWlIUVpXZ1VoNkdIVW4zWWRIZGlXdGV6QjZ2ZHIwd2xPYXJwU0lOTmp5MDJVeFVsbjJxRUJJak1PYkJYdWUyZlFWZ2FKdzA?oc=5) | Law.asia |
 | 2026-11-30 | [Inttl Advocare’s Hemant Singh gets INTA President’s Award](https://news.google.com/rss/articles/CBMiYkFVX3lxTE93MkpfTkFBQVZmSjhlSERXVUw0Y015OVZYLXFwR0t6emcwZGRwbWxYamJHZnViZnRiZDJoLTJSNU0wZ3V1ZEJyX0VEWGdyNDVaQWVjRkx3ejR5bWtWVHNaMFNn?oc=5) | Law.asia |
 | 2026-11-30 | [Anupriya Awasthi Appointed Assistant Vice President – HR at FINAGG Technologies Private Limited](https://news.google.com/rss/articles/CBMiswFBVV95cUxQa0QwQlJ1akFOdmZ0ZUtWdW5zQjJ6Y015Y0Q0Q3VLcWlTb1RYWHhOd09LVnp3WERHdkR5MEN4blh6TU5USHNTMDQzWEJ2VjFYSmh6Z2pxeFBEQXVkZmRyUl9xOW52a2E5VUlPWVczLUc1aERzWXVmeDNTelVBSklEcUNKdmt2NkE3UjVWWW5QN1dvdjEtMkkwdWQ1d1hpRkUtOHFQMzdMcEJQMUphRDhSejBQTQ?oc=5) | https://hrtoday.in/ |
-| 2026-11-25 | [CMS INDUSLAW advises catering firm Focus Prism on investment](https://news.google.com/rss/articles/CBMiYkFVX3lxTE40NzFFaGpTSVVYTFBDV3hZcDV6QnBEczdaUXBtY3dpdFRqY3liNlZvMkFiU1NiRWdWZVRjT2JRbHpVNmdXT0NWUGdfR0dLLWs5RTR3ZkJ6dVdwSGNOcFMzbnl3?oc=5) | Law.asia |
-| 2026-11-25 | [Fox & Mandal advises Asian Games medallist on brand deal](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RcU5MNS03bXdQUElTSjBFbWVZX19nb1F6M3lkX2xsNXgwMU9wa1pJcmZ3d3RBUW5MUldhMFRJdEZGUlZEZEh0M3V5a3FLaEhyRWdVZDZYZFpWQkJBazRv?oc=5) | Law.asia |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
