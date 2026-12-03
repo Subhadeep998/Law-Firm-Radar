@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-02.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-03.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -19,7 +19,7 @@
 | 2026-11-20 | [APAC Moves: Allens, AZB, JSA Make Partner Hires as Dentons Link Legal Founder Exits](https://news.google.com/rss/articles/CBMizwFBVV95cUxPSWwySFlFdXphTHVPa0lraDVCVTV4T3pCR3hCVHdwYW5nU0NSTVg2SVRJWW1JS2hOeERTZ01FWGpObWpqZ3RILW1yZUd4cE83WDhLVXBDeXNMZFRERnJqejdDRFJfaXkySDh2Tm9UOWFMcDFfVHhfeU5oWm5CTWRfcnlMekV3X3lJNHE0NWdXWkZCanROdWFuQUd1N21PY3pKWlZQSXVhNHpxOVJ5aktvUUNfbW5xQWFRYlVPS202dW1XUng2bnUtZ0Y2MEhnckE?oc=5) | Law.com |
 | 2026-11-19 | [Bengaluru: Argus disputes partner returns to AZB](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHJwMklMQjBkOHdPQzhZV2R4VHRBUjBJSGs1VXBjNGtBV1FEZkVtYkR0OTVEaWxXTHJWQ0lGZ0VGbkdkMzRncHJEU0dCV1hVekZLOWl1SUFQNkJVbkZfRmwxTTYzTXhBalhNNy1zTjNOOEhXSlpBUEdyRHFISnZUcXhYTVY4c0IzZHM4b3M1X1ZWaHhrYzNF?oc=5) | \| Asian Legal Business |
 | 2026-11-18 | [Bhavya Mohan rejoins AZB & Partners as Partner in Disputes practice](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ0VfanZHcVg3TFdyd0FxbC1pZVRQeFA1UHhYcjZsZ0xjdm1CY1hIcEdnMkxfTmljTEJlbHFrczdoZWhPdmsyTThwUEdaM2J2SGpodkhNMXdLbUU0WEU0M3pjSXpRS0sxREV3M3FBOXY2eWhVVGhOVmJ5RDlZa3ZBZ0NpdEQyc2Y5WDB2NXYtWS1VRzNBaGI0b1VJM0YyV1FaN3lSdDJ1QVNlRG9HM1h3aTJvWdIBwAFBVV95cUxOQ2F0UGVzdTQ2NjlNMkw0S0phbnNxNXdnZURwUmI2bmdPZ1N4YTRaaU5sY0lIZlBCdkw2a2tLaVFSUTR4OC1QNTVOcFRHanl0N3dtLWtHVWRTUGJnMHFjenBGWC1YeW1Ub3l6ZDJqNVpMRVV2Z2JNMk9uN2VxbXFQcEVNRVNZaDFXOWJYQWRSUHA0dzkwa3FfSU8wOE53ZXNzV1hXanR0QzVFbk9KTldmcUQ3eEprcVo0QkdiVkQwZ1E?oc=5) | Bar and Bench |
-| 2026-11-18 | [AZB, Hogan Lovells Cadwalader, CAM, Linklaters act on Aegis Logistics ₹3,500 crore QIP](https://news.google.com/rss/articles/CBMirgFBVV95cUxPR29TVk1rejVGVGdRdlZwNHMzTFg2bnFuVlhSX0dKWmZ2MFRIdDQteUJoUXY4ajVzVW40QU9mR09zT0t4NjkzSm5TODVraUFYM01wZENQWnZWUWtHc1gzVS1KTDhFQ2lFal85b1Jvc3Uta3VNNnNYajRvZXpvOHcwNGx5U3JmbUpTZTZtaENZQXl2WTBjbzR4N1ZZNWF0S253NENQUGkzWlUzUTRGYnfSAbsBQVVfeXFMTUhucUlDdGdlaFdWX1BUdGVjZWhMVjd6RFNBQUN3aThSSjNUdHo2c2l4WjZiRG4tYWlfQVluUHJtR3dMdXA5SU1OVnRDYkpGOEYtY29JVXcxUmxxRnB4SGNsRVFWR2R5RXdhdXkzMElJVnhHbUxHVGxnYlNWUEdzUHVJcEpPNTkxN20ycmtzekRPRXB0Y1pEVnBPcGxZQnBqUmpDdExCNklfdUpySnkxX0FULU5jcUhneGp3WQ?oc=5) | Bar and Bench |
+| 2026-11-12 | [AZB, Hogan Lovells, S&R guide Paras Healthcare’s USD153m IPO](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ibWg4RFVyeF83cERzRGZEVGY0MnJJZ2xlMzRoRXBrVmUwNkF6ZmJJMkxEazNDZjJ0MEI4a0h5Z0ZpX0ZucERuS29JVGo5czQ?oc=5) | Law.asia |
 
 ## 📰 Latest news (last 7 days)
 

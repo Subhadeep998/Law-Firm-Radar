@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-02.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-03.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -24,6 +24,7 @@
 |:--|:--|:--|
 | 2026-12-02 | [RegFin Legal to host the 5th edition of RegFin Champions League](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlFWckFMcEl1WWd4QllmRGpKejFoSGtzNVFuNzRxOFBoZGdlOUZUMDFWZ2dEY0UxR2x0NFh1bWJ3T0JGS1RlNlJ1REtyeUdQR1g4N1h2RDNyVE5PZXNVMVp0bUZHdndRbVc3TkktM1FUbWZEY2szZVpoajJERXpxSjdJTWp1ZnE3eXNDUnU5MnRlQkx3cWJ0ekxPd3lvVEs5Y0hjYXVxWDFkdTktRzdZdtIBvgFBVV95cUxQSkVuTXhQajh5QmtwdkFtYm5xR3U0Vjdia0hITENLUFpBc1kwZ3VZbHIyRU5pLTVWQ0FjX0Q1UFM5YmZmWEFjUXlYVS1fQkZJajhpZzZoVDlCRjlSdy1NcTRhbk5DemJrbEgxRHNMWTUyU1VJejdTU1ljbmRuY053YTMzaFpnTEtlYzU4Qm1qTnZtVXRvTHF6aDZIMXYtNHRCc3lTVlhRb295QjdhMWlDUzFLdlotMUxVamVYdlRB?oc=5) | Bar and Bench |
 | 2026-11-30 | [(Exclusive) ELP Equity Partner Mumtaz Bhalla set to join Cyril Amarchand Mangaldas](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWEVqaXdrODBBQ2VhMEIxbDFMQnZ0Qk9GWUJXcjBVc092M0FDOC1nWERxQ2NzTDNyZmQyU2hPZm1MakE4b0RlR0FpdmQ1bkk2dnVpcy1uZ2pWMnBJVC0za092MV9hTGZCUlRVOWpOUWVvblFjWjNoa0JOTFVnRE90Y2k0dWx1cGtfYlZYOGE1X216TnF4eUkzNjZoQ0d1aVVzWkJ2VTExeW92S3pQLVdFUFNTZ3lRaUFkaXfSAccBQVVfeXFMUHFvZkJ5cVRsWXpaRjdWTXo1VjFhb0xabXgtY19vQ2p5VlJkajF6NjlMbi1SMHNscXVzZlliRjJkbWU2WVU2cG1Qdk5qcUtwdW1Pb1ZEcXJmemU5bmd5RFhZMnFkZGxPVURsYmlpT2NJN2NsNTB0WmZscFpPOFFickJkN1RQMmNYaE9JN3FGRGY1ZHMxYzFMdTVsMndMeXVZUmg3YXo5bUhVYlZLNDRuWkVGWEVCSnZLZE9SbmFHbWN2MDFNTkhzcw?oc=5) | Bar and Bench |
+| 2026-11-30 | [Deepfakes In A Doctor’s Coat: Delhi High Court Permanently Protects Dr. Devi Prasad Shetty’s Personality Rights](https://news.google.com/rss/articles/CBMilgJBVV95cUxPRW5KQVF4Y2FTNWZRZTQ0NGVyVmQ0TjcteHIycVRtRGJwdkx3cThLbEhwbmVCRFBZMzVUbkxhc0ZIVzdyZGtzZmMxUlBGSUtPYXNLNGhSQ1FycUlCanc5cDRYUWkyV3ZxRXVLSU5EcnNZUUVFYVRXNkJhS3ZPWTBTRnlYYWFubXAxOW5La2VsSEVTa0xfdVpGaTZxQWZLR3VVWlBDVHQ5bGxGdkFfQXF4ajExQ3dVdjBnMndsWWdsUzBWVmFPY055bTNCYlJ1d3doXzB0N19hS3F6Q29mYWRQTTBNTE1kaHloaHVyWXVDRGZzbTBIZFpsQ3oxNGtzdkFsZU1vWHJ2dERBTUIyMWVSM2tCTm9EZw?oc=5) | Legal 500 |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
