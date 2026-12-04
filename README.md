@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/Subhadeep998/Law-Firm-Radar/actions/workflows/daily.yml"><img src="https://img.shields.io/github/actions/workflow/status/Subhadeep998/Law-Firm-Radar/daily.yml?style=flat-square&label=daily%20news&labelColor=0D0F12" alt="Daily news"></a>
   <img src="https://img.shields.io/badge/firms-30-F2463A?style=flat-square&labelColor=0D0F12" alt="30 firms">
-  <img src="https://img.shields.io/badge/updated-03 Dec 2026-00CCBB?style=flat-square&labelColor=0D0F12" alt="Last updated">
+  <img src="https://img.shields.io/badge/updated-04 Dec 2026-00CCBB?style=flat-square&labelColor=0D0F12" alt="Last updated">
   <a href="https://github.com/Subhadeep998/Law-Firm-Radar/stargazers"><img src="https://img.shields.io/github/stars/Subhadeep998/Law-Firm-Radar?style=flat-square&color=E6B85C&labelColor=0D0F12" alt="Stars"></a>
 </p>
 
@@ -28,16 +28,16 @@
 
 | Date | Firm | Headline |
 |:--|:--|:--|
+| 2026-12-04 | [**A&O Shearman**](firms/a-o-shearman.md) | [UK Payment Systems Regulator Consults On Account Regulations](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVjVERVdQYkhlWTB4UjJVdEs5eWdPWTV5OURqOUlqY2Zha1JiZGNWbkg4eV9YWC1xQkQwTW1xMUJiaGNocGFldWZiYkF2SUZPS1J4c05wRVg4UG5iMkRpaFJPZ2tNam5ia1MyMlpZLWRONUJ0WlpCajZvZWlGTkl4eXpjNTRpTEtaV2hyZFZSVG5YVFhpVHFmSDdjcFpFOVV5c2ZyR2VRZ1RucEpFWXF6NlFhZlRuZ0hpdjZPY2k1SjI2WV9ucDJ2ai1NeGU5QQ?oc=5) |
+| 2026-12-04 | [**Ashurst**](firms/ashurst.md) | [Campus to Capital \| The chip, the contract and the floor](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRy1OWkxycnpQQlVCOHFwLTlSSjVoaWZzSXpIbVhQakxqZ3NXbkNHY0ZmVXp3azZnMTNrakhLMXRUR29pZVNsVUlZbUVNc2V2Q1RPcTQ1Q01lVDA4akdhWmVFWk41NlRMZkdDd25wOGhBWXl1Umw2V1dJRk9oZTlWRHlPY0ZuTU5yVW8wY2ZCdng1UW96QmJ6a3VuTGZycG5od1hZ?oc=5) |
+| 2026-12-04 | [**Pinsent Masons**](firms/pinsent-masons.md) | [Pinsent Masons advises RHB Singapore on A$172.5 million syndicated facility for Sydney industrial development](https://news.google.com/rss/articles/CBMi1AFBVV95cUxObGgtck44WTZhdFZUMFRKSHFLd3p3ZlNCVGUyOTdkQ3FkY05KV19BV2lPdDgzVkt0S0pvdDdPQm9EdWFrTUo0SnRSRVhEcGJycDFucExZVWRGWEluQXU1M2ZoaTEzZmhxeFFIR3NDWklIZ0VPZ2Iza0VrcWlDOTJSaC1lcUhoaXVMTmUySXRrLWZNS3JpaHBrUVB0YWFndFl0NlZEYVREcWlGZ3ROcU1tTFZjUE1DY2tEd0xobnlpQWdXTkZzMGVjdVNkM3AtOHRkZXhOdw?oc=5) |
+| 2026-12-04 | [**Shardul Amarchand Mangaldas & Co.**](firms/shardul-amarchand-mangaldas-co.md) | [The hidden life of an approved resolution plan](https://news.google.com/rss/articles/CBMiekFVX3lxTE9md2RwekNjNkM4end1UzMyT0hnc2R5ZkZ6dlJNOWxob1BJOFZDM0YwMFV1Qk90eDBXQmRWU3RKanhvNUxmeFdNTzJFU19fZlExTUJfemdkMmdaRHV2QWlZWmRLWFg5UUFrRTZxZjRYdnhHRHhzdXNuXzF3?oc=5) |
 | 2026-12-03 | [**Kirkland & Ellis**](firms/kirkland-ellis.md) | [DLA Piper, White & Case, Kirkland & Ellis advise on Elroy Air's $800 million SPAC merger](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQlBCQUdKOEt3ZWdNckhCUGJRbG1HVTFNSWNwRTIzZ0c2bWlvM29ROHVzemVCWUMtYmdwWVRsT1FJZHUydXZfcDdoN0N3MTdCVUNfR1BDdUR4bm4ydTBwU1ZsX0tFZk5FR3U2Z3VZaTdTZHVhb013T1NMYVVtUlB4NWZvT2xrTS1HS1huRGpLZlFPczVlWHhtT1ZkampKVG4ySzh4ME5xQjItQW9Wb1hiUkVPUW81bVZ6SFp6cWJqTnVxWjM2U3ZGS2Y4Y1B6TEpia2lVU3U0U09Dd1RCX3Z4RmstQ2dGQVnSAewBQVVfeXFMTkFIVjhNc0MyNW9BQUM3RXpCNjExUy16Y1RSZkZlQkxiMTdsOHZ1WVN4OWE3SWhLOHFwMG02eDlsOUdqUFRrRnhtZHpJYmhSMkRZZkxDVEFsN2ljdE94QUg1RGpBNGU0WWhPYm1GYXZxTGNBY2g1UzIzN1B0Z3FsWFYzVk8wbzBZZUtOYlBidnkzc3RYYjlSTURYTk1aWVREUlV0M2RkRGp2TTVoVTE3NExqaTdaWWxmX3dWRzNZcXdOUy1WYlFMdEpNWU5vSVFEM0RDM01EN3ZvSnZFZFVVdDlvNG5IYWEzQV9zaF8?oc=5) |
 | 2026-12-03 | [**Latham & Watkins**](firms/latham-watkins.md) | [Latham & Watkins Advises Tealium in Acquisition by Zeta Global](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbzlEM29uTS1CYk95TzV3VUhhdGhZR1BSa3p1WW5MNEVnV2cxTU5zR1JRR25LbHdzWS1iVklNMHpibVBZQ3ltTl9jVVFHV3J4UlhBb3VJRXJCSjg3cG8wU1NabDcyVHpsZk1Vbk9YUUFKN2kyQ1BSSHhwZjFHNnBXVDhCZ0RWeG9uTDJqZGp3?oc=5) |
 | 2026-12-03 | [**Cravath, Swaine & Moore**](firms/cravath-swaine-moore.md) | [Why Is It We Still Talk About The ‘Cravath System’?](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbEhIdllqM2JYVDlwZTd0VWJCVmM5cTFlcnI4REVXUmFKTy1DOU1XMDhIVjFVVk8wU2Naci1KeHlqN2oxQ2JYSXlyalkwcW9WWXRlQlZCRXR6dkpPdmo0RXoteFZTRW1fSV9SMTdOdTZQM3pkejJWWDN0UEdrLWF4ekFEbUYxOWV5?oc=5) |
 | 2026-12-03 | [**Sullivan & Cromwell**](firms/sullivan-cromwell.md) | [Sullivan & Cromwell Fights to Keep $16.1B Case Against Argentina Out of US Supreme Court](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMVRBVVBUMGdzNkVkOHkwQWY0NmZXaGIwRXJlbUxBdFpvcC1naTdOYzhNeGRkSzF0VHcydlFvUkxiM3h6cTVEQmxsSHlRZ2diQUhPT28xYVBXNXQxc0ZPTS1BcmpHQjRTU01Jc1o4ZEpVc2E0V05rOWVOUDlzWjE4OEkyS051X2ZLd2FLdWdVYXlkLW90ZUs4TkxvczVtMVhuNG1WcWRKWF9XVllVUnUxOUFvX0djVDlnQ1psand2c2gtcExpbGl0QlFBY1JEMXNmU01XS1NB?oc=5) |
 | 2026-12-03 | [**Gibson, Dunn & Crutcher**](firms/gibson-dunn-crutcher.md) | [Gibson Dunn’s restructuring practice gets an unlikely marketing boost](https://news.google.com/rss/articles/CBMijgFBVV95cUxQd2diVnU4eGF5MlQyX0Q5RG01ZDN5MFpkV25aWTg0UFN2QWJ3RWYyZUsxZ056TmhtaUZzMm0tUGtXUnFUQjdPUFV4MXJ4REdzY1RDTXZ5UThQWjQ0S01Qb2xEdzU4R2tmRGpmMmxPdTgwVHd3UzE4cGRiTWxneDBfVWxaOE9aa1o5cGVsREh3?oc=5) |
-| 2026-12-03 | [**White & Case**](firms/white-case.md) | [UPC update: DLA and White & Case expand \| Acer wins FRAND ruling](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNGZXRWdyLUh0dWlLMGNNb1Zoano5cm9YMUI5VVN0U2lyLXNOcHZ1MFJobGRYVFdIdzliX3ZibzBtVnZiUmY3OTdLYkxBQm5qX3NYRDRjd1otYzlidlZlRVplQThmc2IwY1A1anoxVXRWQktDZnc2MG5BWVRfaGk2YXcya0RZVFN2ZElmam5ITTM0QWthQndnN3Z6TmgwTDRaaXpQRU5KYUF6QXhYM0ZnUXhONE43UXExcTdoelp3aVZ1QQ?oc=5) |
-| 2026-12-03 | [**Ropes & Gray**](firms/ropes-gray.md) | [U.S. big law firms ask job candidates about AI experience in interviews](https://news.google.com/rss/articles/CBMimgFBVV95cUxNUGE4YWRoaGlVb0tLVFZvWXdXanVkVG5nTnZxektFaHhKTUZyN1BzUHVUREZEY3ZaSmpKMHVDaFc2QTFTeHgzR0pHRy1KZ1laXzk5WUtwZnh3bXd1RlI2TWNtQ3NHOXZQTzJNT0VqMTkxUkFfdkZNbi15NlppdkZyVG9fSWNUNHdYTVlydVl5dFptNFNDbUFpV1dB?oc=5) |
-| 2026-12-03 | [**Cooley**](firms/cooley.md) | [Cooley Hires Former DOJ Antitrust Section Leader From Weil](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSXN1THNaT0g1ZlYyM2xZV0E0X0FWZVJVZTVhbzF6eEtzaUxqbUhWc2FMOF9mZ243S21zdEt4Wnlfb0xmUWlMZ2V2QXpheEZrU25vZmNTZGtrU3B1aG9JRXVpeERGUzV2QmpuYmVCWGpZWEJlSXE3eHFLelpuemxmWDJ1WWttVDVpRlFNR3B3bnpubzB3V0Z5LVNYcno5ZW_SAVZBVV95cUxPS1dGWnY3cm9jQ0xpcjNQNDdHZklhVEt1anRRWmJFQ2czMXZ1NFQ0RXg5VWhiY2l5LXN3dWF3dXRuMHRYd09NNWtzLXdwYnRrNTJZWncxZw?oc=5) |
-| 2026-12-03 | [**Clifford Chance**](firms/clifford-chance.md) | [Clifford Chance advises Aikido Security on US$370 million Series C fundraising](https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGpqNU1IS1h0MC1aWXVEeU9DN2JZQzhIX013OFRkTmRRMURfaHlpVTlnYkV1dnRtUG1Sb3NyeXA5YVVRU1NFQXNxd1NUenpzRGc4bS1UckRXQjhDcVlaa2prRXNkNTY3djI5TExNeTBCb2s5TTczYzI5MEVnX3FWcVhJWWtmX2RabnZISkZmRUlMN1RHaS1JczF5MnpjRkYtNC1IYV83UXludW9wa0c3LU5EX1RLeklieEU4UmZXa0pPTmxGeHVmOXphVQ?oc=5) |
-| 2026-12-03 | [**Linklaters**](firms/linklaters.md) | [Linklaters hires energy and infrastructure partner in Seoul](https://news.google.com/rss/articles/CBMib0FVX3lxTE16RHdYYWV5SlFELXh3dVBWWDVxSkdiTTRKUVg0X2VDOG5HZzM0V3plcVBXRU80XzZ3R2hrSXJ2Tk0taGRDMVAydTBVOTB6amNkOWRlQW0wTHZCREl1STNoaExoZlMxRE05N2JJa2M5bw?oc=5) |
+| 2026-12-03 | [**Sidley Austin**](firms/sidley-austin.md) | [Sidley Austin advises Fortune Brands on sale of Fiberon decking business to Inteplast Group](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNM2s3SXN3dlpHalpSRmdpS0Vucmh4VzZkdDY1bGdETmF4Z3IxZmhNZ3JHdXRBY0tYS3RTeUNnNmFXbXlRUU5pUF9uNld4OUlVa3BmVkZmdDF5NEhxMExFN2VJaEpZZ1dwdjRUVlhGSE1qZ0toWXdoaEFLVTZlbGRrcUFJUHVzLVFweTZLVUZwS0I1YUhtdENhbWcxQTZVYTljamJGNTg2U1F2VTVKaHZtSmNZeVVld2J5c1B2MEV3SWt4UEQtRXUxRTN3NFF3Szd3cHRjeUt1cjR1UWNxQ2V4cVZLUjNqN1BQWjBIckdIWjR6T1Y4Y2fSAfsBQVVfeXFMTldJWUl2SHYzYWxpOFRiRFFXdEhoall2WGFkemxYZ2FyZVJCeWdqbUxuYXBUSnRacnZfYmt2YmxZQ0IxVlNBaGh2UjV5VnBtUkxBTVhINzhWM25Cekw5cG5KOUNRa1hJRFQ0c0ZCeDNVQWlsN2Q3aEZ1SXh3NW1SSmgxN3duY1FGOFhKTDdjeFlxME9kQnU2QklaU2k5dnhVZGpEa09MTXZrbnRGa3E1Tmd0VFo5Q0lZdjhjQ2h6SXVZRUlvSjhXOUhuZHZEMmtNWHJxUV9RMlFGREhESFRPOVowM3R3MXh3b3Etckt3MGF1ODNtWkh5NkxJR2M?oc=5) |
 
 <p align="right"><a href="NEWS.md"><b>Full daily digest →</b></a></p>
 
@@ -66,9 +66,9 @@
 | [**Cravath, Swaine & Moore**](https://www.cravath.com) | Corporate law, litigation | [Open →](firms/cravath-swaine-moore.md) | 9 |
 | [**Sullivan & Cromwell**](https://www.sullcrom.com) | Corporate, financial regulation | [Open →](firms/sullivan-cromwell.md) | 10 |
 | [**Gibson, Dunn & Crutcher**](https://www.gibsondunn.com) | Litigation, corporate law | [Open →](firms/gibson-dunn-crutcher.md) | 10 |
-| [**Sidley Austin**](https://www.sidley.com) | Healthcare, regulatory, corporate | [Open →](firms/sidley-austin.md) | 10 |
+| [**Sidley Austin**](https://www.sidley.com) | Healthcare, regulatory, corporate | [Open →](firms/sidley-austin.md) | 4 |
 | [**White & Case**](https://www.whitecase.com) | International transactions | [Open →](firms/white-case.md) | 10 |
-| [**Ropes & Gray**](https://www.ropesgray.com) | Life sciences, private equity | [Open →](firms/ropes-gray.md) | 10 |
+| [**Ropes & Gray**](https://www.ropesgray.com) | Life sciences, private equity | [Open →](firms/ropes-gray.md) | 6 |
 | [**Cooley**](https://www.cooley.com) | Technology, venture capital | [Open →](firms/cooley.md) | 10 |
 
 ### 🇬🇧 UK · Law Firms
@@ -79,7 +79,7 @@
 | [**Linklaters**](https://www.linklaters.com) | Banking, corporate law | [Open →](firms/linklaters.md) | 10 |
 | [**Freshfields**](https://www.freshfields.com) | M&A, disputes | [Open →](firms/freshfields.md) | 10 |
 | [**A&O Shearman**](https://www.aoshearman.com) | Finance, corporate law | [Open →](firms/a-o-shearman.md) | 10 |
-| [**Slaughter and May**](https://www.slaughterandmay.com) | Corporate, competition law | [Open →](firms/slaughter-and-may.md) | 10 |
+| [**Slaughter and May**](https://www.slaughterandmay.com) | Corporate, competition law | [Open →](firms/slaughter-and-may.md) | 9 |
 | [**Ashurst**](https://www.ashurst.com) | Corporate, infrastructure | [Open →](firms/ashurst.md) | 10 |
 | [**CMS**](https://cms.law) | Commercial, technology law | [Open →](firms/cms.md) | — |
 | [**Simmons & Simmons**](https://www.simmons-simmons.com) | Life sciences, financial services | [Open →](firms/simmons-simmons.md) | 8 |

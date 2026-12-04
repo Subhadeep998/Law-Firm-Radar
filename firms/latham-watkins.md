@@ -8,10 +8,11 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-03.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-04.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-04 | [Watkins Advises on Nth Cycle Inc. SPAC Merger and NYSE Listing](https://news.google.com/rss/articles/CBMimwFBVV95cUxQX0poYTZ3X0dsQUFwWmhHSHpWaWxnX3FLTXI2eW1sRldGcW02UEpvRHlJck5GelNJQlQ5cHRxWEk4N1ltTFVlQ3JXdlBvVlVNS0Q3STUxT0xkbmJwUDdNQllKZ0JydzY2Q1kxSUFXbGRmTThmV3FpNW9FcnZWRG9BU2tacEJOdlQ4Rm1zejRDcUlPeENKYnVuQ3NhUQ?oc=5) | Latham & Watkins LLP |
 | 2026-12-03 | [Latham & Watkins Advises Tealium in Acquisition by Zeta Global](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbzlEM29uTS1CYk95TzV3VUhhdGhZR1BSa3p1WW5MNEVnV2cxTU5zR1JRR25LbHdzWS1iVklNMHpibVBZQ3ltTl9jVVFHV3J4UlhBb3VJRXJCSjg3cG8wU1NabDcyVHpsZk1Vbk9YUUFKN2kyQ1BSSHhwZjFHNnBXVDhCZ0RWeG9uTDJqZGp3?oc=5) | Legal Desire |
 | 2026-12-03 | [Latham & Watkins Advises Relief Cardiovascular on Oversubscribed US$62 Million Series B](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOGEwckdOaUw3OW9ZakdOQ1F2ZWVtM0s3Um1NNzQ4dE1uUmZsMFdJSWxaM2V6S1M3UEEtcWc5bzhiVnM0eGozUVFpMTVNd19zamd2czh0ZTA2N19rY0NHYWVVTjZ1OUpIUGdqN0VRUmdWVkFuUWRyUmJUdi00dl8tZ0pEZ0RzZFh2SWNYNnNUOHk1R0hzZ1pYRm1sMFY0ZENuT0tYT2pobmswTHNkR2c?oc=5) | Legal Desire |
 | 2026-12-03 | [Latham & Watkins Advises Apollo in CAD$21 Billion Acquisition of Capital Power](https://news.google.com/rss/articles/CBMilAFBVV95cUxPY0d4V3V2QXl2MkdiVEFQMXdXUHd2RDlua0NVT1JPMWZLMkVjaVFUVVhLWndSTUdMWVVSTFphaG81aTlZMjhtYzNQdkJNekQwdlBaeDhMRWNPQlJhVUZWVEk2b0x4T2o4Z3hkSm55Z1JhbVNqRVFzMkJ0NUlIclBqa21xbVU4SWY0azlJY3hXY2VNQVZk?oc=5) | Latham & Watkins LLP |
@@ -19,7 +20,6 @@
 | 2026-12-03 | [Latham Advises Barnes Aerospace on Agreement to Acquire JJ Churchill](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcFpKNXpUd0lYS2RURXdiNGhqMVVZQno1XzBNSWkzaTdDZ2c1TzFuS09fam9nU2N1SENHUnhXOGhFTTV2RU5nR3BuZmQwN3pQOFNYUnJNV1Rsdm0ySGZ4NjRVU2YtSW9uYm5XQjJ4djIxUFJvaG8xTlNDb08zNU9EQk82MHl0Sl9qZTdNMHkxdjRsTkdrT0dvSg?oc=5) | Legal Desire |
 | 2026-12-03 | [Watkins Advises on Reformation Inc.’s US$129.6 Million Secondary Offering of Common Stock](https://news.google.com/rss/articles/CBMisAFBVV95cUxONk0ySkFURUpqNFAySUwtY29RNjAtaTRlZG9SZHotUUw2clJVSjhhbkFuZjk3ZDBsd1FHUFZublVmVDR5ZmlGZTlNNTRTTWpXWlFhQURaZWF6bzlLcFItX3I3LS1SUHZlQTVFSnFMRW9Pd3hNejJnY1N0SmN6cHhCN0k0T1kzVk80RGdRSTdzWDZ1NlRRaW1UVXdFUFhZZ0xKU092WEx4emt0UUo3aXNRYg?oc=5) | Latham & Watkins LLP |
 | 2026-12-03 | [Watkins Advises AN2 Therapeutics on US$40 Million Underwritten Offering of Common Stock and Pre-Funded Warrants](https://news.google.com/rss/articles/CBMitgFBVV95cUxNdW04Qy1aOFBmbkhkRjVQRFcwa2dZZFdMRUNLMzNEVHI5WF8zUTdjWGFPTGU1QW1XRnhlMmpHeVJJbmFmdjNKbVllUHNwYk1ubnhtT2ZHc1JJWmJSc3VPdUVQbHRRc0dobzI1c1JBWEswbnNqNEVERGRhYUluUFJPR21FRDNTYUhydGJNaE5ueXJuWlNEWW1jOGQwZ2V1SFRWbHFTeTlaeWNqZG9zVldYRnI2cWhJZw?oc=5) | Latham & Watkins LLP |
-| 2026-12-03 | [Latham Advises Summit Hotel Properties in US$157.2 Million Common Stock Offering](https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2JlNkt5V2JxdGVELU9WUlZWOFNORkJoYW45UDA2TFFnS0JqNWlFOEsxYU9fcWhQampkOFZvUVJZRDRfYkpBOXV4Ni1pUDJuamxBci1KRzlOSFVZUG9OazFuSzRCTnhJblhYOFlENzlGbFpTLUVFdzdFY0xJUDlPci1WUmJkWTBlczRaZnpXT01OcUdmb1pDS3VPVEdxWnlON2Zac25TYw?oc=5) | Legal Desire |
 
 ## 📰 Latest news (last 7 days)
 

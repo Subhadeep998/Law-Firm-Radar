@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-03.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-04.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -16,10 +16,10 @@
 | 2026-12-02 | [USTR Announces Intent to Impose ‘Overcapacity Tariffs’ on 14 Countries](https://news.google.com/rss/articles/CBMif0FVX3lxTE5iWTBVeHI0NkhCaFpPcWZ5dkVua09Zc2IzNlVleW9rVVlqOXlGVG5hbnI3TlE2dHg0UFYtQjZaSVhITEVDeG12Uk5sUVNBVUlWZENsTkRfME1aaXA5a2lvNDZ1YnlTWTVfbGdOc3A4QzNiZUY2RFBsZVJBaUlZVkk?oc=5) | JD Supra |
 | 2026-11-25 | [Legora announces firmwide rollout at Skadden](https://news.google.com/rss/articles/CBMifEFVX3lxTE54X29rd3VJZ0dDcGFMZTBIbHloWGhJdXIwMVlabGZ2MUVIeGd1LXROMURXazVnNVNFRnAtXzQ1QnJxdDM4RG5VTHQtQU9iQ2xMOXcxRU5leXBaTVJVcjB1TEg5TmtqMkh3bWVpdlUwYUdabHpfVFF5TnBwMHk?oc=5) | Legora |
 | 2026-11-24 | [OceanSound taps Kenneth Wolff as partner and chief legal officer](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRElRd25fc0Q5SmRJbXkyZWpjbUJiQ2h4Yy1MNC1fcWQwaDdJWERkQjlaOXNST3kzYm1Td2pMc0hUMHFrRF9yQXlOZzdqTkZSQWgyM2FfTXAzZEhyMy1lQ3oyTEpmZDRxOHlRZXVBdDBKYXNZMW14bXNGVmFpc05aNC1aSHE1eEw1TldMczlFSEVhQUdjQkZabFZEZHVJam5TVU1tQXU0QUNYdEl3?oc=5) | PEI Private Equity |
+| 2026-11-20 | [Why Drug Development Disputes Demand a Different Playbook](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2RxQUlCOVlGOEh2OXozN1RoSzAwdGhpYWVWWlpNSVg1ck9pTHhIWmt3V3d6M3BqaUxHNy1IYjNNWjlmR2szMFk2TmdNM3BBR2ViMkRJeWlWSy1xaEV4TFU4ZGFrVkZiVzVkQ0ZsSEFpdFRQN1FmaWdLcGd5LVRrbURZcFhOWHJO?oc=5) | JD Supra |
 | 2026-11-19 | [Skadden secures Weil restructuring chief and 40-lawyer team across US, London](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDJHLXBsNzhwLVpCbmJldElnSVV3YnlYU2ktSkRLcncxVTQ2MG9mSnpGS0drNmZmQzdmcXAzQ2pLM2FHaWRGVk1BYU1FM2Z2bjhSdmhDRGI5SXlnUzdTVlZGaFBpYXExX0RCbkFTbDBCWXhkTnQwNHNhWkVlOHlJN2ZneTBNeFgtYkdTY2UyNVJwdDB1UjE1RVRsYUM5NVZOM19mUUJCc05IdEM2U0dlMW5jQ0o4dmpIb2FPUnlfZzNUdw?oc=5) | The Global Legal Post |
 | 2026-11-18 | [Skadden hires three partners from Weil as firm begins wind-down](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQWpVSXhndUl5SDlFZlFHcUlxR1FFbUMtc0VYVXVUR2RXWXFmOEdHQ2QyVFpyNTdaejZmeE9xTGQxdllOcTNpUHB0Z2dyRng5LW1lS2M5cWRtcjVNS1VkS1E3SFdNSVZ2Q2tJd1hqQ19uNU5SeDJuenl4TlE1UDl5YkJJSFhMRlltZ2pEZVVoakVSWWtKZ0N0akpmeWNNZFhwQ1pNVVRqUmtHb0VFQjhTMXR3R0MxY1JPOVV1MzU2aExnS2wzQVdCU1ktRWMteE410gHWAUFVX3lxTE92RFpMNDBNdVFubzFIc1gzbVB5eU5qUzV0MWxUNExlejRubi1kQkZRQWpPVTRtaXNIczBNNThKalZoeWRmMHNNMWxkZkllWHItME14MTRVSFJqeU1xaFc3RGUyNGRJb1dFUnlnV21iTGJEVnF5V2xPUTNFV0owWFpnSHlGMGo4cVc4amx3ekxWUm5kaHVpd3Y4QjBGakM3NmxvMnlyeEpaQ3EwdWR3ZThRYThPZG5vS0ZsdEtraEY0XzM3TDBkRlYyUS1ZYWVweEpCTEhzSFE?oc=5) | ETLegalWorld |
 | 2026-11-18 | [Skadden Snags Weil Bankruptcy Leader, Dozens of Its Attorneys](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFNLVVZqSUxJS2RwdHliNTIyM1VvZUltSzVKc3VOaUNYN21tZ0pjTGRZM0xLanlqeEpydXI0TkUzMlRJSXJPM1Ryay1aemVzamRfWW1qVUlIX2U3dXduNnhWSU9Qbl93VmV6VHlzcVJOczBTQ3ZxWW5jdDk2MlpHQ0tKemZrZ0xUZHMwNUR2Q3RVYk9YclZNdWI0ZDBYb2UxQ0lMMkdSWTU3QjNhUGotQ3lB?oc=5) | Bloomberg Law News |
-| 2026-11-16 | [Weil litigation leader heads to rival Skadden amid wind-down](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ1o3cjE3QndielFDV255OU43c1hQXzVGWW03MTVQWlRvZlZUdXFkckVPMGVlbjdVRkJ2bmZzbGdoZVB5ejlOTmpZSzFwNXEwWVRiV2xLMHBGMGh5TVZtWjR4VDhEUS1uZ25vWVRpRG94M1JEZmZtU2F1OFozUUM1WUd0R0NrQ3pSaE5EelJhV2hQYjBfZjlkUE5qUmJhWFJPUVY0WFg4dmF1QTlhNHhF?oc=5) | Reuters |
 
 ## 📰 Latest news (last 7 days)
 

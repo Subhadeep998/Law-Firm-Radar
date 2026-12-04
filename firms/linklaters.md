@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-03.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-04.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -19,7 +19,7 @@
 | 2026-12-02 | [Linklaters strengthens global Energy & Infrastructure practice with appointment of Inhong Kim in Seoul](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOTVybUdWVVlIX1VpUmt4WkExZUlTR3dfeEhRWXJMdXR6OTRjMlk4N1dlaFo3cFNLTzBXQm9vMDVWLXYzZWEyWnR0aEQ2WUxKd3NtbzNzUjRBalhUQmRodHhuNjNmcjREWHR2cGpyazJHZjZRcGthQVQzUjBDbi13c012ODBtdEd2TVJZX29WUk9KMmRRTWp3bGc0YXlyN2tETTZkLW1yd2RZbFZkRS01dk9WN0tZdl9VOHJ4WTFKdzdkSkE?oc=5) | Legal Desire |
 | 2026-12-02 | [Linklaters advises on Taweelah C](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdmdWV285RVozYUJFLWVMWnpoVjJGM1VfM0k1V1BoYTFQWDNFaGR1REJkLXdSem0xVll0NG8yLWRaMFRnYnZtMkU5WFV5b2RDd05TUWo1Y0kxQ0VSSnNQazFyUENVQzVsd1B4WklkeDV5SDBTM0ltMjgydTVNY2NTWTAzSWxsZnFOUG1nakVXUGUzRGVrUDBKem1ydGlfTXc?oc=5) | Gas to Power Journal |
 | 2026-12-02 | [CLO, CC, Links, Cheang & Ariff act on Big Caring Group’s $493 mln Malaysia IPO](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ1k5cldLd3d5QkVVaWQ2S3hmckRtcExhcDhIUlJaeEtxelZxcXZ5amU4VEhnRjhkTVJaekFaaFdqdnpyeVhhcFZxTDNESXNOUkRBazdUVEtCSDZNSDJuYS1HaXZJM205WFVHS2pzQlZOT296WlBOV2VJU3dVUGtxcW9wUkViZTZyQ3kwLUxIUl9nbmlBUVIzX1F3ZzdsQjNKWDdHZTFlRkZSWGdMYjgxR0ZNZUdjWXRlZ09n?oc=5) | \| Asian Legal Business |
-| 2026-12-01 | [Linklaters advises Lumibird and its majority shareholder on Thales’ proposed acquisition of a controlling stake followed by a tender offer](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNXh2N0xnQ05yd1RfRFpBVzN0eTRLa0V2X2pZVmFzN0J3bzBWMWZtdjRSNWs3SGdSSzhtM3ZOMEZ1aVJlb1NsUmVQZ0lXSVZPUGR4ekJMTjRqUEE2NE1FTE9WNnRiSUdVZGRSVnJDQUZGTlBaWThfMmwydmtPb2VQQUJydVFYeE5nTVRJYXNka3Njdy1rMnhrZE9OWmVwTE1XdW0tSE5MMndWQXRzOGxHc1g5WEdwTjlyTWl6cHk4cUVnV1ByWnY3RkFzWWFHdTU2NmxjZ1kycjQ0UjBhVnEtSW1LbUR3VWg2RlFXa2xFbTV5VWYy?oc=5) | Legal Desire |
+| 2026-12-01 | [White & Case hires Linklaters partner Bolko Ehlgen in Germany](https://news.google.com/rss/articles/CBMirAFBVV95cUxOY0dwZlhSNnpxWmNlaVMtVXB3YkduNVFBeUd0ZTF6YmxlRV9GbWcxMVFWT3B0X25pcU5MQ0daX3d6eFQzYk44aURacGlhemRfeTdZSlhPVWxPS1RDdGtxb1EwenpkM0hqQ3dzQktmSjhMZzVRRzhOVG5KRlF3cU5NWWFBQlFSTlh6ZE9KcHdSdUpyMEp2U2hvcm4tWjNQTXBNOEJCSlZ1VXpuRl8t?oc=5) | JUVE Patent |
 
 ## 📰 Latest news (last 7 days)
 
