@@ -12,6 +12,7 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-05 | [Höganäs completes acquisition of Indian iron powder manufacturer IMP](https://news.google.com/rss/articles/CBMieEFVX3lxTFA5UEVGb0dCZ1hBLXFNdnk0emstWW41RUlIRVpjTzhxQmU0RzVTMnViNFhhWU83RldwcFZwOE9raWg0ZloybzVUTndKVld3Qkx3Ym9SaWUyamxHczZsMkwyMEtPb3FPQnVzekUtWWZRZzFnQUxkdFFENw?oc=5) | Manufacturing Today India |
 | 2026-12-04 | [Höganäs Completes IMP Acquisition](https://news.google.com/rss/articles/CBMidEFVX3lxTE9GZDJ5S3l2TWlRR2JkVjc2MzBJRVV0QktlWEtTZTdtUTZIOF9lSFM4bk9VbFhNSzFna281LXZIc0YtLVU3MjV0bmpfYVUyaGFIMEk3SG9IR1F4aHhiR2tYd1R3ZE0xYlN3NkVIcjF3RkJJWmFO?oc=5) | Auto Components India |
 | 2026-12-04 | [Höganäs buys India's IMP to add ultra-pure iron and local base](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQmI1UThZb19wQkZDN3dPSmxSTjZSSEJJaDVybkF6MER4NU4yLV9oOGxkdTB6RmJYRUFSTkI2OWRqclBnb3Q4a1lrVnRSMmNKSmFBbGZuVm13U2tMYnlvcjFlSlhGRlc2U1RraVlTQndJNGpKTEticERaRUtUbGhpTEFrWDRSZ2VHNkg3eF9ZVkdzY2Q1WGMySXlEcFM?oc=5) | Dealroom |
 | 2026-12-04 | [Höganäs Completes Acquisition of IMP](https://news.google.com/rss/articles/CBMiekFVX3lxTE1sWlBXdTUyWWd4M09lRDJGVzdHLWFBSlB5eUlpUEcxYlVSM2ROalZSZkxLcllNenZId3padzZQU1E5VGlZVVRpV0Fmazh1UW9GbEN3WXQ2MzhaSVl2eUxaUDEwQ3lnTVk1VERudWpxQW0yQldMQTBUSVNn?oc=5) | Machine Maker |
@@ -24,6 +25,7 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-05 | [Höganäs completes acquisition of Indian iron powder manufacturer IMP](https://news.google.com/rss/articles/CBMieEFVX3lxTFA5UEVGb0dCZ1hBLXFNdnk0emstWW41RUlIRVpjTzhxQmU0RzVTMnViNFhhWU83RldwcFZwOE9raWg0ZloybzVUTndKVld3Qkx3Ym9SaWUyamxHczZsMkwyMEtPb3FPQnVzekUtWWZRZzFnQUxkdFFENw?oc=5) | Manufacturing Today India |
 | 2026-12-04 | [Höganäs buys India's IMP to add ultra-pure iron and local base](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQmI1UThZb19wQkZDN3dPSmxSTjZSSEJJaDVybkF6MER4NU4yLV9oOGxkdTB6RmJYRUFSTkI2OWRqclBnb3Q4a1lrVnRSMmNKSmFBbGZuVm13U2tMYnlvcjFlSlhGRlc2U1RraVlTQndJNGpKTEticERaRUtUbGhpTEFrWDRSZ2VHNkg3eF9ZVkdzY2Q1WGMySXlEcFM?oc=5) | Dealroom |
 | 2026-12-04 | [Höganäs Completes Acquisition of IMP](https://news.google.com/rss/articles/CBMiekFVX3lxTE1sWlBXdTUyWWd4M09lRDJGVzdHLWFBSlB5eUlpUEcxYlVSM2ROalZSZkxLcllNenZId3padzZQU1E5VGlZVVRpV0Fmazh1UW9GbEN3WXQ2MzhaSVl2eUxaUDEwQ3lnTVk1VERudWpxQW0yQldMQTBUSVNn?oc=5) | Machine Maker |
 | 2026-12-04 | [Höganäs Completes IMP Acquisition](https://news.google.com/rss/articles/CBMidEFVX3lxTE9GZDJ5S3l2TWlRR2JkVjc2MzBJRVV0QktlWEtTZTdtUTZIOF9lSFM4bk9VbFhNSzFna281LXZIc0YtLVU3MjV0bmpfYVUyaGFIMEk3SG9IR1F4aHhiR2tYd1R3ZE0xYlN3NkVIcjF3RkJJWmFO?oc=5) | Auto Components India |
