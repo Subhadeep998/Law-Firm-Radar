@@ -8,17 +8,17 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-04.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-05.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-04 | [T&S Law advises BLS Polymers on USD27m IPO](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qeGZiVTRvTnBQcmluWDlBbDFVeTRNY0c3eTVHOXluT21sRFhUNjczMl9iX1h2UFFjUEJYWDI0SDVTLVdRd0xVSlRybVQ3dkpVVUxNMA?oc=5) | Law.asia |
 | 2026-12-02 | [AnantLaw hires disputes partner to lead new Indore office](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjeDhBR3p3cGJTM3VhV3hkdncta3c3RENJVDYycVRJSjM5aDZranpYYWxWb2RPU3Z5a1VWY0dRYklRdUVKczVXSS1NU3NUdzNMckU0MWNMWDBvWE1pMkE?oc=5) | Law.asia |
 | 2026-12-01 | [Aegis Logistics raises USD375m via QIP, secures Tristar deal](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QWjl6VlRZdHRPaXBRUTdUTElra25UTC1RRW5uYUYwUUZ5RjRMX3hTYzVGallvYTFuNS1SYlcxaFItY0wtZ1JBVUNqVzBsaFV6N09fcG5IU0lZQk91TGEwX3RGWQ?oc=5) | Law.asia |
 | 2026-11-30 | [Anupriya Awasthi Appointed Assistant Vice President – HR at FINAGG Technologies Private Limited](https://news.google.com/rss/articles/CBMiswFBVV95cUxQa0QwQlJ1akFOdmZ0ZUtWdW5zQjJ6Y015Y0Q0Q3VLcWlTb1RYWHhOd09LVnp3WERHdkR5MEN4blh6TU5USHNTMDQzWEJ2VjFYSmh6Z2pxeFBEQXVkZmRyUl9xOW52a2E5VUlPWVczLUc1aERzWXVmeDNTelVBSklEcUNKdmt2NkE3UjVWWW5QN1dvdjEtMkkwdWQ1d1hpRkUtOHFQMzdMcEJQMUphRDhSejBQTQ?oc=5) | https://hrtoday.in/ |
 | 2026-11-30 | [Inttl Advocare’s Hemant Singh gets INTA President’s Award](https://news.google.com/rss/articles/CBMiYkFVX3lxTE93MkpfTkFBQVZmSjhlSERXVUw0Y015OVZYLXFwR0t6emcwZGRwbWxYamJHZnViZnRiZDJoLTJSNU0wZ3V1ZEJyX0VEWGdyNDVaQWVjRkx3ejR5bWtWVHNaMFNn?oc=5) | Law.asia |
 | 2026-11-19 | [BW Legal World Unveils Compendium of 325+ Most Influential Women Lawyers in India](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSDlpSFRSWFh2MlJnNWtjcnhOaDJNSHFtZkpiMklqeFBKQkpscDBMTllIYmwxZ2ZGTmFjR0N5S0FPMmg3YUVjTzNxNlZjdmhLUm81VnNiQXo3WTlLall1bjMtaVZwRlV0S3p3a2RmeERRUDU0OXBoVW1od3pKU3JBRDgzNW9jd2xMWjNudHczTlY1R0NiWEw0aXVhUXpnVU44eWh3dEVCVkxtYURVWkQ4TE5yTUhsdmlZdzlHamM1RDdPUQ?oc=5) | BW Legal World |
 | 2026-11-19 | [Ruchi Diwakar joins JSA as real estate partner](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fbV92LU5zYk5sSXpPd29ZU2Z0d1NxWno1RjRTc2VzdWVKM3hmcDhySDdUSk5Bb2dZU3dNbzRsVzN5N0E2cXZ3Y2NIb1dNdnpyMnZJ?oc=5) | Law.asia |
-| 2026-11-13 | [Three lawyers launch Forvint Law Partners](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RcXhqSVZmRE5WV2FReU50UVFRSC0xRmloeC1qVm9SejlpSkdBV0tsWHdNeUJjNTVhWUpOR2hrUUcxSmE2OHVXMnRSdEZyLXZrMmJEbDFUWkhZNkluSXlreHYxTQ?oc=5) | Law.asia |
 | 2026-11-12 | [6th Annual Symposium on Pop Culture and International Law: Ownership of a Style - Ghibli-Style Generation and the Limits of Copyright within the Territorial Framework](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTW1DdFowMm9ZMWhTZlpFM0Vqbi13NkZGQnZoYU5WMkF2RnUxckxkRFZvNFFhVnEwYjVEaldJdVllNUVCM1BCM3YtNGlUcUN0M2hkV3Z5X0VCUUJPbkM2eTludzlDQ2twX1I2aHM2WFZCdk1pcWNDNFg4VkNoeFJIM3NHMjAxMnN2b2RrVkZ4RUJKYnhCNzRKMl9VaVVMZ3c1d3RMM19LeXZIRjdYS0NEZlNfblo5SUtfYnNmeE9wa2xMYXlDVWFHbndtWHpnMV9TNkFWQ2VGbUE?oc=5) | Opinio Juris |
 
 ## 📰 Latest news (last 7 days)
