@@ -12,7 +12,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-05.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-06.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -37,8 +37,8 @@
 | 2026-12-04 | [Major EU pharma law reforms to enter into force](https://news.google.com/rss/articles/CBMilAFBVV95cUxQd2JsTFlmTHhJdjdhaHNXckdOTGI2OS15ZDJEVHYzZUlobTZ1YV9hVVQ2U1VyYVI4MTFvQlg0RzdaV3MwUDI2Rjg4QlR3Y3plNmU2Qm9WZjRVZEtycEQzcHVmeGRRNVlTV1lPV3FhSkV1RFA2V0hqc0VpMjdLWmY0MzhTc0xVc2F1UGlTeDR3enFlMzVv?oc=5) | Pinsent Masons |
 | 2026-12-04 | [​​FCA warns principal firms over appointed representative agreements](https://news.google.com/rss/articles/CBMihwFBVV95cUxORWM0TVlmR0ZUb2FjNXJQSTNCZk1NQ19HUldvQVBxeEZoTXdFNzJTaTlpZF94NExWdkJXSU9QWXp0VF85S2djc29nTDBKTWxYOHoySTZxNjlGamNRWWJZc1V4R3JWekhtY2UyZjY5WkNtSGpsU2IzdUlMU3JKSjBiUWVuMURnUTA?oc=5) | Pinsent Masons |
 | 2026-12-04 | [Pinsent Masons blames 'unauthorised activity' for unhinged Instagram post](https://news.google.com/rss/articles/CBMirgFBVV95cUxOcDExeXd0cERUeGNpSnQwWHpXSXBnYmtTTGpmZndibFpaZGhWNGRqLXpWUVZBOVhqeTlSVFlVN092M3RmYTZCbEQyVUtKaTRjN0x6ZWFTMTJnVHFVMDV2Qmc0TkpQZGxXcWZ2WDFWeGpaUWliRWtOMzlYV0xHeXBwa2Z0d0pmamc2dm5vMEZVaDVJSXJsY3lWVkcyUEpYTlh0dUQ5eGdhM0djNmdqM1E?oc=5) | RollOnFriday |
-| 2026-12-03 | [Focus on remediation will drive building safety agenda in 2027](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWlNoSjlpMG01c0VCcTJnTVdNTXhaQThPV0t1dG5Ma2VrQ0NYTGUxYV9RenJScU54RVk3dnNmOHFWRkJMX3VGVzBZMVE0S2gwWHZIV1N0ZlRDb2VLSUdIWVhPVjBkLXlwdHlpMHV5X0tqNkdWZVNuNmVKYVJfbTl2bXhnVjRQM0R2ME1iX2JDdmp4UVJzMnI1Q29kWnh3cUk?oc=5) | Pinsent Masons |
-| 2026-12-03 | [Employers face new gender pay and menopause requirements](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmpKNWNoYzhkT1ZOb1Y4TkJhdzk5LTJDbHNvVjNPQnZOZmtZNng4eGhQSU1sQ2ItRk5NZV9Ea3lCdTNiaVhQYTVHaHlNVmltV2dpZHRUbG9Xdzc3MVh1cnAyTTdPOHpCTkotTTF4bndxV0RoRjFNUFVTMjEtNzZuV3JPWGxjVW5CUkVObWEwWHN4RW5URDFJYTBFMUtmM0dn?oc=5) | Pinsent Masons |
+| 2026-12-03 | [Apple ruling addresses UK approach to setting global FRAND licence rates for patents](https://news.google.com/rss/articles/CBMisAFBVV95cUxPLWl0SGp5a0pHNmloWWNPWjVfdHcxaGNubWgzRDhQUXRHcVZyQzl5RVp6b01ZbGhBQ0dVY0FjSkxoOXVDeFR1ak5ZcTcwVTVzRHlWMkcydUFibTFsUDloellsQ2hiWEx6aWdBdzhvRDFDb2lpY1hubGg0NFJ2cVpfQ3hnS0FvQ0czRHR0aGtSLU5mOEgtVnVteVdFOW14cDhQRUVyYVdaZUhXQTk2UnpkVQ?oc=5) | Pinsent Masons |
+| 2026-12-03 | [Employers face new gender pay and menopause requirements](https://news.google.com/rss/articles/CBMioAFBVV95cUxONWMzUHlaam1aSC1SdFkyOTdiX3NVYTVLXy1GT0wwVEU1eU8yMEJtT0NEaHdHemFESE1BQVItU3ZCRURRV0I0WHJ4Znpiemh5VzFkaXNESlNrcWwwUHJHV2RmMllXZGsyVmxSTXF4YjJDU3FNNEpYNVltVkNZRWhGQk1TMVVVeWx5YmNtUXBxR3BGazl2ZFo4MXV0d19LbHhN?oc=5) | Pinsent Masons |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
