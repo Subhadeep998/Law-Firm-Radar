@@ -28,6 +28,8 @@
 
 | Date | Firm | Headline |
 |:--|:--|:--|
+| 2026-12-06 | [**A&O Shearman**](firms/a-o-shearman.md) | [Senior A&O Shearman Associates Set To Pocket Up To $155,000 In Bonuses As Firm Matches Rivals](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQW4ybHlCdEE5OFVMdjVrTHllWDNzLXVRSlhxRTlKR2FxRkJJdkxDTVV3SVNWd21NUjVtZjVhUEJjX0ZBLUxtWHkteWVhbVNCdWNrbkdzYUc1VjMwN0Q1R0MtZGFHelZOdVdka3N3MmFtZW8xOC1SSk5DOFlYUXVzVGF4TXNLWTZKOTlRUlFCX3VnQmFweG4xQnhIdVZQam9jX1p4YlFsb1RaSTNabElTa0tneEdIbHBWSEZN?oc=5) |
+| 2026-12-06 | [**Pinsent Masons**](firms/pinsent-masons.md) | [Rogue Post Exposes Trainee Life Realities At £680m Law Firm Pinsent Masons](https://news.google.com/rss/articles/CBMipAFBVV95cUxNM2JyZ3U4N2RUSGIwQWRuR0c2cU00SUVQZmthRmJyUFhIazFFSkYyV3RuckVkX3czS2doZ1A3ODJEZ3JZU1lsajI3VUZkZ0loUlQ2dXJwR3dpY3pZRzVXeW9UODlXb1hCSkxYZ3J6ZlFOYko3MjZpLVdtTzJhNHR4N1A2NHRWZzNUV1Z6WUhFS3FwdnJ0bFdncWQtZVdWUFJxQldBMQ?oc=5) |
 | 2026-12-05 | [**Cravath, Swaine & Moore**](firms/cravath-swaine-moore.md) | [Foley & Lardner Matches Cravath Bonus Scale With Payouts Reaching $40,000 Per Associate](https://news.google.com/rss/articles/CBMisgFBVV95cUxQck5HNWlJS0h5UktpR19nRzIyOGJVY3F4SzNTOVN6YWhXcjJCeFRXb2U4NGZNbXNYWktRR2VtSmhVSEhpbGh0dzNBaWM3ek0tdDJTS2NYNWhKelppS1pjczVsWGh0eHV3TW1oc1JBVk5aSEZZbkdQNFZhZWJrT0k2eXJzYW1Kb0o0RUhLM1ZSdHI2WmFMOFpwU1l5aEtxUmFrZVBNUWtNT0FpV2hTcHMzeERR?oc=5) |
 | 2026-12-05 | [**Sullivan & Cromwell**](firms/sullivan-cromwell.md) | [New to The Street Show #783 Premieres Tonight on Bloomberg...](https://news.google.com/rss/articles/CBMisAFBVV95cUxOT041bkh5ZVlnZVY4bHhRZFJoWkcyamRkWk1SUHpySG5BWmh6TEZIekRGZlFXSm5PTG1JRGNBOC1PeE5rdEdvZ2hzbFdFNU92MXdsdS0yLW1JbXh3VDJkdXNMR3drdjhtNDdrOGxWSGt5bTE2NVNzY0MxU0k1STRTMHJpMkhORHM2OEluMmJma3JvWjB2WHFxamgxdnpfeGx4bmlLTUpoX0hZTzN0YjhrMA?oc=5) |
 | 2026-12-05 | [**Gibson, Dunn & Crutcher**](firms/gibson-dunn-crutcher.md) | [Derivatives, Legislative and Regulatory Weekly Update (December 4, 2026)](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeDBGcl9jcjd5cV9Nckt6VzRfOEVqWXd2YWRGOHZIRmtWeWJCdFR3OEJCSzd3MjNvYVNCVGdaYjFQTDZPTGV5THRRR0sybS1ONlplektTYm5aT2YyR3JpREVJU0haQ2VvUUpQdUJmRVBtY280OTFWMm1jRjlrZU45VkNISTVCM016SE9uLWFWWF9OS0swN082RmFBSXU?oc=5) |
@@ -36,8 +38,6 @@
 | 2026-12-05 | [**Freshfields**](firms/freshfields.md) | [Updated Market Abuse Regime: A Practical Guide for Issuers (IX) — Internal Information Management: Need-to-Know and Internal Information Barriers](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR01pYW9WR3ZybFFlSU92clVocXNIVU93NEo1U0cyVVFSTE95ZGI0aVMtc3FrckZUSG9FWVVwcXJNV3JQVFlvc0FnTFBhanNGVXhBeFphSUNJNUdJUm0tUUc5eDNzSENmT213UTBvU0F2ZkZzOVQ3RDVfTUNZWTVUWUJxcV8yTzg0VU9iSTdXa1VrWjgwVVU2VmNpRDlsSDNJdkhVVVMtZzdRWWNZSnhQLUt6R3N3SHNLZlR2Zk14MmxObTI5bjJZTGpDUXR1RVFxM1YwTUN4ZlhmMVdIZlBVTQ?oc=5) |
 | 2026-12-05 | [**Ashurst**](firms/ashurst.md) | [Middle East Ensemble returns to Ashurst Auditorium](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTmhnYnphMGpidjRsWjdWZmtSNVE4VE1sMlM5TzVuaTFiTkN2SjNfdE5hdEVmTTBQU0g5alFGdWYwWkw4ZXlJN3RiX0lHRVFpMGhPeDZ5OVl0eXo2ZXM1d0RhVnJ5YlhhRnhlZDhJWHhyblNGUmdfbVV5TWttN2w5cDlzWG41ei1ndlZqaDFuSjVCb3I5LXRlNGtjaG9ucGFxOWotQTMxeFNySUxIZHhpak81YzRNU1hPdDdMMWczZndVUlJwZjRsTERpSjFPM1ZtX3A2Uw?oc=5) |
 | 2026-12-05 | [**Cyril Amarchand Mangaldas**](firms/cyril-amarchand-mangaldas.md) | [CAM Advised On INR 2500 Crore QIP By Urban Company Limited](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRlozeWRKZGYzeUxISHV6UC1QSFQ2UXdIWkpVbkJ6c19IZ0pFeV9GOUt6NHNFbFhiTXM4alBwMWRIaGhYZC1ELWt2WVZ2aGVOYlNqUkhrY3Y0ajd6LTBGQklBcjl6UU5LY0E0WElZZmMtZVdBUW9UczYyY0kyMFdDMlB4aHF0SlgwZzdKRXRjOUlHTXlLMU1tVlNfd9IBoAFBVV95cUxOVDRGR1dySlIxa09OODlIdjY1emxlWWo1R1AwTktEMVBiNG45TmpLdFZiMHE3UVltZ0o2X2dqWmtWYU9EOG85MEUzWkNiR214MURrdVBvd0FIUDJXcnVoS1RBQjMySlpiSEdadHJKM21WbjNpc28xRm95YzZORUE3R01xLWhjSHQwQjREM1NweXRpb1ZRSXNDT0o1TDNCcVNB?oc=5) |
-| 2026-12-05 | [**Shardul Amarchand Mangaldas & Co.**](firms/shardul-amarchand-mangaldas-co.md) | [Cyril Amarchand Mangaldas advises Mr. P. V. Krishna Reddy on raising INR 6,700 crore through structured NCD financing to consolidate his ownership in MEIL](https://news.google.com/rss/articles/CBMivAFBVV95cUxNbFVGdFZOQWtTd1pySUJmSXBDVU94Wm5GTlBYUEVvbmtZVkp5MjZyT05TUVZvYUpWSGFBWHQzVTcwaFRVdkRrSG44S1I5WjhnMzV4TE1GXzE3U3Z4ejMyVTB2TW52U05IdEI1NTJVOWpLYWRMWVAzUnNmdHlKZ2szRGNHa1YzbXBlVklPTXdtVnJtdHFTV0pQRTBaQmkyWFpDVEJfY05oM3pnMnQwTTdONWxIaWVQTUI5bWxIdg?oc=5) |
-| 2026-12-05 | [**AZB & Partners**](firms/azb-partners.md) | [AZB & Partners Advises Warburg Pincus on IDFC FIRST Bank's ₹7,500 Crore Fundraise](https://news.google.com/rss/articles/CBMivwFBVV95cUxPVElrYU9DU1dPdFZUSy1jb2hIbTc4X3B0SVNxeTF4Y1N4enJ5RUdfcEV5R19tWHQ5M1hUSHZIR2JXakVZbG5OSnZuWDM4V1AzeEdHREJEWF9jdExPUjdZNFdXTFpPRnI2ODh1cUZPaWh4RWdiQXl5R3VodXBVYnJOTlI2TVktXzczSl9MTlJzRWx5cHhkWVhONjBqek02VkJUQ211RkpWaTFEYlpKTl83RG9yR19VX0F1aDJjY3RZNA?oc=5) |
 
 <p align="right"><a href="NEWS.md"><b>Full daily digest →</b></a></p>
 
@@ -83,7 +83,7 @@
 | [**Ashurst**](https://www.ashurst.com) | Corporate, infrastructure | [Open →](firms/ashurst.md) | 10 |
 | [**CMS**](https://cms.law) | Commercial, technology law | [Open →](firms/cms.md) | — |
 | [**Simmons & Simmons**](https://www.simmons-simmons.com) | Life sciences, financial services | [Open →](firms/simmons-simmons.md) | 10 |
-| [**Bird & Bird**](https://www.twobirds.com) | IP, technology law | [Open →](firms/bird-bird.md) | 8 |
+| [**Bird & Bird**](https://www.twobirds.com) | IP, technology law | [Open →](firms/bird-bird.md) | 9 |
 | [**Pinsent Masons**](https://www.pinsentmasons.com) | Technology, infrastructure law | [Open →](firms/pinsent-masons.md) | 10 |
 
 ### 🇮🇳 India · Law Firms
@@ -94,9 +94,9 @@
 | [**Shardul Amarchand Mangaldas & Co.**](https://www.amsshardul.com) | Corporate, disputes | [Open →](firms/shardul-amarchand-mangaldas-co.md) | 10 |
 | [**AZB & Partners**](https://www.azbpartners.com) | M&A, competition, regulatory | [Open →](firms/azb-partners.md) | 10 |
 | [**Khaitan & Co**](https://www.khaitanco.com) | Corporate, commercial law | [Open →](firms/khaitan-co.md) | 10 |
-| [**Trilegal**](https://trilegal.com) | Corporate, technology law | [Open →](firms/trilegal.md) | 7 |
+| [**Trilegal**](https://trilegal.com) | Corporate, technology law | [Open →](firms/trilegal.md) | 8 |
 | [**JSA Advocates & Solicitors**](https://www.jsalaw.com) | Corporate, regulatory law | [Open →](firms/jsa-advocates-solicitors.md) | — |
-| [**Luthra and Luthra Law Offices India**](https://www.luthra.com) | Corporate, dispute resolution | [Open →](firms/luthra-and-luthra-law-offices-india.md) | 9 |
+| [**Luthra and Luthra Law Offices India**](https://www.luthra.com) | Corporate, dispute resolution | [Open →](firms/luthra-and-luthra-law-offices-india.md) | 8 |
 | [**IndusLaw**](https://induslaw.com) | Corporate, venture capital | [Open →](firms/induslaw.md) | 10 |
 | [**Anand and Anand**](https://www.anandandanand.com) | Intellectual property law | [Open →](firms/anand-and-anand.md) | 10 |
 | [**S&R Associates**](https://www.snrlaw.in) | M&A, capital markets | [Open →](firms/s-r-associates.md) | 8 |
