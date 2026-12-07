@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/Subhadeep998/Law-Firm-Radar/actions/workflows/daily.yml"><img src="https://img.shields.io/github/actions/workflow/status/Subhadeep998/Law-Firm-Radar/daily.yml?style=flat-square&label=daily%20news&labelColor=0D0F12" alt="Daily news"></a>
   <img src="https://img.shields.io/badge/firms-30-F2463A?style=flat-square&labelColor=0D0F12" alt="30 firms">
-  <img src="https://img.shields.io/badge/updated-06 Dec 2026-00CCBB?style=flat-square&labelColor=0D0F12" alt="Last updated">
+  <img src="https://img.shields.io/badge/updated-07 Dec 2026-00CCBB?style=flat-square&labelColor=0D0F12" alt="Last updated">
   <a href="https://github.com/Subhadeep998/Law-Firm-Radar/stargazers"><img src="https://img.shields.io/github/stars/Subhadeep998/Law-Firm-Radar?style=flat-square&color=E6B85C&labelColor=0D0F12" alt="Stars"></a>
 </p>
 
@@ -28,16 +28,16 @@
 
 | Date | Firm | Headline |
 |:--|:--|:--|
-| 2026-12-06 | [**A&O Shearman**](firms/a-o-shearman.md) | [Senior A&O Shearman Associates Set To Pocket Up To $155,000 In Bonuses As Firm Matches Rivals](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQW4ybHlCdEE5OFVMdjVrTHllWDNzLXVRSlhxRTlKR2FxRkJJdkxDTVV3SVNWd21NUjVtZjVhUEJjX0ZBLUxtWHkteWVhbVNCdWNrbkdzYUc1VjMwN0Q1R0MtZGFHelZOdVdka3N3MmFtZW8xOC1SSk5DOFlYUXVzVGF4TXNLWTZKOTlRUlFCX3VnQmFweG4xQnhIdVZQam9jX1p4YlFsb1RaSTNabElTa0tneEdIbHBWSEZN?oc=5) |
-| 2026-12-06 | [**Pinsent Masons**](firms/pinsent-masons.md) | [Rogue Post Exposes Trainee Life Realities At £680m Law Firm Pinsent Masons](https://news.google.com/rss/articles/CBMipAFBVV95cUxNM2JyZ3U4N2RUSGIwQWRuR0c2cU00SUVQZmthRmJyUFhIazFFSkYyV3RuckVkX3czS2doZ1A3ODJEZ3JZU1lsajI3VUZkZ0loUlQ2dXJwR3dpY3pZRzVXeW9UODlXb1hCSkxYZ3J6ZlFOYko3MjZpLVdtTzJhNHR4N1A2NHRWZzNUV1Z6WUhFS3FwdnJ0bFdncWQtZVdWUFJxQldBMQ?oc=5) |
-| 2026-12-05 | [**Cravath, Swaine & Moore**](firms/cravath-swaine-moore.md) | [Foley & Lardner Matches Cravath Bonus Scale With Payouts Reaching $40,000 Per Associate](https://news.google.com/rss/articles/CBMisgFBVV95cUxQck5HNWlJS0h5UktpR19nRzIyOGJVY3F4SzNTOVN6YWhXcjJCeFRXb2U4NGZNbXNYWktRR2VtSmhVSEhpbGh0dzNBaWM3ek0tdDJTS2NYNWhKelppS1pjczVsWGh0eHV3TW1oc1JBVk5aSEZZbkdQNFZhZWJrT0k2eXJzYW1Kb0o0RUhLM1ZSdHI2WmFMOFpwU1l5aEtxUmFrZVBNUWtNT0FpV2hTcHMzeERR?oc=5) |
-| 2026-12-05 | [**Sullivan & Cromwell**](firms/sullivan-cromwell.md) | [New to The Street Show #783 Premieres Tonight on Bloomberg...](https://news.google.com/rss/articles/CBMisAFBVV95cUxOT041bkh5ZVlnZVY4bHhRZFJoWkcyamRkWk1SUHpySG5BWmh6TEZIekRGZlFXSm5PTG1JRGNBOC1PeE5rdEdvZ2hzbFdFNU92MXdsdS0yLW1JbXh3VDJkdXNMR3drdjhtNDdrOGxWSGt5bTE2NVNzY0MxU0k1STRTMHJpMkhORHM2OEluMmJma3JvWjB2WHFxamgxdnpfeGx4bmlLTUpoX0hZTzN0YjhrMA?oc=5) |
-| 2026-12-05 | [**Gibson, Dunn & Crutcher**](firms/gibson-dunn-crutcher.md) | [Derivatives, Legislative and Regulatory Weekly Update (December 4, 2026)](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeDBGcl9jcjd5cV9Nckt6VzRfOEVqWXd2YWRGOHZIRmtWeWJCdFR3OEJCSzd3MjNvYVNCVGdaYjFQTDZPTGV5THRRR0sybS1ONlplektTYm5aT2YyR3JpREVJU0haQ2VvUUpQdUJmRVBtY280OTFWMm1jRjlrZU45VkNISTVCM016SE9uLWFWWF9OS0swN082RmFBSXU?oc=5) |
-| 2026-12-05 | [**Sidley Austin**](firms/sidley-austin.md) | [Sidley Austin's Top Billers Can Unlock Bonuses More Than 50% Above Base In Sweeping Pay Overhaul](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbUMwcmoyMXlZWDBTV0RHcF9MUlBXa3FEZWVDLUxVWWpTelNyd0dQb0VhNmlzWi0yc3owQ2RLcHljbzRCTWpyTEZFSFVsUXdUZ25YMUtUdDZIRTdsYndGdVBScXMySENhUjdSSGpzYWdrU2tENkpVdlR3Z1hHU3pBUExRVFgxWEt0bzNJWHVMS1dEaHY5U1k0bnVocXRfM0h4U2szZi1FTU8yZ3FfeHdPMGZ4SUNoenFWM0FNSVFaREs?oc=5) |
-| 2026-12-05 | [**White & Case**](firms/white-case.md) | [Exclusive: White & Case's Savi Hebbur to take over from Sapan Gupta as ArcelorMittal Group General Counsel](https://news.google.com/rss/articles/CBMixAFBVV95cUxPU3gtOHBueVBtRkVjZDA1ZzBTekMtdV8wNllRNmJmQXI4aUpaSHFfYzVyNWZoV0l1RVFkNjc1LVgySjFkQUJ6Y3pQeUY3UFNFQnBDcWdacFVxZldSbmUtYjVNbVVkeTVIM0JtUEFNTThnRUJ3VENIbm1GYmpzUjJ6TVQ1VGZPc1pnRF8xOEdRci10b3ZxTUVFRXd5SkF1Q0dFVFR0amVnTDAzd1FhUEd5cnU0engzbkhaSXdYdE1DOXRoZGhI0gHSAUFVX3lxTFBpdzVYOWI5a3c5MjRfT25iUWh3eWlVcmdyaFU2eUtJZ1g1WXVwa0hlTWhsUklVejZ0aTlmb0ZtWHhONzRkZjgxT1lBNkVvVDFmdmNFQWQ3anp4MER1SmtDREdCbHJUa19KbHRBUFctRllhVjFkQVVydndNOS1yWUVMUlAxTnRIcDNFVDZhbU1IUmNPb1Y5SVFneVh3ZC1kcnpVbm8tOUd3cmFJd3lpNTBMY2Z1TXpQRTl3QmFEWTJ1dEEyU20wajl2RXd6eGtuZ29FZw?oc=5) |
-| 2026-12-05 | [**Freshfields**](firms/freshfields.md) | [Updated Market Abuse Regime: A Practical Guide for Issuers (IX) — Internal Information Management: Need-to-Know and Internal Information Barriers](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR01pYW9WR3ZybFFlSU92clVocXNIVU93NEo1U0cyVVFSTE95ZGI0aVMtc3FrckZUSG9FWVVwcXJNV3JQVFlvc0FnTFBhanNGVXhBeFphSUNJNUdJUm0tUUc5eDNzSENmT213UTBvU0F2ZkZzOVQ3RDVfTUNZWTVUWUJxcV8yTzg0VU9iSTdXa1VrWjgwVVU2VmNpRDlsSDNJdkhVVVMtZzdRWWNZSnhQLUt6R3N3SHNLZlR2Zk14MmxObTI5bjJZTGpDUXR1RVFxM1YwTUN4ZlhmMVdIZlBVTQ?oc=5) |
-| 2026-12-05 | [**Ashurst**](firms/ashurst.md) | [Middle East Ensemble returns to Ashurst Auditorium](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTmhnYnphMGpidjRsWjdWZmtSNVE4VE1sMlM5TzVuaTFiTkN2SjNfdE5hdEVmTTBQU0g5alFGdWYwWkw4ZXlJN3RiX0lHRVFpMGhPeDZ5OVl0eXo2ZXM1d0RhVnJ5YlhhRnhlZDhJWHhyblNGUmdfbVV5TWttN2w5cDlzWG41ei1ndlZqaDFuSjVCb3I5LXRlNGtjaG9ucGFxOWotQTMxeFNySUxIZHhpak81YzRNU1hPdDdMMWczZndVUlJwZjRsTERpSjFPM1ZtX3A2Uw?oc=5) |
-| 2026-12-05 | [**Cyril Amarchand Mangaldas**](firms/cyril-amarchand-mangaldas.md) | [CAM Advised On INR 2500 Crore QIP By Urban Company Limited](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRlozeWRKZGYzeUxISHV6UC1QSFQ2UXdIWkpVbkJ6c19IZ0pFeV9GOUt6NHNFbFhiTXM4alBwMWRIaGhYZC1ELWt2WVZ2aGVOYlNqUkhrY3Y0ajd6LTBGQklBcjl6UU5LY0E0WElZZmMtZVdBUW9UczYyY0kyMFdDMlB4aHF0SlgwZzdKRXRjOUlHTXlLMU1tVlNfd9IBoAFBVV95cUxOVDRGR1dySlIxa09OODlIdjY1emxlWWo1R1AwTktEMVBiNG45TmpLdFZiMHE3UVltZ0o2X2dqWmtWYU9EOG85MEUzWkNiR214MURrdVBvd0FIUDJXcnVoS1RBQjMySlpiSEdadHJKM21WbjNpc28xRm95YzZORUE3R01xLWhjSHQwQjREM1NweXRpb1ZRSXNDT0o1TDNCcVNB?oc=5) |
+| 2026-12-07 | [**Kirkland & Ellis**](firms/kirkland-ellis.md) | [Mark McElree with Akerman Has Advised on $510M+ in Multifamily Deals This Past Year](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNLWFUdVluM1RZM3NCWjc5VkI0aGtnMVBTRll3S0h1czZNX3ZaNXJ1QXdCeHBRQXcyWlhibDF0SHlSaVh2VGpoUm1xbk02OWhhd3hMcTdkR2ZjVVRqcnFGZ1BxVW1QMkZyX2Z2b0JsRkhIVkNPcjBfcm1nMUU5X0pVNHU1V1pYZUpPWk5TUGFJRy1JaDFqQUV3WnVaZ0pRVFVrb2tBWTk5cUcwQmd4Uk9OMW1lQ2laQWpHR1dPMU9HM3d6akx4Um5LWlhXNEZGNVdLWHdZZlhSdFh6MjExVmlvVWhPMjk2QVNEc2Vva1ZB?oc=5) |
+| 2026-12-07 | [**Ashurst**](firms/ashurst.md) | [Ashurst Perkins Coie Appoints 48 New Partners to the Global Partnership](https://news.google.com/rss/articles/CBMioAFBVV95cUxOXzVJd3gyS3JUYURVOUpjSFRONHJ3NVd2Mk1jVUdJMmVIdHJ4LXl0TmNGQzFMUnZiNjB5Q19EalFIRlJFajI4M0hLNTZRLThQbTVfYXQ5UUR5a05qdm1DTGlPZWhTRXI0ZG1wRHRrenJsLTJMblBOVFpaUmd2Y2dMTUExVmZwVGtRbDM3ZVZkLUtjS0ZRWl9sV0p2eFpnNThv?oc=5) |
+| 2026-12-07 | [**Bird & Bird**](firms/bird-bird.md) | [Norton Rose recruits corporate expert for Beijing office](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DODB3X1RlZVl1MGxrQmk5QTF1YWNTQU1VcTFtdk1Qd3JlVlVpREdvdFBaSjlSamJneGc4c2o0TlBtZEhINWFxYkxGWUFOVTBLNU9USndwYU01UFZDMHhKOHZNZUg?oc=5) |
+| 2026-12-06 | [**Cravath, Swaine & Moore**](firms/cravath-swaine-moore.md) | [Houston Boutique AZA Bundles Cravath's Two Bonuses Into One December Payment And Lifts All Associates To Milbank Pay Scale](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQblNQT2lJbm03WFhjRm9KaE95YXkybEdUTUVWNVhrZzRuTmtYd0xkYm9oWFNkOWJjR3U3VFBQUzE2MEVRbF9qMDZTSW13ekRwOFRzSHc0V29LVUhRR20xY0thQXhXRWJQOXVYdk5RX2doMDN2OElvSWlPMjBlanJobjZRYXVDYU0xZFNHLUFjQy1jbUFwZk43LURaZUlLSHV2cXFNYy1nSGRWMWxpeUF5NjE1TW1pVy1LYjFueHBneUtuRkhhREttbzhyTGZ1UmJCNzBOOThFOXFKUndTenkxVUpwQVc?oc=5) |
+| 2026-12-06 | [**Sullivan & Cromwell**](firms/sullivan-cromwell.md) | [Sullivan & Cromwell Adds Executive Compensation Partner Jack Stratton In Los Angeles](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTGVsb2JBc3ZqR1hMWFZtZ1ZBMHFxcFk4ZGFJcFA0cTkzUnJZNDVINW5BbzVmYllsOVRDSEtVZnpRbmw2dWk1aUxwdVY2Z1BnWVZiR0xQUkJiWXkxd0dTYVdLTjVuZG5BRUNWVkUtYlY1WDl1YWJlLU5OaEkyZFNxWlhKcDlnODFCSHJrTGJJaWJyVkVjbTg0bWhwUmd2d05sdXZaVg?oc=5) |
+| 2026-12-06 | [**White & Case**](firms/white-case.md) | [Exclusive \| Icahn Enterprises Consults Restructuring Counsel as Debt Prices Slide](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdHBvZmxIVWJWeXBuRGZqaENFTGhCTVYxR0MtdFg4OUJfVFlnTm8wdzBxYkFzUkRYSXdZdDJaN29ZMEtUdV9qeWEwSjhfRG1GZ3NweFdFR2VyZC1jTlhzRzkxR0NGUm5kTThzNXNINmZvemQzLTNCMkwwSTFoNjZrOFlGSm85VURVNzgxaFo5VUtjS3R5YVR2Z25tYVNXamdvMzRWenlHdkhYbmdKN3V3Z09qMA?oc=5) |
+| 2026-12-06 | [**Clifford Chance**](firms/clifford-chance.md) | [Clifford Chance hires private equity partner in Hong Kong](https://news.google.com/rss/articles/CBMiogFBVV95cUxNcnhxdnpROWNHMVFILThhdEtTNXV2MUtwUjNIdVE4UHk1dDNNVVkwNVg1VFRDRzgtM0lLUWpXR1dPal8xcE9ObGZZRURVNHluX1Q0N2E3UVdPQ3F6U25EOGJBZlhUSWNUVFdZVGk5OFM0elhCN05MbGlBcVRRZjRWbHg3bGFmNzIwQTVrT09fenI2M01ObUNDQWtsNXZsUzNHa1E?oc=5) |
+| 2026-12-06 | [**Freshfields**](firms/freshfields.md) | [This is Bernard He is a seven-year-old dog who was found on the streets cold, frightened, hungry, and alone. 😢 Vets estimate Bernard is about seven years old because he was in such a terrible condition when he was discovered. He was cold, frightened, hungry, and completely alone. Now, he is safe, warm, fed, and loved while he heals in mind and body. Every single day, another abandoned, abused, or neglected animal in desperate need finds its way to Freshfields Animal Rescue. To help cope with the demand, the charity has launched its 2026 Christmas Appeal, titled One More. Deb Hughes, Fundraiser for Freshfields Animal Rescue, said: "Bernard needed one more chance, and thanks to our supporters, we could be there for him." She added: "Giving animals like Bernard new hope is what Freshfields is all about." The charity says donations go towards providing one more meal for a hungry dog, one more veterinary treatment for a sick cat, or one more safe place for an abandoned rabbit.](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSl8tdGU1ODhlaWRvOGhwNkliZldSZG5tNDhsemtPYldySnhtSy0zQXBtM0lWLXo3REVUWHR2MXBVdk4xZ0c4eTgwZzNtQ01rZnhISzZGbXR1TXVxMmlvN0h2U1I5TVU0Tk5sWXlXd21teGlQMHd5ZzAyWUJxYU00T0dfTXhrcTJVc1lSa2R5V1pVNThkZldNWVNGQ25fT3Y2Q0Jhd3IyLVJfTEdScDV6R09HaGlhMHJxRFRpc0JtdWFzQ3RoUm9Uc1plOUpiNUlyNDdBLXN4bVdTUk81blJmXw?oc=5) |
+| 2026-12-06 | [**A&O Shearman**](firms/a-o-shearman.md) | [FCA Quarterly Consultation No 11](https://news.google.com/rss/articles/CBMirwFBVV95cUxQNy1mbzBOVHcxTGEwbFQ4bERuaEthNG0tdERwaW5fd3lub2g0RXVIRHN1SEZmV0JUdG9TdFQzbzBRN0hoQmd6Mzk2MjMybkNIM1h5b0ZnNEd0Z2tJeVYzcTZQU0M1Q0V6eEptby1lQTVxNHZDa3VIZVF4MHJGeHAxVkxvUFhtSjJXaTBrNFFGcFJyU1htTE5DUmJILWZrWWJfMTNNeEJmVGlkMDFDV0lB?oc=5) |
+| 2026-12-06 | [**Slaughter and May**](firms/slaughter-and-may.md) | [Manchester City FC: Full judgment finally released](https://news.google.com/rss/articles/CBMie0FVX3lxTE5mSmp3Z05LT3kwM0NjbE5DRzBGUjM3YjJVRHhURTdWaTNCa3dzUGVPY3dpN0E4REZCZXJVSWFCd3ptY0FSZ1N2eWxqWk43WFRXUU1NOE0tSUVhUmRVNnZjSHY1M2I3YmRlb0lCMFhKQ3FmcXBLLVBWa1FpVQ?oc=5) |
 
 <p align="right"><a href="NEWS.md"><b>Full daily digest →</b></a></p>
 
@@ -69,7 +69,7 @@
 | [**Sidley Austin**](https://www.sidley.com) | Healthcare, regulatory, corporate | [Open →](firms/sidley-austin.md) | 10 |
 | [**White & Case**](https://www.whitecase.com) | International transactions | [Open →](firms/white-case.md) | 10 |
 | [**Ropes & Gray**](https://www.ropesgray.com) | Life sciences, private equity | [Open →](firms/ropes-gray.md) | 10 |
-| [**Cooley**](https://www.cooley.com) | Technology, venture capital | [Open →](firms/cooley.md) | 10 |
+| [**Cooley**](https://www.cooley.com) | Technology, venture capital | [Open →](firms/cooley.md) | 7 |
 
 ### 🇬🇧 UK · Law Firms
 
@@ -82,8 +82,8 @@
 | [**Slaughter and May**](https://www.slaughterandmay.com) | Corporate, competition law | [Open →](firms/slaughter-and-may.md) | 10 |
 | [**Ashurst**](https://www.ashurst.com) | Corporate, infrastructure | [Open →](firms/ashurst.md) | 10 |
 | [**CMS**](https://cms.law) | Commercial, technology law | [Open →](firms/cms.md) | — |
-| [**Simmons & Simmons**](https://www.simmons-simmons.com) | Life sciences, financial services | [Open →](firms/simmons-simmons.md) | 10 |
-| [**Bird & Bird**](https://www.twobirds.com) | IP, technology law | [Open →](firms/bird-bird.md) | 9 |
+| [**Simmons & Simmons**](https://www.simmons-simmons.com) | Life sciences, financial services | [Open →](firms/simmons-simmons.md) | 9 |
+| [**Bird & Bird**](https://www.twobirds.com) | IP, technology law | [Open →](firms/bird-bird.md) | 8 |
 | [**Pinsent Masons**](https://www.pinsentmasons.com) | Technology, infrastructure law | [Open →](firms/pinsent-masons.md) | 10 |
 
 ### 🇮🇳 India · Law Firms
@@ -94,12 +94,12 @@
 | [**Shardul Amarchand Mangaldas & Co.**](https://www.amsshardul.com) | Corporate, disputes | [Open →](firms/shardul-amarchand-mangaldas-co.md) | 10 |
 | [**AZB & Partners**](https://www.azbpartners.com) | M&A, competition, regulatory | [Open →](firms/azb-partners.md) | 10 |
 | [**Khaitan & Co**](https://www.khaitanco.com) | Corporate, commercial law | [Open →](firms/khaitan-co.md) | 10 |
-| [**Trilegal**](https://trilegal.com) | Corporate, technology law | [Open →](firms/trilegal.md) | 8 |
+| [**Trilegal**](https://trilegal.com) | Corporate, technology law | [Open →](firms/trilegal.md) | 7 |
 | [**JSA Advocates & Solicitors**](https://www.jsalaw.com) | Corporate, regulatory law | [Open →](firms/jsa-advocates-solicitors.md) | — |
-| [**Luthra and Luthra Law Offices India**](https://www.luthra.com) | Corporate, dispute resolution | [Open →](firms/luthra-and-luthra-law-offices-india.md) | 8 |
-| [**IndusLaw**](https://induslaw.com) | Corporate, venture capital | [Open →](firms/induslaw.md) | 10 |
-| [**Anand and Anand**](https://www.anandandanand.com) | Intellectual property law | [Open →](firms/anand-and-anand.md) | 10 |
-| [**S&R Associates**](https://www.snrlaw.in) | M&A, capital markets | [Open →](firms/s-r-associates.md) | 8 |
+| [**Luthra and Luthra Law Offices India**](https://www.luthra.com) | Corporate, dispute resolution | [Open →](firms/luthra-and-luthra-law-offices-india.md) | 9 |
+| [**IndusLaw**](https://induslaw.com) | Corporate, venture capital | [Open →](firms/induslaw.md) | 9 |
+| [**Anand and Anand**](https://www.anandandanand.com) | Intellectual property law | [Open →](firms/anand-and-anand.md) | 9 |
+| [**S&R Associates**](https://www.snrlaw.in) | M&A, capital markets | [Open →](firms/s-r-associates.md) | 6 |
 
 ---
 

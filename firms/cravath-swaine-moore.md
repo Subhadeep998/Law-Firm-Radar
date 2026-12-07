@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-06.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-07.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -17,14 +17,15 @@
 | 2026-12-03 | [Cahill Beats Cravath On Special Bonuses, Offers $200K ‘Super Bonuses’ On Top](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRXpfYkVKWXhaMGZEbWxFVzJBWmxUdV9EREtRWVdRRnd1SXlaWlBMa0pfSHlDVnNCN21adFM1TTdmMGhtaUtpQWVJbVdCejNZRHFidkNBMkNYa2xQbi1mU2UtTmVNdHpoRWtDTmY0dDJ6Ty11UUpyeXQ1ODNxazJPVWF6Z0s5UF9mYzd3clAtT0g0Z01pQkVPMV9PbXI4MExHX2RaVmxqb3k?oc=5) | Above the Law |
 | 2026-12-03 | [Merger On The Rocks? Cahill Says It’s ‘Incredibly Financially Strong,’ But DLA Piper Has Questions.](https://news.google.com/rss/articles/CBMixAFBVV95cUxNYkk4S3R3UEhLX3NxUndVV1l2S2UyLV9tOFozV2NZMHZ5Wk1YLWdDNXRQc0loRXIyYUxxVnFpNGFpMml5TFBEUm5ycHFpNjUxVmtqUTV6MDZld3dJLXpXZVRkUWw0ZkxUU0ZxQ1BmeGdLcG1ad2ZvRFVMaGZoYWhFTWJGTjNKck0tLV9kYmI3WTRqOVNDOGFUY09ZRjZYLVZIbkx4REszdERBTVN2MlBGb0dvcFpLSTc4UjJaYUQ2MlBoLTZ5?oc=5) | Above the Law |
 | 2026-12-01 | [BigLaw Bonuses 2026: Cravath’s Scale, Special Bonuses and Who Matched](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HVEpDZER1ZU92eXl3bndrOVBidUxuRF9UTjhOVUpmcE9fa3Nwbm9SaVVCQ0tnZjRTcUJ3UE5feTI1RmNETTFLVzhhSW14ZlJ3?oc=5) | Legal Desire |
-| 2026-11-30 | [A Magic Compensation Match](https://news.google.com/rss/articles/CBMia0FVX3lxTE9FY2s4Y0EyVW5obXNqVldReTEzZTNvOWE5MWNNZk1kOWtCLXNVSHJBV1lXb083OUlSZGpIZWhsS0lsckxIcUc5dmtIeGZlMTZzNGMtTUp5RzlfMUhVOUpMc0ZDYnRkaC1KRFBv?oc=5) | Above the Law |
-| 2026-11-27 | [Hogan Lovells lawyers paid less than Cadwalader joiners after merger](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbDRLNEVPeGg2STRwOGx0QVE3NzRodUJfMXQ5UHgxNDRtdWhhdzV3TVNOaFJFbno4anBKakNNN1hUWl9IRDBnVlcwR2RwRTlHQ3hlc2JnMlhtSlRpNXVsQWs4dEFEOUQ0VmgtTWZ4cnotRjRkU2REQnV2RGt2N19rRTR3WnFBM1dYVHF3OUVoVHZCSUc2NnBlSGVLbmpuaVp3eHRCVlEzMzM?oc=5) | RollOnFriday |
 | 2026-11-25 | [OpenAI taps Cravath litigator for court showdown with Musk over AI dominance](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRzJ1c09xSU9NV3J5RGI1Ny1hUkFmV1pURmljRHV5aldoS2tsaTdIMDE2RVBncFNpSmYtWW04eHh4cnlvR3N0Q3Y1MnNSVVNfNmVFUi1KMFk0eTIxclN6TkhhbDNvR2d3S0VncjJlUXhPODlvRVZhcGVGM1NoREFRTHc1QzFFMHlOdjNwSm1DalZ5WTJRa0pTb2YtVloxN3p3ZDNmZkF4bjNORkxJM3ozZlJrRFJSYTJ0cWVORDVmajFmbjA?oc=5) | Reuters |
+| 2026-11-25 | [City pay war heats up as bonus payout season arrives for US law firms](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZVB1TzE2QTVuVkVzcG1ERkxyQjZOdEdPWVY1QktVWFJRTFhUWXhTaXo0T2tNRWRxeU4zREY5U2tKSFl6aXBVdWRjS2xqZGc3d1dOU3VrcklVRWMxZFV1bEpxUko0MXQ0VUtmeGNLalh1LUtIaFJDM2RJR3RVaUJmckZRRkw5aFlwRENLeTUtUEVCVXE2WHA0Ng?oc=5) | City AM |
+| 2026-11-24 | [Cravath, Freshfields lead on Sanofi’s landmark $41bn Insmed bet](https://news.google.com/rss/articles/CBMirAFBVV95cUxPV1RYWGV6MjRiYmtmelVyLTQtbWxQM0lCcVhDWXRMRHA3SlNva0QyWWYwRDFadDQ0VWVDUXdpeXVfOVZsWjVVU0hmZkxldWd2dXNtdUdxRUFjMTIwUGVHOUhQelBobnFoOUt4RUs2NlUzVl9tbVEzSWZGeHJWbWVXcmFFSmJiQVZVM1ZCNTFlaGp0YTZ0Ujd6YzhLU1NVWUJNdkwxTGc2N0lEN1VX?oc=5) | The Global Legal Post |
 
 ## 📰 Latest news (last 7 days)
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-06 | [Houston Boutique AZA Bundles Cravath's Two Bonuses Into One December Payment And Lifts All Associates To Milbank Pay Scale](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQblNQT2lJbm03WFhjRm9KaE95YXkybEdUTUVWNVhrZzRuTmtYd0xkYm9oWFNkOWJjR3U3VFBQUzE2MEVRbF9qMDZTSW13ekRwOFRzSHc0V29LVUhRR20xY0thQXhXRWJQOXVYdk5RX2doMDN2OElvSWlPMjBlanJobjZRYXVDYU0xZFNHLUFjQy1jbUFwZk43LURaZUlLSHV2cXFNYy1nSGRWMWxpeUF5NjE1TW1pVy1LYjFueHBneUtuRkhhREttbzhyTGZ1UmJCNzBOOThFOXFKUndTenkxVUpwQVc?oc=5) | London Insider |
 | 2026-12-05 | [Foley & Lardner Matches Cravath Bonus Scale With Payouts Reaching $40,000 Per Associate](https://news.google.com/rss/articles/CBMisgFBVV95cUxQck5HNWlJS0h5UktpR19nRzIyOGJVY3F4SzNTOVN6YWhXcjJCeFRXb2U4NGZNbXNYWktRR2VtSmhVSEhpbGh0dzNBaWM3ek0tdDJTS2NYNWhKelppS1pjczVsWGh0eHV3TW1oc1JBVk5aSEZZbkdQNFZhZWJrT0k2eXJzYW1Kb0o0RUhLM1ZSdHI2WmFMOFpwU1l5aEtxUmFrZVBNUWtNT0FpV2hTcHMzeERR?oc=5) | London Insider |
 | 2026-12-04 | [Sidley Opens The Checkbook, As Long As You Hit 2,000+ Hours](https://news.google.com/rss/articles/CBMikwFBVV95cUxQT3ZDbDNINVZyY0Y3Tmczb0t0UE5tM2NpWHpacHpLWGJSQTBUcU84SzNNb3BjcjRBbXFfY0owM0JfV0tiTEpuSXc4Zjh4aWNwOHRLT0R6ZGp5NVNWdGVGdnlJVlR2dm1PdThLdnFhdWhoMzlBQVpLaDRTbEJmN3Y1UmloV1I0WG1pYno3Rl84R1B2RTA?oc=5) | Above the Law |
 | 2026-12-04 | [Trial Boutique Goes All In On Milbank Raises And Cravath Bonuses](https://news.google.com/rss/articles/CBMingFBVV95cUxQRFFIb2NEd1ctTUpGMnpoem1nVkd5WklHeXQwWGhKU3g0YVFGc0I5U0JXWnVCUTh6Rmd0c2xTaWtxQ0V4QVBISzlsdmNqTDdERGxLWlZ0Wnoyc29mcnlTU1ZiZDFxRVEtUE5rSmNoMWNSVURobjJWUlIzTTRrazhsblFXYU9USmx4T3ZxMWZPeXctX3R0cUtLUHlmUnM5UQ?oc=5) | Above the Law |
@@ -34,7 +35,6 @@
 | 2026-12-03 | [Cahill Beats Cravath On Special Bonuses, Offers $200K ‘Super Bonuses’ On Top](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRXpfYkVKWXhaMGZEbWxFVzJBWmxUdV9EREtRWVdRRnd1SXlaWlBMa0pfSHlDVnNCN21adFM1TTdmMGhtaUtpQWVJbVdCejNZRHFidkNBMkNYa2xQbi1mU2UtTmVNdHpoRWtDTmY0dDJ6Ty11UUpyeXQ1ODNxazJPVWF6Z0s5UF9mYzd3clAtT0g0Z01pQkVPMV9PbXI4MExHX2RaVmxqb3k?oc=5) | Above the Law |
 | 2026-12-03 | [Reindeer, Chili & Christmas Lights: A Festive Evening in Whitewater](https://news.google.com/rss/articles/CBMitwFBVV95cUxNdjdDQVNIZUdKVXJZSWw5Wlk2cV9pT0xMUnBiQVRDZkswU285REt1WHpwT3dzalF4SC1KYTc3eFBNNjZWZU44YjVnXzhYTTd5WFNzVlNrbl9nRU8yVUFaSm5aV3RSNVhJbEE3NXlLc3pHb2xobTZQR0xzRzlKWEk0TWFrbHhGMFU0LVpuWU1samRLYmpQejlMaDhqZ2Exekg2MGlwbVlsbFkyd3BNeU1KdFdGbE96VjA?oc=5) | WMSN |
 | 2026-12-03 | [Skadden Matches On Raises And Bonuses, A Week After Its Unfortunate Thanksgiving Memo](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc19pQU5jN3I1bEl5eGMtbk9RaDhacjNaTjBEdXJlLU90RzdXbmZYMnpBVzVDOUQ0ekZNWkFOdkgxSXRSNGNxamZFRlZwZUhtOTJjR2Y3ZTR5Mk9qT0tEREZ5dmtieTF4SnV1bXU1ME8zZW1xOW5zMWxVaWpnbU5aQ3FYNmxZU0ZQUFVFeGdiR0c3NWh5al9jVmJNRy1Eb2VMRk0zTjZRUUtqUjNnaGZRX2tDNlFhU1hW?oc=5) | Above the Law |
-| 2026-12-02 | [Julie Sweet \| Accenture CEO & Prominent Business Leader](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIam9JYTRXdlI2eEFxdUVwYXlSQ1BzdjAyZHhYbGtqcUs2TkNEczA0YmFQZlphX3dSVWhPWEJsYmJJRDVHZEhKeDJwZzktQ1l6cFFPVzNtYw?oc=5) | Britannica |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

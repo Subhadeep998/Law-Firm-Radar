@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-06.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-07.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,16 +25,16 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-06 | [Manchester City FC: Full judgment finally released](https://news.google.com/rss/articles/CBMie0FVX3lxTE5mSmp3Z05LT3kwM0NjbE5DRzBGUjM3YjJVRHhURTdWaTNCa3dzUGVPY3dpN0E4REZCZXJVSWFCd3ptY0FSZ1N2eWxqWk43WFRXUU1NOE0tSUVhUmRVNnZjSHY1M2I3YmRlb0lCMFhKQ3FmcXBLLVBWa1FpVQ?oc=5) | The Lawyer |
 | 2026-12-04 | [British Employers Explore 'Pre-nups' as Unfair Dismissal Settlements Will No Longer Be Capped](https://news.google.com/rss/articles/CBMibEFVX3lxTE0wemhfWmlxNmh0SUZHWUhWWFJwNmVlREZoRTAyc2JsM09HZ2xaOXpGYXVXOVNQWHdPM0xpSkFmeDRUd19lTUN4UFFNWkFOa0syeDhoZExPaTBTMzlCaFNJSlRVMzdjX09GQVNwbg?oc=5) | Carrier Management |
-| 2026-12-04 | [Freshfields boosts trainee pay as it records 62% and 77% retention rates](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT3VqS0JzMUJYeHJxdGQtSlYzSFBhN2xFNUtUek9qak1uLUN5Vm05b1RYY0kzZEpNWlg4eGtlOTEyMlN5UndyQ01lMG1QVU9kWUkzYUYxRFpzdGVSUXRKdUY3N2lZRlZOZGtpTUlYVzVDa1NLVkRhTl9rZUxsRG5CeXIxSXVWaVRGMUFjdndLWmU1MlFBaUxCbFFVUGwtRjhFM0lOWVhQbGFZZw?oc=5) | Legal Cheek |
 | 2026-12-04 | [EXCLUSIVE Freshfields raises trainee pay, holds NQ salaries](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVk96WEJxa01EaHhZMXluc1JfUk8xY2Y1OVJEZmE2YzZuQ29fNWlwcUZCcF9KaGpoVXRsSnk0QmlRQ2p3T0xHZ2Eyblg2UkdFM09sTmVtUC0xQ0pZMW4wY2R0S0JEVXZmbEFINXpfcVl0cENLRnpCUDFjbTdDSERwcGpqb1VaTllZbjlTZGFJVW04T2cyWWpfYWZMQXNneDQ?oc=5) | RollOnFriday |
+| 2026-12-04 | [Freshfields boosts trainee pay as it records 62% and 77% retention rates](https://news.google.com/rss/articles/CBMirwFBVV95cUxNSG02SkMyYWJ4MDFDOHp6SjFJcEtuMmpXdDJKbVZVbVZKUGpIRXB6OWYzdFg0TTBDbzkwdmR1TE1yaEdJc1U0RGtHQ3VaOXh2ZUF5NE85eWRrYzU0STdkbU84MHFQbENvWmQ5R091T1F0SHpqRDhTaTQ1bjcxSFVnOC1YMHR4VXR1S0x0ZDN2blJlVlFvOTh3NjRWRkotTG1wVXpVNWFDcDhyNzZLcUpF?oc=5) | Legal Cheek |
 | 2026-12-04 | [Fifteen years of widening access to City law: How serious are firms about social mobility?](https://news.google.com/rss/articles/CBMifkFVX3lxTE51TjlwcTNCaVFBOU15M3kzSTZXV2liNnBWWi0tbW5oS1ZsRktNUnVhUUFWam8xZ0lqcUlYM1dBeVNhUkRmLUViSkcyQjBOdEZSMHVqVlZwVWo4UksxYU1BRXNlVTI5THp2c2pxV2lieTB4eU1JYmZuMUxYbG9JZw?oc=5) | Non-Billable |
 | 2026-12-03 | [Slaughter Guides WTW, BlackRock On UK Superfund Plan](https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2tWcWVoRVRZYTA5am9iZC1tUW5VREJ2QlhnV3dZNFZXeDlLQ0htYTcwQXpPMHVtNHM2NFRUUzBlQlJPZ1FUb2dZdlh3VU5JLXRpWVNhdkhqbzBQWlZkUnhoSmRIRnhCREVacGc3VGloS3ZBNnhxb01IUXdKUHRQSW9hWVo4Zm8yZk5SR1RTRE5zQW9yZEHSAVZBVV95cUxNV1dzeWszSXRhYjJ1OVBUSDUxcFNTNllONEdaOGNqR1YyUEhrcFVTMFVkdzZDS2RQU0hDUVQ5Q2hoOFJvOHE1Tkx1NHJjN2NwLUJrZ1RKdw?oc=5) | Law360 |
 | 2026-12-02 | [Baker McKenzie launches £34k solicitor apprenticeships](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRDRCLVZxemZKalpRZm9qV2ZCanBsZGdQR0JkcjM3eFFwcGYyLXU5cGRLbFRzWXUtMnVYRkhtX2RFN3dXNTFSMUJ2WDlpR3dhMWZzOF9WYVdtblMyMnpYU2pmcjlvQzFxZENsV3ltRkNnZFJZTGZXRVZVN291YXF6bnd5aGlZTno4dlVMZHFPeVpiXzJo?oc=5) | Non-Billable |
+| 2026-12-01 | [Regulating AI: what rules are coming for AI chatbots? (via Passle)](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDBGbWh3cUtidjVBQ3A1dExGWVFsTEw1N2pVX2NVTXVVN01sY2Rjci0tcFhOUUNVb21qaWF1UTZQNE4taEVBdnRpX1ZtQ2JnRG9pNXNFLUpfMWlaWXoxazIxN09tLW55eHI3MEl4SFJuUENqbVFOWnVYVG1sOGNjdFhGa2tidGdrWWozdVBpdG1UWThIUDJLR2tfS0xBbWNfSUE?oc=5) | Slaughter and May |
 | 2026-12-01 | [Explained: Why Bradford's school halal meat policy is back in the spotlight](https://news.google.com/rss/articles/CBMiowFBVV95cUxPbTRmYS1sRkpOenp4TTdja1lCODQ5OUd2MklYcHVsaGNQYXFqRmxqNUtmc3dPa21wYk1fTk9kYURJTlN6ZnNVTURMeGR1Y0N0cXd0Vi1wMGROYUh6MDlGbHhSOHRNNFhWRGNPRTRVcUg2bzBfNDVDRlYwZ2FCWjJjdVNpeFpFenIzT3RWeG5kM1NMRU1kY25qLVVQQnB4dzhyM2lF?oc=5) | Telegraph and Argus |
 | 2026-11-30 | [Guernsey law firms climb rankings of advisers to UK-listed companies](https://news.google.com/rss/articles/CBMitAFBVV95cUxONllndEl1eEM0NTJVMW1LcEJ2NF9acnctcDE2YWhKTHQyVEEwVC1wd0oyV1RMR3ZmVXBrMUFVX0EzM3RYQy1vWGhTbm5WcXJVLWlna3UxeVVrcG1OOVhoYjg1RUExdzh3NVhZTUJWV2p3M1V6c2d1bEhFZGJPeHJwZ0lFaF80X3lUUmhfd1pPSGxEUndKYXZXcmFvWldyNmJPU2UzUThGdVI0UEM3WkF1RVZQRkg?oc=5) | Bailiwick Express |
-| 2026-11-30 | [Lord Bellamy KC](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NZXRNbUN2WjM0ZkhfN24tQnRHS19sNy02X25JTUZRSUdrWXUwTHlpcUk2aHptOXdvdUVpMGJ0UzJJNlg4dHFtN09xblhpYTJKOTQw?oc=5) | Monckton Chambers |
-| 2026-11-30 | [Carey Olsen Climbs to Joint Third in LSE Rankings](https://news.google.com/rss/articles/CBMiigFBVV95cUxQT1FuUkZZeUd5YUh1T0ZIV0tTNXlza1QtcWt6S3BYbEIzT19PRkxZT0NTTEtreG1Yeld2QjZmNUhoVnpzMlVLZlhrMmw5UnJORmMtaGFiVUhJYVR2eEpfQTNaOTQ0d2wzRWRxTjFnT19oSjRXR1RNbndyTmJHR3JxRXRmTkhFNjZoY2c?oc=5) | Wisevoter |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
