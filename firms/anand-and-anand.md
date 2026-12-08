@@ -12,27 +12,27 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
-| 2026-12-07 | [ALB Asia Top IP Lawyers 2026](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2Tm9UZGtueU5jcTZ0MEhldlRWSXNfS1VJVVlkZkZHelpzQU9RajBFQjVXRkp6QVFUdEFsYlFCNlhKVjdKb1o3bEN3Q1owZ1VaMmdiUDJyYWl5Zw?oc=5) | \| Asian Legal Business |
+| 2026-12-07 | [ALB Asia Top IP Lawyers 2026](https://news.google.com/rss/articles/CBMifEFVX3lxTE9SYXJ2T2Z1Q1lEdHhmSlNiMEh5bUF3V0ZkMGNLLWliaGZtSUp6eTFURGJyVHBNWEJnSDAtamhMbVBuVTVFOFdZdDFIc3F3bDRlbEt4WXRaZVFnY2ZiaXZwSEFyTUc5LTlyd2NJay1wakM4Vnp3TWx3aUZnYjA?oc=5) | \| Asian Legal Business |
 | 2026-12-04 | [T&S Law advises BLS Polymers on USD27m IPO](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qeGZiVTRvTnBQcmluWDlBbDFVeTRNY0c3eTVHOXluT21sRFhUNjczMl9iX1h2UFFjUEJYWDI0SDVTLVdRd0xVSlRybVQ3dkpVVUxNMA?oc=5) | Law.asia |
-| 2026-12-02 | [AnantLaw hires disputes partner to lead new Indore office](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjeDhBR3p3cGJTM3VhV3hkdncta3c3RENJVDYycVRJSjM5aDZranpYYWxWb2RPU3Z5a1VWY0dRYklRdUVKczVXSS1NU3NUdzNMckU0MWNMWDBvWE1pMkE?oc=5) | Law.asia |
 | 2026-11-30 | [Inttl Advocare’s Hemant Singh gets INTA President’s Award](https://news.google.com/rss/articles/CBMiYkFVX3lxTE93MkpfTkFBQVZmSjhlSERXVUw0Y015OVZYLXFwR0t6emcwZGRwbWxYamJHZnViZnRiZDJoLTJSNU0wZ3V1ZEJyX0VEWGdyNDVaQWVjRkx3ejR5bWtWVHNaMFNn?oc=5) | Law.asia |
 | 2026-11-19 | [BW Legal World Unveils Compendium of 325+ Most Influential Women Lawyers in India](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSDlpSFRSWFh2MlJnNWtjcnhOaDJNSHFtZkpiMklqeFBKQkpscDBMTllIYmwxZ2ZGTmFjR0N5S0FPMmg3YUVjTzNxNlZjdmhLUm81VnNiQXo3WTlLall1bjMtaVZwRlV0S3p3a2RmeERRUDU0OXBoVW1od3pKU3JBRDgzNW9jd2xMWjNudHczTlY1R0NiWEw0aXVhUXpnVU44eWh3dEVCVkxtYURVWkQ4TE5yTUhsdmlZdzlHamM1RDdPUQ?oc=5) | BW Legal World |
 | 2026-11-19 | [Ruchi Diwakar joins JSA as real estate partner](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fbV92LU5zYk5sSXpPd29ZU2Z0d1NxWno1RjRTc2VzdWVKM3hmcDhySDdUSk5Bb2dZU3dNbzRsVzN5N0E2cXZ3Y2NIb1dNdnpyMnZJ?oc=5) | Law.asia |
 | 2026-11-12 | [6th Annual Symposium on Pop Culture and International Law: Ownership of a Style - Ghibli-Style Generation and the Limits of Copyright within the Territorial Framework](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTW1DdFowMm9ZMWhTZlpFM0Vqbi13NkZGQnZoYU5WMkF2RnUxckxkRFZvNFFhVnEwYjVEaldJdVllNUVCM1BCM3YtNGlUcUN0M2hkV3Z5X0VCUUJPbkM2eTludzlDQ2twX1I2aHM2WFZCdk1pcWNDNFg4VkNoeFJIM3NHMjAxMnN2b2RrVkZ4RUJKYnhCNzRKMl9VaVVMZ3c1d3RMM19LeXZIRjdYS0NEZlNfblo5SUtfYnNmeE9wa2xMYXlDVWFHbndtWHpnMV9TNkFWQ2VGbUE?oc=5) | Opinio Juris |
 | 2026-11-09 | [Treatment of legacy personal data under the DPDPA](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPUlA1VjdhQ0lfUFNJTk5CS0p1WmxGUU1FNk5TVEdxOXg2RHkydElpcnV0cXlRdXpnWlVQVHBwRWdUZ3BVcHdYX25GVGY3Rll5VlRtbFN6QlFWUQ?oc=5) | Law.asia |
+| 2026-11-09 | [Annihilation or regulation: Path for superintelligent AI](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wMVc5RFhxU2pmSWlWYmoyWWM0a1ZTRlk0WXk3MUU0WVFYcmJDYmUzMlA4ejFZTUo1YnRUcXl2LXBpMGRYcXhKWmRtY2kydXkzTV9EVFpnOTlkcUJIbElSZ3NOWmdvQVk?oc=5) | Law.asia |
 
 ## 📰 Latest news (last 7 days)
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-08 | [Supreme Court orders risk warning labels on food packaging](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvOThieUJndUhqM3FNajY5NERVWkljUGxjbWR3ZFlrTWY0dWg3dXVGTWlDa3dlZ0hyYjVRTDBpemhsaUhjUTRHS1V3VzVYcklmWHdOMkpMaFhSQldPRmVocWl6VmNpNnpM?oc=5) | Law.asia |
+| 2026-12-08 | [Litigation: The Singapore option](https://news.google.com/rss/articles/CBMickFVX3lxTE0tVmxubFhGR3RNc05kMThjM1F0MzRHUzN0S3hsWTlqeGxBLU1GUFMxc0RVUERqRmt6Q3BHdkVBdXloSEVRTFNpcWNqZGVHY2VRT0RwQnlJam1hcHYtYXFwZjVXU3BUWDlDTUYxaW1aRXV5Zw?oc=5) | Law.asia |
 | 2026-12-08 | [NMC Health’s founder, CEO found liable in USD5.4bn fraud](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GN0dneS1UNzd2cnB2UFh3NWZwN3phQ19FQ0c3LV8xeTVwUmQ2SnlfZG9uZjU5Z01DTnRlQlVmZjJMZENnbk0zTS0wN0ZnUjB0cmhHNjBfZ2hfVmhBN2hQbTNHNmtnTU0?oc=5) | Law.asia |
 | 2026-12-07 | [ALB Asia Top IP Lawyers 2026](https://news.google.com/rss/articles/CBMifEFVX3lxTE9SYXJ2T2Z1Q1lEdHhmSlNiMEh5bUF3V0ZkMGNLLWliaGZtSUp6eTFURGJyVHBNWEJnSDAtamhMbVBuVTVFOFdZdDFIc3F3bDRlbEt4WXRaZVFnY2ZiaXZwSEFyTUc5LTlyd2NJay1wakM4Vnp3TWx3aUZnYjA?oc=5) | \| Asian Legal Business |
 | 2026-12-04 | [T&S Law advises BLS Polymers on USD27m IPO](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qeGZiVTRvTnBQcmluWDlBbDFVeTRNY0c3eTVHOXluT21sRFhUNjczMl9iX1h2UFFjUEJYWDI0SDVTLVdRd0xVSlRybVQ3dkpVVUxNMA?oc=5) | Law.asia |
 | 2026-12-04 | [Investors acquire 22% stake in SeedWorks NeuVeg](https://news.google.com/rss/articles/CBMiakFVX3lxTE9jX21lbE9IV0FSazd4Ny1OVlpKZFI1NHUtSTZfc1pIdjMtRk5WeW9CUDd1MDNrQUUtZzlZallpdERadi0yQlN3TU5XZGFUdzk1aVRwbktoTUtKMWlQcGFiZHVUaGZfN1Q0dEE?oc=5) | Law.asia |
 | 2026-12-02 | [AnantLaw hires disputes partner to lead new Indore office](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjeDhBR3p3cGJTM3VhV3hkdncta3c3RENJVDYycVRJSjM5aDZranpYYWxWb2RPU3Z5a1VWY0dRYklRdUVKczVXSS1NU3NUdzNMckU0MWNMWDBvWE1pMkE?oc=5) | Law.asia |
-| 2026-12-01 | [Foreign sanctions and pretrial enforcement in India](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FVTl4WDJpVV9VMEs5b1kwS2I1LUxhbDMtd0FkYmRFdmZBazhjRWZiazh0Mk9VYklwYWpURmRtZlZiN29qVFpmRnVkLU9IY2tKcU5MRm9mOUI1R0Y3ZkhJQ2lB?oc=5) | Law.asia |
-| 2026-12-01 | [India enhances foreign investment framework](https://news.google.com/rss/articles/CBMibkFVX3lxTE9EZGlkZzZMcUhvczJYb2ZjN1llVWRlNWFfS2lScmtPdC1CT0xjaVVveV93UEs5ZWY2QTlfM3ZtZENPYmUyZGhLNWNaYmFfNnFiTUttVE5aa2IzMmptcWFkQXphR25seTNncTlNUTF3?oc=5) | Law.asia |
-| 2026-12-01 | [India-Japan alliance drives EAAS adoption](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xaEEyX09yTzZyTl9qTS04dHRGYUxDbWlhNWlIUVpXZ1VoNkdIVW4zWWRIZGlXdGV6QjZ2ZHIwd2xPYXJwU0lOTmp5MDJVeFVsbjJxRUJJak1PYkJYdWUyZlFWZ2FKdzA?oc=5) | Law.asia |
+| 2026-12-02 | [Capital injection](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2MEV6dEFSNEZzbXRkYk5SdVZHLWdvTmdsdXB6ZFVZQlJvU0wyOGhRZzFhT1ltMlBIaHByd0hyQmx4b3M4SW1WRWpmMTczR1dYOGVtTlNFMk1aX2xYejZFN19xUkdjUHFkNFB3RjZB?oc=5) | Law.asia |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
