@@ -28,16 +28,16 @@
 
 | Date | Firm | Headline |
 |:--|:--|:--|
+| 2026-12-09 | [**Kirkland & Ellis**](firms/kirkland-ellis.md) | [Kirkland & Ellis To Fund 25 Two-Year Public Interest Fellowships](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzN1UjM2WGhKVy1GSk5nMk9tZ3JaRDBaYmg0RFpZTkNvekg3dHpPVXlxNHZQUDRiRkJ2QXNZaThvejFPeTZLNW9WcGJqSlpkS05palAwd3g2dG90NWlRVWdxVzNrdkszZHhSREhUb0pXb1J3YkNocXdVVkNwdXVBVUt3blk2OGVEVzRFWUhaV2l3V0FUc3BxYnV5MXdHcVh3TmlUVFNwS1VHaDd1WTBnQ2tCVlg?oc=5) |
 | 2026-12-09 | [**Latham & Watkins**](firms/latham-watkins.md) | [Latham & Watkins Advises WestView Capital Partners on Strategic Investment in In-Telecom](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdFVSYnFSOWNFVU02aVp1cl9jUUVJSGU5MTQ4a2N5Q19qYzJVelZqWlphNGFWMDVFRjJkdWhnaUluSGQ5QVBZNDMtNEdvLTFFYXJKRExjQWxreU5JS1FHbjREWVRXSjdiRUQ0NDNuUlJJWG1Tb0ZJcndJdE4tUlFndWxfd1pldmNRX0tGYU9WVWRlRzVoNWtOa0FqaGVDRjc1d28tS3lmMkNDZF9GOEFhdQ?oc=5) |
+| 2026-12-09 | [**Skadden**](firms/skadden.md) | [Links, Skadden, DFDL drive Macquarie-led $1.2 bln EDOTCO tower deal](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV0JTd1hrbzIxamJQLW9XaV9QVGZhdjVBblo5ZjNUZlNTYjg5Zi0zNDhGbmgxQ0hjZ1o3N0tpZEYwQjdNQVl5LUxxUzRvS0QwVXNCbUwzbjFiNjh2eDdCWUZ4enY3UjZTU21aTUh4RWxVWHVmY1ZyYkRtMDJIdHVCT1JvME5KdmRGSXdfbnRzbnNTME1uTWVoX21VT05SWUctaWMza0ZyODc?oc=5) |
 | 2026-12-09 | [**Gibson, Dunn & Crutcher**](firms/gibson-dunn-crutcher.md) | [SEC ruling gives biopharma dealmakers a new play: the CVR spin](https://news.google.com/rss/articles/CBMimwFBVV95cUxNallfMmw3VTFaOXExUUlKZXdnUE5pLTRma1VSa0tQSTBpOTA4R0IxbUwxcVZSamdtV0Z4UllRTE5xT2cyb18wNVdFVmVBd1hVWXF5NG1mbGxSb1N4eUYyck8zSlJ3QVhOekw2SkxXSkg4ZmFYV09PdWRxT1NSQ0pxNFJoR3VSQmRVdXI3QzZWVHVOZU5rUFFtdXdsTQ?oc=5) |
-| 2026-12-09 | [**White & Case**](firms/white-case.md) | [Energy drives Uncommon Creative Studio’s rebrand of White & Case](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc211elNWeWMxdzlNS0VhNUsxZ0k0ck5FSGJUcUlzMzNuRTlXUWRzSTlFS25nRHhVcXlfWlk5R1pZQXVXOE5VLTRuRDRJS3RyYWRoR0ZROV9wVHhMMHcyRm40Q2NBc0VrWjlzMm9HeUtucFVhbC1CS2JKU3Nqbzk0U0xaU3I1cGluYzNmS181SUkzc2gzUDZldEtmRmEwT1B0T3ZVVXVxaUt2eGxLdHd1WjJaSDFmS2s1NmhQS3R6VThZQ243Nzk5V1dR?oc=5) |
-| 2026-12-09 | [**Clifford Chance**](firms/clifford-chance.md) | [Clifford Chance advises Malaysian banking group Public Bank Berhad on the privatisation of Hong Kong-listed Public Financial Holdings Limited](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPemxwcmpHQmNQYjlwcXMxNjF1cUFKbnROVURUMTU2MHBHZGdTNjZWMlVWYzVvYm9ia21ldnppZi1HczZxRWZNVjB0YVU3ZnNjVkpveDZmdmx2ZTRlWTFVby13MHU4aXVLc2FYd09ZNmx2YWtnNzJ3OHllNVQzVmZQWmRMZFFhRVlpemdMcFNQNHBkQ21Ial9TQzFWSk5FZ2w5ZEg1czRNRmRhd2NxWHJubi1xdl95d2JhQkEySU4yRF90U3Jlc0JQMjRFUFNUQWVGbXRzNXNHRnpZd1YtTWFVZ2M4Q0hnTjU5ZGd2QlBHaXVSOEpFVVIxWWN3?oc=5) |
-| 2026-12-09 | [**A&O Shearman**](firms/a-o-shearman.md) | [Mayer Brown Hires A&O Shearman Duo to Launch Singapore Capital Markets Practice](https://news.google.com/rss/articles/CBMizAFBVV95cUxNLWUtUGU5a1hNZ1hTRnFELWhXRHdfc29obDU1WXBTclNrTFZ0dmxFVE9CM3RiXzJDSEVhRHNaeWIzRmkzek53NVkzbzdhcFNtMmFCOW9WOTViTzdET3pNaDdoa1UxQkdnZFRnbTNHM2R2Z2VRZERyVDdHXzk3aHNCcHh0dUQzX2gxZWdiVHhfQXpEYS1JeXc4SVhiQUp6Q1BjTU1ycWhMWlRUclVFZDhBRDZMVDJuQThPRkh5ODVPQXphSURPQ0QxYlhyNDE?oc=5) |
-| 2026-12-09 | [**Ashurst**](firms/ashurst.md) | [Ashurst Perkins Coie Elevates 5 New Australian Partners](https://news.google.com/rss/articles/CBMimwFBVV95cUxOcTlOa0RuU0hXMDNaZEluM3U4Z2o4WE5ybnctc1UyRFQtQWhWMkNhVE5tM1c5VURfU05BU0xVa0hLd3o1RGdFamlaNGotSGZpUkJmLVBSX2oxNFRRNGJiaEdyaGhMdW1Od1g0a1VEM1pXZHVLYnJzOEdqa083bWY5ZEVSWUMzUnBFN2d3a0VaRE5FV3ZsenJVbXZXSdIBWEFVX3lxTE1ESEc0WEtFbWpKN243WkwxMTduVDZlaDYtOUJjSElQdXUxOWZGcUkyWndHSjQtQjRxWUVEdVQ3dGNtQThGenh4X2V0YnFUeUVIWmx5dEEzY2I?oc=5) |
-| 2026-12-09 | [**Simmons & Simmons**](firms/simmons-simmons.md) | [A Quarter of Leading UK Law Firms Now Govern Responsible AI Use, Chambers Finds](https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzNhRno4TEotank2clYwWU90WC1maDdvNkoxNE5kbVZGVXROM2JuU3VmdURtaEFFbmdtUXktbG9iWWxhNlp4Tl9hVlJ4enRadFVhZkZnNmthZXZFSlV0UDY3dm1WUlVaSENnaU8xWnM1MHg1eWJMRXcyRjNsVzRZVWltLS1Ram8?oc=5) |
-| 2026-12-09 | [**Pinsent Masons**](firms/pinsent-masons.md) | [Ireland seeks views on implementing EU industrial renewable hydrogen targets](https://news.google.com/rss/articles/CBMiekFVX3lxTE0xQkZDWkZWbGdFVUlYTDVyV25JTGlMYk1QN182MU85S0duakJnWW0tX01FYS05UTBrdEdWQ1VvLW9oY3M3TXBQZEdLdlpiUXlMbUdUbGF0ekhZaW1yVHZLcFc4U2FLY1RmQ1RzaXIzTzE2MkFEcVRxaFhn?oc=5) |
-| 2026-12-09 | [**Cyril Amarchand Mangaldas**](firms/cyril-amarchand-mangaldas.md) | [SAM advises GEF Capital and One Planet Partners on Yulu Bikes' Series C Investment](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeThPQ0Z3OVp0MHVWUXNKclJ1N1ppMGNLODhLNmZPMERFLXpIZVZoSDd2Z2NqTVJXc1QtUFVoY0pIcldmOFoxZFV1MnQ5NDIybU1RcEhXTzBrSVZMVVFXbmhuZzdJMzFTM1d1OXRBSjBSWmF0NU1UZVIxNjF6ZF82bTRDWWdSN2hzQzNhQjE3R2lJemZDa0ZpZ3Y0d1c0R0xfTmlrMmg3ZjhLZ283djVFWGItQUUwZ014Y2xlOXlQZ0dZekdrM01zRzlOT3dNUEk0UWQxYg?oc=5) |
-| 2026-12-09 | [**Shardul Amarchand Mangaldas & Co.**](firms/shardul-amarchand-mangaldas-co.md) | [SAM advises GEF Capital and One Planet Partners on Yulu Bikes' Series C Investment](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeThPQ0Z3OVp0MHVWUXNKclJ1N1ppMGNLODhLNmZPMERFLXpIZVZoSDd2Z2NqTVJXc1QtUFVoY0pIcldmOFoxZFV1MnQ5NDIybU1RcEhXTzBrSVZMVVFXbmhuZzdJMzFTM1d1OXRBSjBSWmF0NU1UZVIxNjF6ZF82bTRDWWdSN2hzQzNhQjE3R2lJemZDa0ZpZ3Y0d1c0R0xfTmlrMmg3ZjhLZ283djVFWGItQUUwZ014Y2xlOXlQZ0dZekdrM01zRzlOT3dNUEk0UWQxYg?oc=5) |
+| 2026-12-09 | [**Sidley Austin**](firms/sidley-austin.md) | [Weil partner backs out of Sidley move to join Paul Hastings](https://news.google.com/rss/articles/CBMiswFBVV95cUxONWo1ZFFmSFQ5M0pkS192SXRIdkNvOUNpX2NpbUluc2lYY1RVbllSTGxoU0ZJckxRd0F2NFR0R1dXTWlJVjhYZHppcm53OE90QnA2ZmNKQUpNSEtiUmxpVVRiTi02Z056V0NFM3c5dlRMbWhFOUVSb2NKVjUybnFiOHhCWS10ZXBpZTlEclFPbVJ4cEpIQUh2aHdCMUNwbjJMcFkxbW9ZcW5ITjFVZFNQSHd0bw?oc=5) |
+| 2026-12-09 | [**White & Case**](firms/white-case.md) | [ICLG - Data Protection Laws and Regulations 2026](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbFdqUmVVMzB2RFdnZm1TWjVvM2RMaDhWeXliN1NycGNPYjU0dXF0R2lwYnhqeldsaFRkMmNVMklJcW41YXBtODVRdEkyY1dibjBVZ2F3M3ZUckdHQXljTll0Qlk3N25PN1FzUm56ODdmX2h2Vy1CRFg4dlAwcGNLdDFySWZIM01OSjcybWRjMVQxZXNUUENWbA?oc=5) |
+| 2026-12-09 | [**Clifford Chance**](firms/clifford-chance.md) | [Clifford Chance advises Gentari on KKR's investment in Gentari's India renewables platform](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQS0tb3lYSEhiOWt4TjJDdjZUdTZ2QW52RlJOM1ZYU0I1R1JSV3RYalhLVTdDTk5KTEZkak5EX3FKZGt4LUZqODloY0hocWFzSjY5aUtCWkNpYW9TZHhtendqTGhiVldVVmxjaFcxUXpBdGd2Tmx5XzJCUld1bGM2NUl0cUphcUR5RG5jdkNSSTdHZERaWUEzTzd6TVlWNndLVmEzVnhFOEJmZ1E1SHdDSHpBcnBkNlVjdXYzdzlfdjlmaFZaaFJHeWk1aTJsbjFzWDFsTWY3eGN4UQ?oc=5) |
+| 2026-12-09 | [**Linklaters**](firms/linklaters.md) | [Linklaters – UPC 2027](https://news.google.com/rss/articles/CBMihgFBVV95cUxNdXFZVzc1TXcwbElsMEE2dmNTWXZ0RmRoVXQtT0hZV3BmSlRvY3RIQ21qdHVMSDk3MUxmWUVhLVg3RmtLRXp3X3VfZjhKZWhDMFhPVzc3RDVtUlRjbm1qUDYyRGUtMG5PbFJDS1kxY202SEVGdW9rZE9TVXNGVE1mQjRacjF0QQ?oc=5) |
+| 2026-12-09 | [**Freshfields**](firms/freshfields.md) | [Diverging paths: English Court of Appeal confirms that ICSID awards cannot be assigned](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWTZkZ292ZlhrSzNpLXg5S2NoZ2FVVm1Hc1ltemVKbUVUZ3Z0d0N3VlIzX0o5VU01RFhDQVpwNG9idE5DWG9xQ0NQVUZrMllfa2lCakVwNHg2N1VvN3FSZjZ6THUzREpNdHdNZlRQYXk3X09hV0tGRXhLd3Vrdm9XX1dFRFdzSFg3N3dIXzFvNXhxcnBiYTk3cVNmcUU1ZUZOOVZPQm1yekwzV1k1dm9lTjVQYU9xOERTV3hXaUFpSTNRVWctc01sdXVRRkh5bXRIRFp4WlAwTUEySWt2Y01zc1BrNC1CaUZJSDU1amlsZw?oc=5) |
+| 2026-12-09 | [**A&O Shearman**](firms/a-o-shearman.md) | [A&O Shearman – UPC 2027](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRnhJcWFFNDM1SEpsc29BZlY2LTFhZ09lcXFNZzB2T1NjOTBkQlRSeHI2Vm1TeExOeEIySE1hU0tmNnd5WmJzTTFnTmttb2tZY3dJeEp5bFN4Y0NnbGJFRldTX21OeTNucDM2TVVBT3dDX3BvNkVyT3hqaDRKMkpWMXg3cEk1THI2?oc=5) |
 
 <p align="right"><a href="NEWS.md"><b>Full daily digest →</b></a></p>
 
@@ -79,11 +79,11 @@
 | [**Linklaters**](https://www.linklaters.com) | Banking, corporate law | [Open →](firms/linklaters.md) | 10 |
 | [**Freshfields**](https://www.freshfields.com) | M&A, disputes | [Open →](firms/freshfields.md) | 10 |
 | [**A&O Shearman**](https://www.aoshearman.com) | Finance, corporate law | [Open →](firms/a-o-shearman.md) | 10 |
-| [**Slaughter and May**](https://www.slaughterandmay.com) | Corporate, competition law | [Open →](firms/slaughter-and-may.md) | 9 |
+| [**Slaughter and May**](https://www.slaughterandmay.com) | Corporate, competition law | [Open →](firms/slaughter-and-may.md) | 10 |
 | [**Ashurst**](https://www.ashurst.com) | Corporate, infrastructure | [Open →](firms/ashurst.md) | 10 |
 | [**CMS**](https://cms.law) | Commercial, technology law | [Open →](firms/cms.md) | — |
 | [**Simmons & Simmons**](https://www.simmons-simmons.com) | Life sciences, financial services | [Open →](firms/simmons-simmons.md) | 10 |
-| [**Bird & Bird**](https://www.twobirds.com) | IP, technology law | [Open →](firms/bird-bird.md) | 9 |
+| [**Bird & Bird**](https://www.twobirds.com) | IP, technology law | [Open →](firms/bird-bird.md) | 7 |
 | [**Pinsent Masons**](https://www.pinsentmasons.com) | Technology, infrastructure law | [Open →](firms/pinsent-masons.md) | 10 |
 
 ### 🇮🇳 India · Law Firms
@@ -92,12 +92,12 @@
 |:--|:--|:--|--:|
 | [**Cyril Amarchand Mangaldas**](https://www.cyrilshroff.com) | Corporate, regulatory law | [Open →](firms/cyril-amarchand-mangaldas.md) | 10 |
 | [**Shardul Amarchand Mangaldas & Co.**](https://www.amsshardul.com) | Corporate, disputes | [Open →](firms/shardul-amarchand-mangaldas-co.md) | 10 |
-| [**AZB & Partners**](https://www.azbpartners.com) | M&A, competition, regulatory | [Open →](firms/azb-partners.md) | 8 |
+| [**AZB & Partners**](https://www.azbpartners.com) | M&A, competition, regulatory | [Open →](firms/azb-partners.md) | 10 |
 | [**Khaitan & Co**](https://www.khaitanco.com) | Corporate, commercial law | [Open →](firms/khaitan-co.md) | 10 |
-| [**Trilegal**](https://trilegal.com) | Corporate, technology law | [Open →](firms/trilegal.md) | 6 |
+| [**Trilegal**](https://trilegal.com) | Corporate, technology law | [Open →](firms/trilegal.md) | 7 |
 | [**JSA Advocates & Solicitors**](https://www.jsalaw.com) | Corporate, regulatory law | [Open →](firms/jsa-advocates-solicitors.md) | — |
-| [**Luthra and Luthra Law Offices India**](https://www.luthra.com) | Corporate, dispute resolution | [Open →](firms/luthra-and-luthra-law-offices-india.md) | 9 |
-| [**IndusLaw**](https://induslaw.com) | Corporate, venture capital | [Open →](firms/induslaw.md) | 5 |
+| [**Luthra and Luthra Law Offices India**](https://www.luthra.com) | Corporate, dispute resolution | [Open →](firms/luthra-and-luthra-law-offices-india.md) | 8 |
+| [**IndusLaw**](https://induslaw.com) | Corporate, venture capital | [Open →](firms/induslaw.md) | 4 |
 | [**Anand and Anand**](https://www.anandandanand.com) | Intellectual property law | [Open →](firms/anand-and-anand.md) | 8 |
 | [**S&R Associates**](https://www.snrlaw.in) | M&A, capital markets | [Open →](firms/s-r-associates.md) | 7 |
 
