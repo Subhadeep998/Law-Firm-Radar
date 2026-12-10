@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-09.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-10.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -18,8 +18,8 @@
 | 2026-12-09 | [CMS Legal – UPC 2027](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXhhSUlkd05jRkNGeEV6ZWY0VjZ1ektDTFd4dUp4UF82amtJeVk1bHVyaGVNaXRTcU5FLXB2emVFbVRNX19TWUZrU2U0bnl1OUl6M0JtMTR3VkFqTVRjTVQ2cXJyMkl6MDl1LXZyS2lDQkhyMXZ6RGludThJODR1WUl3ekZFQQ?oc=5) | JUVE Patent |
 | 2026-12-07 | [Norton Rose recruits corporate expert for Beijing office](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DODB3X1RlZVl1MGxrQmk5QTF1YWNTQU1VcTFtdk1Qd3JlVlVpREdvdFBaSjlSamJneGc4c2o0TlBtZEhINWFxYkxGWUFOVTBLNU9USndwYU01UFZDMHhKOHZNZUg?oc=5) | Law.asia |
 | 2026-11-25 | [Show your prompts: Lawyers ask clients to come clean about AI](https://news.google.com/rss/articles/CBMif0FVX3lxTE9JRUdZUjlZYjlLRlZwSHg5d3l4SEJyNzRxUVlmWll3VU5IcW1kT2xtQW9odGx2N1ZOeDV3RllWX0lPTDdJSVpTT0EwaTZIdm9jcGM2aC1OTVRzLXZLb3ZmWHFBbFFyaTlsNmlsLXFPLVo3aGF6X1dRRkFLS2wtbnc?oc=5) | Non-Billable |
-| 2026-11-24 | [TMI Associates Opens in Los Angeles as Japanese Firms Expand US Footprint](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTGdSdVFlNTh2djVpd0laTk8tZjVUSXRQSVFTZjNSZzRQdDdqbzFDUjNUdUFNLVhXWE9zU0ZYSFdwWDNndnNCbHNhd0JlbnF5N0VIdGJXUTdaY3NZMWExMl96TVU0S3JWMG04TnV6SDNyY2thYkhKWVpSRmVjaEtfVmdoQ0V2UkROSUtqblZrRUJOdmsxR21jNENILWJSQlBKbGk4ZHhKV2t1R3ZVM3RnVWg5NmhPNmhLcVhUcWEtOUU3dFU4Wmc?oc=5) | Law.com |
 | 2026-11-20 | [Mayer Brown Opens Abu Dhabi Office With 5-Lawyer Team](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX1A0RDFWQzlTQUp3ekpoZFY2ZERwRkx0VDRJXzljYjJCRS01akRXSHRHc185MXMyMlI0YkkydWFOUzN1dnRXUThZa1Q5SnI0TWIzdDlObkQ1NXFFekdMb3hUZ2JiVHFYSkVRZXVVTXMtXzlPUzJqdEEteTA2bzRIczhUaGF0Nnd3Y2xmWkZDLUdVNFY3ZHhRVHp4ZUYwZ3llYTZidlZtTXNlTHM?oc=5) | Law.com |
+| 2026-11-19 | [Bird & Bird: one year in Portugal](https://news.google.com/rss/articles/CBMiaEFVX3lxTE53QmprTkhTWERLZzFGcFNfZ05KOTFGbE80bTNad1ZFMUpSTGVsaUN6LWRsOXg4aEFYUGdtTjNBTnRTZEh0SFQwdlhVcTBsdVhyYmhHcDRVcDhreTRYV2plUkt4WVBtZ0VC?oc=5) | Iberian Lawyer |
 
 ## 📰 Latest news (last 7 days)
 
