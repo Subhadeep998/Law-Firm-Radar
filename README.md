@@ -28,16 +28,16 @@
 
 | Date | Firm | Headline |
 |:--|:--|:--|
+| 2026-12-11 | [**Kirkland & Ellis**](firms/kirkland-ellis.md) | [Cleary, Kirkland, Simpson Thacher advise on Advent and Bain’s proposed takeover of Melrose](https://news.google.com/rss/articles/CBMi0AFBVV95cUxONnZnMkhOa2RDV1pKSDB3NzVSX1puQ0FuUEhzQl94eGg2ZDZOdUZuMkFuTkJzMHI0WWdHRDNTc1NRY1ZoUFZNUFBuUzdhLTY2bEVYWE1QX2J2RnJOUFVhNjY3UEY5Nl80Q0dKRmgxcTBGdF94NVpCdUdhdl9mT2stc2JjOTZPYVNMR1ZpSVAtek13UklDQXFhZ0UyWk1HaWFWWEFid2JkNy1YNmpqRUJMRGFSYUhwSGptRHN3ekhDYlZabldPT3FZamtaR0IzN0xr?oc=5) |
 | 2026-12-11 | [**Latham & Watkins**](firms/latham-watkins.md) | [Watkins Advises Perimeter Compute in US$41 Million Seed Financing](https://news.google.com/rss/articles/CBMimAFBVV95cUxNYjVia0hUSjNMZHFic0l4ZjhpV1UzaU5wMGo1YUZCRGgwc3cxSkJUT3dCYVdBb3h1TVhkRjZxblA3Q2NnWUZHS2lfMXhHOU03MEpPWm9yMzdGSzd6d0tnQ29NeVhLVTlnWV9fQWxyUHo3OFFDSm1oUGZmeUM4U2ExRkhRZHJqQWRHaU95emVFaDN5c0Fsd0VFXw?oc=5) |
 | 2026-12-11 | [**Skadden**](firms/skadden.md) | [Skadden, Gibson Dunn guide Samsung’s USD14.5bn Modexus deal](https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xU2VHZnMtMEhwb1hzeDVxUDBBLW9OMEtqVzFfMGc2VGo0ZExkVG1KV0lFWjZ0aWdEVUJiSEdQNmVSWk9wYzlKWnFrN0NZRXF0b3I3ODY2X3RWQ2VKeXhSNlRPendjdw?oc=5) |
-| 2026-12-11 | [**Sullivan & Cromwell**](firms/sullivan-cromwell.md) | [Slaughter and May matches Freshfields with £66k trainee salary](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYkpmUGYwMVEtTkN1Zy02X1hySWdfY3hvSTdfV2RKY1FuRGNVWW9zM1preHJrcWp0LW9NeHBMLUx5azZvLUdSOE1XTVIxbEpfb0ZWWUFzMTZ3SDVwRG9LYWdId211bGRFOVl4RHRKTlBxY0toTkVaal8xaUNWXzNZajE2TVhRMWdqSmZPN3RNNHZkSjV5ZjdYempIVUNFZmpBd2c?oc=5) |
+| 2026-12-11 | [**Sullivan & Cromwell**](firms/sullivan-cromwell.md) | [Sullivan & Cromwell Matches The Market On Bonuses, But High Billers Are Still Waiting On Those 'Enhanced' Bonuses](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQckJ4ZTVPQ1M1bXhybjNMODJRU1M0cFl5TmxDZUhJNmx3eGdaR3BOSU9mSmxKQUctcVhJTHV0M1VTajZWN0JjV1VfeXRFUEtQNkFYUUUwQ2l0aF9OVkpOWVZUWGczTlBOZG1jbjMtT2JlTjJGQUlFWVhUSy1zd3hRcGZVdmZoeG5mQ2VidDU4Xy0wY2Q5bEpfanFUYTBjY2hPNTdOcU84enlhSzVmVGNWT2g4YWloSHE1R3k3LUFFaFNXOENBdXVHR0xEUElOR2lvZlJDajlBOUI?oc=5) |
 | 2026-12-11 | [**Gibson, Dunn & Crutcher**](firms/gibson-dunn-crutcher.md) | [Skadden, Gibson Dunn guide Samsung’s USD14.5bn Modexus deal](https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xU2VHZnMtMEhwb1hzeDVxUDBBLW9OMEtqVzFfMGc2VGo0ZExkVG1KV0lFWjZ0aWdEVUJiSEdQNmVSWk9wYzlKWnFrN0NZRXF0b3I3ODY2X3RWQ2VKeXhSNlRPendjdw?oc=5) |
-| 2026-12-11 | [**Sidley Austin**](firms/sidley-austin.md) | [Shardul Amarchand Mangaldas, Sidley Austin Advise On Poonawalla Fincorp's Rs.3,000 Crore QIP](https://news.google.com/rss/articles/CBMikgFBVV95cUxPeWdoaXQ5QWFqWHNwckN2dG5CVWpXX3lrN01jQ2pJY1NwOFUwLUF2eGx0S3FhSm1tSFdQdU5ybVBGSFR4OUtSdzFhdzBiVUZPNmlrOWpMX25uNF9rel8zUktQZlZSUV9rUlNmaUZHTEUxVUpaUjJVTHVXNmJ4WUN1YzUybHMyZjQ0Zmozb0VMWGRzZw?oc=5) |
+| 2026-12-11 | [**Sidley Austin**](firms/sidley-austin.md) | [Sidley, Lowenstein steer Marubeni’s Kitsch acquisition deal](https://news.google.com/rss/articles/CBMib0FVX3lxTE1IRDYyNnN6ZGd4aWVnM3phd3BEVVl6MGt0NFNiU1lZVWhlel9Lc0JVbHppRjJ3SFFJV05JenVkTzV0Wk1hWS1lSDl1Ny02T05JVEwwcDJwWVRNQXhCX2xqY1gwa2M0WFFvckd5SjRJcw?oc=5) |
 | 2026-12-11 | [**White & Case**](firms/white-case.md) | [King & Spalding, Vinson & Elkins and White & Case among firms to announce promotions](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0ZleGZHel83Tm9pTmphTndiN01Ub2NiMThoWkxBZmZiY05wZXFiVW4zX3RQNlVJMkNNUm9fN0o1Y0I0UE5LNEtjUlkzdzFWdW9jUDhvcGlVckpHQzhTM0pzajZCODA0ekdOTk03ZDNRZTBtdlR1OG9SanNwNE94ZmZQeElGbURLdjFCdmpUZC1uNFRLT05nX2dOMlpqRGR4SFptVDVKOVFiUQ?oc=5) |
-| 2026-12-11 | [**Clifford Chance**](firms/clifford-chance.md) | [Lawyer goes full Top Gun as he leaves Clifford Chance](https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2QwanZrV01FNjhiYV9CV0VMWnRJMW56UC1IZVN2TTJjZEQ0anZwX1ZyQkFVQWt0ZmtiZWRzek5LNU5hUDFybldMSGpvVUV5eFhrS0VfT3hON2Uya0MxM25LMzAtM1pxckdTUzJPNTdrYWprQ3M0TWl0aDlwX0E5SVg0amJKcHZVaExYdDlyb1VPcC1kdk5B?oc=5) |
-| 2026-12-11 | [**Freshfields**](firms/freshfields.md) | [Product Risks Today: How the proposed 'European Product Act' would overhaul the New Legislative Framework](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOY2ZQaHRMaHQ5THdLM0FBTUNBb2tUN3FwcFFSTHdOR0N0QVF4S2JEbC1ZWm5mLUo4Sl9Wd3ZOa2MxV2RaQW1MYVBWSGMxV1FXTHV5VXlkdHhOWTRNRUo1LTBlbVBGdk1FN2RfY1hwU19Lbm5KWGNHRmtQMFFlWDhmMk14eDZzVUU4UjF6WjNRVTQxMXRzNXVzT3NPb1UteXRIV3pnR2IyMHFuVXBJaE9wOV9FWklpbE1LR21QWXdBNFpsTUd5LURsQVYxUGlNVFVnZ2ZQTnFmUXdmTVJIa0s4b0RJRE96bml6N2lUSQ?oc=5) |
-| 2026-12-11 | [**A&O Shearman**](firms/a-o-shearman.md) | [Spain's Data Center Royal Decree 1032/2026: What Changed](https://news.google.com/rss/articles/CBMipgFBVV95cUxOc21sSl9kTkJQWnl4Y3V0bXRZUHNqQnRfa2JYdmlZb2tnNk5OOGZETUZVYkRPcW1yNHNUVGt5d2EwaUNSN0Eyd1RMUWEzeUo5YThpNmNHWng0U2NXZ3Y0czBueTNfY09FcGdxS1VIbkJVbXc5M1lVNWNvenUxTzU3a3FzZFJPUy1jbUU2OTI4eHNpMnFDZUZwbXV2TGE2ODlqT1dVZEpR?oc=5) |
-| 2026-12-11 | [**Slaughter and May**](firms/slaughter-and-may.md) | [Slaughter and May matches Freshfields with £66k trainee salary](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYkpmUGYwMVEtTkN1Zy02X1hySWdfY3hvSTdfV2RKY1FuRGNVWW9zM1preHJrcWp0LW9NeHBMLUx5azZvLUdSOE1XTVIxbEpfb0ZWWUFzMTZ3SDVwRG9LYWdId211bGRFOVl4RHRKTlBxY0toTkVaal8xaUNWXzNZajE2TVhRMWdqSmZPN3RNNHZkSjV5ZjdYempIVUNFZmpBd2c?oc=5) |
+| 2026-12-11 | [**Cooley**](firms/cooley.md) | [Cintas/UniFirst Merger Challenge: Antitrust Lessons for Merging Companies](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTE5iRHAwWjFmOUNmR2Y2TGpMRlBsNXRqSmM5aFB1ajFCdUhCM1JhaXY2T0xWaFd6SDJuRW8wUEZobTlGcWlYS3k3ankyVFdzNm8zZEZYWG1kWWFNckVfRUxjOEIxa0JuVm9EbU1LYXlVejR6Q3BqaWRCZVpyNzBkeQ?oc=5) |
+| 2026-12-11 | [**Clifford Chance**](firms/clifford-chance.md) | [Clifford Chance and Tenacta Legal Advise on CZK 3 Billion Acquisition Financing for Kaprain](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWEFFUTBZRjNIREpSRkJIZkxoWWdsaFJBZEFZcm9ZWmc3OHJUYVRJX2VTOXFXS3VlWHI4QU5IUl9tWjR5NFpMRThmVlpFMjluUTdUdHZzVmhNUU1jWlRIb2w3UXQzc2dBVlJlREVNZ2MzdllrdzQyTFRFX3ZzQWlSYzkyQnJ3NjNaWFVUSy00RmVhVTJOZDE2dE5ieEtxM05qd1FqbUtzTjREY3ZoTGpGY245TXVhenEzTGIzY1lrUEtSSjlibUYxeFUwNjFmSWRXT0E4YkI4aHRIVWp2U0E?oc=5) |
+| 2026-12-11 | [**Linklaters**](firms/linklaters.md) | [Slaughter And May, Linklaters Advise On £1B Logistics JV](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZkx4V3lFenhkSm9Sc0dOVGQ3TjNvX1VPeWxWeVN2YktDTE1ndmN1NjJDUW9Tend6Yl9MTGlFZVNKNFhycllNbzI2MVRVSmg4YWd4Y2h4OENMN0xtam5raS10dFBnVVNNeHRmYlZHOEU1Rlo4a0xvVFpwSmlBbTVLcC1pQVhEQTFjbDd1cndhZDNoalU0YTA5R2xn0gFWQVVfeXFMUG5pUTJjc0U3OWVaS1JPLW5Ob2pGZWxSaHpSSmk0bGZhWENhV0dmUlVJN0l0YnVFZmZraTN0M0JSYzVWN3FjUzh1dzFEN3VKVEVfRWVYZ2c?oc=5) |
 
 <p align="right"><a href="NEWS.md"><b>Full daily digest →</b></a></p>
 
@@ -79,7 +79,7 @@
 | [**Linklaters**](https://www.linklaters.com) | Banking, corporate law | [Open →](firms/linklaters.md) | 10 |
 | [**Freshfields**](https://www.freshfields.com) | M&A, disputes | [Open →](firms/freshfields.md) | 10 |
 | [**A&O Shearman**](https://www.aoshearman.com) | Finance, corporate law | [Open →](firms/a-o-shearman.md) | 10 |
-| [**Slaughter and May**](https://www.slaughterandmay.com) | Corporate, competition law | [Open →](firms/slaughter-and-may.md) | 8 |
+| [**Slaughter and May**](https://www.slaughterandmay.com) | Corporate, competition law | [Open →](firms/slaughter-and-may.md) | 9 |
 | [**Ashurst**](https://www.ashurst.com) | Corporate, infrastructure | [Open →](firms/ashurst.md) | 10 |
 | [**CMS**](https://cms.law) | Commercial, technology law | [Open →](firms/cms.md) | — |
 | [**Simmons & Simmons**](https://www.simmons-simmons.com) | Life sciences, financial services | [Open →](firms/simmons-simmons.md) | 10 |
@@ -96,10 +96,10 @@
 | [**Khaitan & Co**](https://www.khaitanco.com) | Corporate, commercial law | [Open →](firms/khaitan-co.md) | 10 |
 | [**Trilegal**](https://trilegal.com) | Corporate, technology law | [Open →](firms/trilegal.md) | 9 |
 | [**JSA Advocates & Solicitors**](https://www.jsalaw.com) | Corporate, regulatory law | [Open →](firms/jsa-advocates-solicitors.md) | 1 |
-| [**Luthra and Luthra Law Offices India**](https://www.luthra.com) | Corporate, dispute resolution | [Open →](firms/luthra-and-luthra-law-offices-india.md) | 7 |
-| [**IndusLaw**](https://induslaw.com) | Corporate, venture capital | [Open →](firms/induslaw.md) | 7 |
-| [**Anand and Anand**](https://www.anandandanand.com) | Intellectual property law | [Open →](firms/anand-and-anand.md) | 9 |
-| [**S&R Associates**](https://www.snrlaw.in) | M&A, capital markets | [Open →](firms/s-r-associates.md) | 7 |
+| [**Luthra and Luthra Law Offices India**](https://www.luthra.com) | Corporate, dispute resolution | [Open →](firms/luthra-and-luthra-law-offices-india.md) | 4 |
+| [**IndusLaw**](https://induslaw.com) | Corporate, venture capital | [Open →](firms/induslaw.md) | 6 |
+| [**Anand and Anand**](https://www.anandandanand.com) | Intellectual property law | [Open →](firms/anand-and-anand.md) | 8 |
+| [**S&R Associates**](https://www.snrlaw.in) | M&A, capital markets | [Open →](firms/s-r-associates.md) | 8 |
 
 ---
 
