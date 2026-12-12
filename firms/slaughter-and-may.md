@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-11.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-12.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -29,7 +29,7 @@
 | 2026-12-11 | [What does the UK’s new National Cyber Action Plan mean for businesses? (via Passle)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWFWMTBvVHZVMVJrUEwxREFwdXJ5RzJaYWRhenI4dTBMYnp0dDNsWTFQVXlWTVVvcFJMaDBiejBldl9NUVdIOHlvYVBuVFZjeUFtRERzZkNuVmNwMTQ5UmtXQ3FEUGJIR1YyYXZJallYd1BLQWxXU29yMkprNy1LU1VIbklYREZleXVKM2VFWEFlSExRLVdrbGxSSmRiRTFNYWQtX2JIRU9JM051RXpCUG5kelJwdkdR?oc=5) | Slaughter and May |
 | 2026-12-11 | [Slaughter and May matches Freshfields with £66k trainee salary](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYkpmUGYwMVEtTkN1Zy02X1hySWdfY3hvSTdfV2RKY1FuRGNVWW9zM1preHJrcWp0LW9NeHBMLUx5azZvLUdSOE1XTVIxbEpfb0ZWWUFzMTZ3SDVwRG9LYWdId211bGRFOVl4RHRKTlBxY0toTkVaal8xaUNWXzNZajE2TVhRMWdqSmZPN3RNNHZkSjV5ZjdYempIVUNFZmpBd2c?oc=5) | RollOnFriday |
 | 2026-12-09 | [Slaughter and May weighs growth limits as lockstep model underpins profits](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnMxekNsNnl1dzZTUmtmYmNOaWNKM0JaaDdyNEJISHFmalJpSDRHYmU4b2pWUENrZ0x3cUxISVJkck9BWGhoeHhTeDE3alhXN2pfblg4VFZnY0dIb3lvRk5QeTU5YzU5OFNXUVktTDZOYmFnTzExRlVpWlZPY2xqcGNiaXhGZEl5TG0zUzNsZTA0NTdOYW43bGxIUG9RMVNGbVE?oc=5) | Traders Union |
-| 2026-12-09 | [Competition Law in the Digital Age - Newsletter December 2026](https://news.google.com/rss/articles/CBMingFBVV95cUxOU1IzcDZIWWdSTlFTZmxDRmY3RkZBcFV1cGhONnZzZ1R4bEFaaFgwZGxZUVB3ZTFUVm9IdGV0OWlpVEJybEt6WkdzZlFDUDBVVktkbjU5b2NQR0JXZnc1VGI2eExVdGxIZ2RZanRydXFhUTNIb1ppbWRRUkRwdHhhT2E0RVBYZG5SY1B0ejNnbU8weHBXZDktOVBIT0ZpZw?oc=5) | Hengeler Mueller News |
+| 2026-12-09 | [UK Supreme Court sets aside FRAND royalty rate in landmark ruling (via Passle)](https://news.google.com/rss/articles/CBMitAFBVV95cUxQdzBYWnlER3ViTnZMWTkyQTdqQjZ3T2FyUnhUUUhPaXJhQ1F0Sk5xS2ZzNjhfSEFfck93cUZjM1h5T01VQ1Fid1NiWHhEZGpYLWZRc3pzRVJTRS1Zam1JY19yLTRpRXF5b093SnR5M0N3cG1TYk95aTk3aTY2YlVxaXNHcFFPZ2lxS0hseEpsdHkwRi1NTG1DWXZSRnZSUWdydXdDZnlxaTJjTDRXODNPYkdjT0U?oc=5) | Slaughter and May |
 | 2026-12-09 | [What you need to know about the UK’s social media ban (and other December online safety developments) (via Passle)](https://news.google.com/rss/articles/CBMixgFBVV95cUxObDctdWs1OU53b2k1WUNRUEhDTzN3WXc0NzZiTXVielVDMDVtUVA5OWpQb3U4S2N1YUs2eXpfMWdqb1VnZlNENWp1QWtXcUZKelFmWkJSNVRtb1J1UUU3LUVuVTZhbm9KWWRETnhVSURzLUxQa3lfY3VmWkkzYTdLZDVnWkp1bUJMaFBvS0dMdXh0QmZBdDJ1RmtNbnIxVURCb2J6NHI5MWZuYmF5ckVTX0RFOVpqcV9NX2RESm14YlBGR0xkeVE?oc=5) | Slaughter and May |
 | 2026-12-08 | [Slaughter and May matches Freshfields with trainee pay rise](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSU1MMkNJUm9kZUtJejk0NVJyWjVFV3J2cHd0cFRBNzN3SlFEQ3RrbmxRZ0pjX2U4ZFNPZXVzZVdzSjBha0Q4WjF3aW1KTFJ4bS1SRjRIcUtodWFuSFk2UnNlOTZ0SlljUkNGOWtIZVQ3TnNYM3R3dldfOFpWZE9UVy13eHFWQnlnS1BkQXp5eTI3T0ExWFZjSWgwVQ?oc=5) | Legal Cheek |
 | 2026-12-08 | [Slaughter and May Matches Freshfields' Trainee Pay Raise](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfUHpIS3hlVURGdEQ0aDd4YWlHaFU3YkJzX3V3XzVYcGFCbzJBbjlaNU1kclhYTlRGbkExRExFYjFHOVZiRHdydUtvRXE1bkxXTFF2d0Rn0gFWQVVfeXFMUF9QekhLeGVVREZ0RDRoN3hhaUdoVTdiQnNfdXdfNVhwYUJvMkFuOVo1TWRyWFhOVEZuQTFETEViMUc5VmJEd3J1S29FcTVuTFdMUXZ3RGc?oc=5) | Law360 |

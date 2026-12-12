@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-11.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-12.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -26,6 +26,7 @@
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-12-11 | [Skadden, Gibson Dunn guide Samsung’s USD14.5bn Modexus deal](https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xU2VHZnMtMEhwb1hzeDVxUDBBLW9OMEtqVzFfMGc2VGo0ZExkVG1KV0lFWjZ0aWdEVUJiSEdQNmVSWk9wYzlKWnFrN0NZRXF0b3I3ODY2X3RWQ2VKeXhSNlRPendjdw?oc=5) | Law.asia |
+| 2026-12-11 | [PRA and FCA Finalise Reforms to UK Securitisation Framework](https://news.google.com/rss/articles/CBMigwFBVV95cUxOV1VXRW5XMmNUWVJ3bW16YW1uNFh3c1NQYkFuZnljNFg4UURCQnZqX1E2alN0cExQSENXeUxHMXh3R3VGNHB0SHUyNmN0SXFTNGVfelltaG5WYXN4bHNsSzhaU0pMNldabUhQdmh2QzEyRlhFMm1nX1ZjLTB3Rld5X3hMUQ?oc=5) | JD Supra |
 | 2026-12-10 | [Skadden, Linklaters, Kirkland Advise on $2.7B Takeover of Germany’s Ströer](https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ1NUVUhyWmRtTVdRTUpHU3FhbWFLNG5fUGVtUmFMdEJuekFUUEQ2N192SFRyWkZuNy1zUUNUZ1NwbVdCbUI2MGpNTnp0dVhacFk4SlNuRnI0RWZsWDZNNUJ5QVE2XzI1akFTWGprSTcxQTNkOXp0OE1ac2xieE56Z214RW5WNkEwdmlVMjloczREbk03d0I5dGlNbFp5b1ZuZWFuSGZpaV9kUGxhNTdBdGJZRFQwZ1BvTTVlSUNtNA?oc=5) | Law.com |
 | 2026-12-10 | [Skadden, Kirkland Lead PE Firms' €2.5B Ströer Takeover Offer](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KNjJiZGZSd3N5aVZIZ3hXVXJZOVBIUlYtYURRd1JZaGpsVzNSWGF6M2ZXYjdUdnlPQUpTS0Q3NUhaUHBKcGd1aHFYSnpUQVF20gFWQVVfeXFMTk1KajA5RnNUUWEtWEtteGNzWFczZWJFekdsNGRhZDd1WjJNdGxwa3Jpb3JEeUt0TExhQ2hZQXFDT1FMbGV1U0paamxmMXJFMkdRZWkyaFE?oc=5) | Law360 |
 | 2026-12-10 | [DOJ Issues Guidance on Evaluation of Corporate Compliance Programs Involving Super Intelligence](https://news.google.com/rss/articles/CBMihgFBVV95cUxOcDhpbWN6VE9jRGdncVJybkZLNkxWUFdkcjQ1X1NWcGtXNUpfcnRIUmFXa2J1MzMtXzI1cDRxNzdNM19jUGJpaVBMRjEyRFEyVjBJOTNOQ0QxS1FMNnpNTko5YUlLUXJmbThmcE9NT2lPRkRvQXB6WEVieFQzTlJUZ081OW1ydw?oc=5) | JD Supra |
@@ -34,7 +35,6 @@
 | 2026-12-09 | [Kirkland rolls out public interest program akin to Skadden Fellowship](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTE1JTkFXdkRTU0wtUWxRZjRhcEFlMjhmYjItTnAyLVdzbjdhdHZIQ0tkbDF5cmREUm1BQm01aVlBODkwWFNwN1dKSHlGQ0JaTXNaNHZPaHVIMUdiYjc2eFNIVExQUmhLN0NVMWstOG5sakQ2OWNTNFNCNWJnT01mUTcybzNhY1ZjS3I3SGZrV2MwUVhLaFdyLVl1c01CbnNpNGhNSDlXdWpNXzVURnhvZlQzNllMbHNhdFN4TlI3eG0wNUk?oc=5) | Reuters |
 | 2026-12-09 | [Tokenization of Stocks Is Coming: Beyond the Buzz](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZkM3d3BWcTZEamE0MWE4SHlGbW5ybVVJbE5oYXJfdzhrRkJ4WWlIa2xVZFM0bHJVdkhnYndRdGFmeHVvcXhlY01sdXJwSWdYOExZRjJZWFZXYTd6dFFhb0pzb1h3bGxSVkZOam5CX1NXbVVVbjBCTEx3dXhoNllybHl1T1hCQTZXc3c?oc=5) | JD Supra |
 | 2026-12-09 | [Skadden, Gibson Dunn Steer $14.5B Samsung, Modexus Deal](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcnRRM1VKZVhJMVNETzU3VlNCODh5c2RoTVQ1QW5uUkNiRTNGNi1nN2JnS1FVcUxISjJHM3pNTGl0cGdaX1JIVXNwWS1qSWJUbmV0dVNaV1Y3ME1pZFQ0al9OZUt6bVRrV1NESUctNXFVaWFUT3ZTWFI3SWpwak1DWVplVm1LWjdUT0lhNGNfV05WZHJ0a0FIMdIBVkFVX3lxTE13bVNFbVJ5N3FxR1hTamZzU25yb0I3MnM1OF9ZVFg5Z2JMWW9iOW1KQXZXTjdQQms2OUdTaEo3R1dyXzVXa3I1SVZTeHRseW9veWtMRktn?oc=5) | Law360 |
-| 2026-12-09 | [Skadden, Gibson Dunn act on Samsung's landmark $14.5 bln Modexus acquisition](https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUVEM3hJMVRhQ2dpVTJHeXlxRG12Ql9tZlVBbmljbnlkT1NSMmZKNFJRcjVGX3BLaE4tejJpbWxlWnVzSDVpdVpaSWVLRXZ0NDRYZ1ZxQ2tjN0RJMm9DeEpERWhNY2RLODNSVkMzdnBWUlpGVV91VjNlMmJRVWJJWW4yTEtUalI5YmZJZGJlcHZjRE9Xc1U4Z3BEWlZsRW01Z2RaRXd4LXlOQmNxd3ZRNw?oc=5) | \| Asian Legal Business |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
