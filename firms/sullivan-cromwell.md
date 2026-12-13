@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-12.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-13.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -19,7 +19,7 @@
 | 2026-12-10 | [Prompt Stock Rebounds Offer a Defense Even After Ocugen Ruling](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdV92VUhmU1VjMlF4SThXMVlwSUJoZ1FDbkZoTjB6Rjlvc0I3UWNNdlJfeXJmTW9FMUEycGd6X2FDNG5ZUEFVQ1kxeGVVQXpHbEVvNHl4aF82RFM2Nm9oSWZoQXpzTjJtU1VXN28tSUwyN0lOVDB1Z082bUlQbjY1S1lENk5leXRfUGtzbElvTjVZWWFBZ19hQTdMZHRiNXIzNC1POExzMlEzMmM?oc=5) | Bloomberg Law News |
 | 2026-12-06 | [Sullivan & Cromwell Adds Executive Compensation Partner Jack Stratton In Los Angeles](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTGVsb2JBc3ZqR1hMWFZtZ1ZBMHFxcFk4ZGFJcFA0cTkzUnJZNDVINW5BbzVmYllsOVRDSEtVZnpRbmw2dWk1aUxwdVY2Z1BnWVZiR0xQUkJiWXkxd0dTYVdLTjVuZG5BRUNWVkUtYlY1WDl1YWJlLU5OaEkyZFNxWlhKcDlnODFCSHJrTGJJaWJyVkVjbTg0bWhwUmd2d05sdXZaVg?oc=5) | Pulse 2.0 |
 | 2026-12-05 | [New to The Street Show #783 Premieres Tonight on Bloomberg Television with NeOnc Technologies, FreeCast, Sullivan & Cromwell's Frank Aquila and PureCipher](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYkE0TUI1WUZybXpzT3hzQmxCWDBHRU5NY3FkNmJQeWwxUFFkYmx1UkZyOXBWMlNKU1ZVUk9zV3JDQ0NuWGxQNExFbFhWTkMxWnlaVHRiMTd5Y2IwWVM2RkxSRFM5TFpnYnZjUEE1Yy1Wc1ZYQndUUVJuaS1ha3Exd00tWVNqX2oxVmh3OHZlQlB5UDVKX083SHF3?oc=5) | Yahoo Finance |
-| 2026-12-03 | [Gibson Dunn’s restructuring practice gets an unlikely marketing boost](https://news.google.com/rss/articles/CBMijgFBVV95cUxQd2diVnU4eGF5MlQyX0Q5RG01ZDN5MFpkV25aWTg0UFN2QWJ3RWYyZUsxZ056TmhtaUZzMm0tUGtXUnFUQjdPUFV4MXJ4REdzY1RDTXZ5UThQWjQ0S01Qb2xEdzU4R2tmRGpmMmxPdTgwVHd3UzE4cGRiTWxneDBfVWxaOE9aa1o5cGVsREh3?oc=5) | Non-Billable |
+| 2026-12-03 | [Amal Clooney leaves Doughty Street Chambers to join US law firm](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXByRFFIVC10Q082VmRQYVRVcC1DbWxmNGRIaGtEVEJVY2FJTWttQ0xScF9QWUZSOVNHaDViY1pfVlNlVUp4VTJEelRxMnBLS2lNMEQ4NVRxM214ejFtT1JlaW1MQVg4SXpFcFdfZHlnMkFwLThQc0ZwRXBENE95TnBQQTk4ODNpa09uVXE5Qi16b0FwUHFSSnZJWnlldjlY?oc=5) | Legal Cheek |
 
 ## 📰 Latest news (last 7 days)
 
@@ -33,8 +33,8 @@
 | 2026-12-10 | [Trump’s Go-To Lawyer Has a Plan to Reverse Hush-Money Verdict](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdnFRc05Wak5HaUpoODVZRTFfU25jenNtUExpdFpZU3FEMDlfcFJja29iWWhPRlR1b2czMkxFQnE3RGhFemVOQk44WkRyQWpGdlFzS1FWcnZvQXZDMHhZYlR6dUs1aHN4RUdJZHVhZDAtRnM5MG8tRzVObjR6LTNhSzl1aEs2MkltZjdVMEdnZVI3dlpYb00xNVQzNHFScUpHYlZMZDlWZUFaWFlyNEh6NWVPRVJzTlI2MEVONFZJMUk?oc=5) | Bloomberg.com |
 | 2026-12-10 | [Vanda Pharmaceuticals jumps after hostile bid from Bausch Health (update)](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSFVKM3pqTTc3aXhpWmgwN1B5NE1remdDYjdHdW9YekhFTlB2U1dPUXFDVzl2d0g0dVBkZnk1TzdiaWlhNFpUamdXYnZCaDEzZjFmVVpfYjhVazZ2RkltcV9KM0w1cVhGaVZmQWdsM2lid0hKcktkdlhPUjR0azNtZTZ0YnBVTmdQLWJqd3pCbHJtZ1oyN240c0pFc0owUWY0LUdlZV80ZlE2cmpnbUxnU0RYN1ZhSEU2dTZYZ2NxeG1zUkc2T0hTVDF1R3dYN1k?oc=5) | TradingView |
 | 2026-12-10 | [Prompt Stock Rebounds Offer a Defense Even After Ocugen Ruling](https://news.google.com/rss/articles/CBMiywFBVV95cUxOWTRJenhxQmlNWTFRaDMtU1dLMjkwdndNWWFkbTdZNkZqX3pfQjJIajByczlBWlh0UlJhSW1oUkRjX1g1YndvdnFNZVFQVWVPUVg3RUR2Qm9jbnU5RmRvUDRoc1BYM0pFOTNocFVoc3FxcEtRNFhoRUx1dFprU3BySHhyMjctbmlmb3lNUmJhSkg2MmtTbHdyT2NKUjNhWUlVZWVwNDNuTVR3c1VDMTY2VXpmMTVKNHlQYVZuYXJEQ1RxX0RER0ppN2JrQQ?oc=5) | Bloomberg Law News |
-| 2026-12-10 | [Revolving Doors: Paul Hastings, Akin, Pallas pick up Weil partners](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV0pHTU9fLTcxZ3lGV0pac213OS1fYlRVU0lsOEhscHp0YlRqWnZrenBtUHdpQTlQMFNkZlhIaW9lc2FKcmp5cVdacXNaeHhUYUduODVzU0hKaFZDSm9fZm5jcFJydXV3eGFxVlV2alVfVEVxWXBISXhYUlBVVzBFYXFFV3h4SkdqZU9FZ2lXN0VGR2dwclZZZ21EcVI0V1pWVUg3eVdjRFBKZw?oc=5) | Legal Business |
 | 2026-12-10 | [Top Trump lawyer’s plan to scrub president’s felony conviction revealed](https://news.google.com/rss/articles/CBMiygFBVV95cUxOd2F1bjRmUHdwZU51a0p4TzFOakd5UDM4VW44YThLQzQ3Z251bmZPNFhMdHRWSEY3RUIzRThQcm1CbUdQc0tEZnZaY0cweHpLWmxSV1pkZTRWS3JHbnpnb3JhdnF0dEhsWnBPYmRHVDdBa3ROWFZiMlBPbGxqSWdNeUpqa004T1lkQTdIOVpMLWxOa1dCbng0LWJTMzc0V2hGTk4xa3dQY05HSER3ZGVnSDFqbWEtWW5hbUtIZ3N6NVVJbzB0Y0xWTVpn?oc=5) | NewsBreak: Local News & Alerts |
+| 2026-12-10 | [Trump Lawyer Fights to Undo Hush Money Conviction](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlNXV3BNUVdDSlAyOTJqWmIyUnhpbUQwLUVXbFNEa01nRUF1akMwb1hnOXhvQ0VxdVBndTJVWllRbklqanVJZ3QwOUpUdmxHc2laUjg2QU11RlFxV2pOVzlyMjd3TlRyNW5hMkN5b3llYW1ZbWRMak5WOE1fT1hrUE5PNEFVdlhELU5GeEpKRXI?oc=5) | Political Wire |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

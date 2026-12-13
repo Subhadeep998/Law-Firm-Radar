@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-12.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-13.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,6 +25,7 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-13 | [Exclusive \| Icahn Enterprises Consults Restructuring Counsel as Debt Prices Slide](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdHBvZmxIVWJWeXBuRGZqaENFTGhCTVYxR0MtdFg4OUJfVFlnTm8wdzBxYkFzUkRYSXdZdDJaN29ZMEtUdV9qeWEwSjhfRG1GZ3NweFdFR2VyZC1jTlhzRzkxR0NGUm5kTThzNXNINmZvemQzLTNCMkwwSTFoNjZrOFlGSm85VURVNzgxaFo5VUtjS3R5YVR2Z25tYVNXamdvMzRWenlHdkhYbmdKN3V3Z09qMA?oc=5) | WSJ |
 | 2026-12-12 | [Sun Pharma completes Organon acquisition; White & Case, Freshfields, AZB, Sullivan & Cromwell and CAM advise](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOanQwNFhhYzNrcXBWWC05Z1hhSjFlMUVHV2FtZkNsN3owZTBKRHo4czhZekJIcmgtaktxaHVFb1huQk5ER3JDem81QkltRW9CY0ZoU0xKRTNqaWxhd1ZZS2pLSnlXclpjV00wVW9xNlNCd2hhdWhtZkdxbGtKWm5LSU9sSEdJeUFBYVc1UU1RdVlLSTc2VmtMaFUzYklXdkxvN0pXMVo0cklKWnFrY3Q5SGtXa2UzZ3JpTUxkd2ladTQtdWltcUREZzdnOF9qTl9FRW5IblMyREJwODgxS0tDT3FEVlVLbkJqeVV2aUNuLU9GSllOMnhFa0JUc3RuX01DMng0YmlzU23SAY4CQVVfeXFMTnYxbnVlOTI1LWFVcTlFZnRiVzNXUmtISzFwMk9BWkltcU5zMURCYXBiVHdhRVJPRXJfY0ZOb3hweVZjaThIakdJOWVEejlLOHY2alh3ejVMY1ZaWUZjclp2Q0xNN0FUaWNpbDFhX1BsOVZFQTdsVGJrYTk2TXJfRlBGMm5NVUZBMGRSdktEMnRQa2J0RnFXeXJNaWtxaTdNMnNhMC1adnQxaUpOdks5VGEyMlhFaXJNTk4wWUF6UmdSZUJlQmU3ajRTQWo2X3l2ZHZ4Zm9iVEg5SE94SFVmWDNObUlmaloxZHdaUW9uUWhaLWJ4eGZtZDhwa29SZk9iaFdHb1FCcnBaM1c5Q2ln?oc=5) | ETLegalWorld |
 | 2026-12-11 | [White & Case advises Proximus Global company BICS on acquisition of iBASIS](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaDRkZ19ldGZ6YWR6ZHpMV0dibjRvejRiOUVTcVdjeUlGUlgwVGxqaGh0dHFkYlhYZFBvenlxWl94eDlQbG9LSUFrWGpwbUphYjBPRk43SW5oUFduQ2xWY2hiaFRlaEpLNW9JQktVaWVEWjhJNkZRMkNrRlZMV0ZKdkdOa1hoNjdaZi1tWTAxRWNOOWtSdlR1RWY4dy1lTTlRXzNwMnVKUk00eWJQWVFxMQ?oc=5) | White & Case LLP |
 | 2026-12-11 | [King & Spalding, Vinson & Elkins and White & Case among firms to announce promotions](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0ZleGZHel83Tm9pTmphTndiN01Ub2NiMThoWkxBZmZiY05wZXFiVW4zX3RQNlVJMkNNUm9fN0o1Y0I0UE5LNEtjUlkzdzFWdW9jUDhvcGlVckpHQzhTM0pzajZCODA0ekdOTk03ZDNRZTBtdlR1OG9SanNwNE94ZmZQeElGbURLdjFCdmpUZC1uNFRLT05nX2dOMlpqRGR4SFptVDVKOVFiUQ?oc=5) | Latin Lawyer |
@@ -34,7 +35,6 @@
 | 2026-12-11 | [Federal Court Sets Feb 16 To Hear 1MDB’s Appeal Bid Against UK Law Firm](https://news.google.com/rss/articles/CBMitgFBVV95cUxOSGxzNGt4aHR1TlROVXRKbkpNZ05vNkRDQi1VcDYtd0dKTlVkNEdPa1NMQ1VraklwY0dBT2NBTS13MkZzb0pJRXJGeXhXT21zVXFUVTAxNllKWk84ZkloeFBnd19INW5CUW1zaEtDMU1hWVpxQmtmRGl3a2t2TnhTZTNjSDY1b2M3YkN4b3VjUnJrNjk4cXVQU2Z2LXBIYXF1YnBmVUNLa3c3N3FwRXF2RlpHc2o4QQ?oc=5) | BusinessToday Malaysia |
 | 2026-12-11 | [Federal Court halts 1MDB’s US$1.11b Deutsche Bank trial pending related appeal](https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmlHSkc2RDI2NEhYakpMZEFyMm9hOU5VOHhlakxvSWNNLVBJbG1hUS1IMnpXNzhremt6X2hYT1AybEdBcUd5MC1fczRrSVhRVVFHTXkyYmMyU29pTml5S3JvZm1RcHFFZ0I5eWFHRzBzcUstaVhLbF9tZ1E3Mi03U0s4TURuOXI1NVZlTHpHa2pjU2JMbEYwUG1ZRi1TMDNEbWJlRXZ3bldtekNndFlNMk1fTTFkMGJyM2hOeTJYNA?oc=5) | The Vibes |
 | 2026-12-11 | [Federal Court sets Feb 16 to hear 1MDB's leave to appeal](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGJPNmtyN1pDeU51Vk5SZnFqT0E4MkV4UWxIQ3B2RFZRNEpvVFpfQXptVXZIOF9UdXMzdVdOaW5zZENFX0x6OVRkNHJiSUtNd2ROZmoxN0x4VlE5THk0QlN6Rl9FSWcxdC1CRzRqTXFCZTJSeVdsd3RIOEsyczhNc0R1eENVOHJ6V2EtQ296LUlqcENKbk80ZThQMzhESEY1dmM0QjBISdIBpwFBVV95cUxPSGJPNmtyN1pDeU51Vk5SZnFqT0E4MkV4UWxIQ3B2RFZRNEpvVFpfQXptVXZIOF9UdXMzdVdOaW5zZENFX0x6OVRkNHJiSUtNd2ROZmoxN0x4VlE5THk0QlN6Rl9FSWcxdC1CRzRqTXFCZTJSeVdsd3RIOEsyczhNc0R1eENVOHJ6V2EtQ296LUlqcENKbk80ZThQMzhESEY1dmM0QjBISQ?oc=5) | NST Online |
-| 2026-12-11 | [1MDB’s bid to appeal White & Case ruling set for Feb 16](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVFRKZkFzSDFtbDlzZ1p3eXVMMEFma1FOeHNmYVpBN2JHZnpadHNtVFJTRS1HX0ZlV2NOVDZ5RHNLcHdwUDY3aE5aZFFvaC1iOXhBRlFNdWtnRmx1WTlMNDBtOVhfdkR0MUJIRW8wRUtVV0NNSlZUOWUtRDJISmRaeTB3cUVBTm0yOWRNaU1MbHlmai1seEVPUHNR?oc=5) | Newswav |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
