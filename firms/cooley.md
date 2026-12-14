@@ -12,12 +12,12 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-13.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-14.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
-| 2026-12-11 | [Cintas/UniFirst Merger Challenge: Antitrust Lessons for Merging Companies](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTE5iRHAwWjFmOUNmR2Y2TGpMRlBsNXRqSmM5aFB1ajFCdUhCM1JhaXY2T0xWaFd6SDJuRW8wUEZobTlGcWlYS3k3ankyVFdzNm8zZEZYWG1kWWFNckVfRUxjOEIxa0JuVm9EbU1LYXlVejR6Q3BqaWRCZVpyNzBkeQ?oc=5) | JD Supra |
 | 2026-12-11 | [CMS INDUSLAW, JSA, Cooley act on Sky Gold and Diamonds ₹1,701 crore QIP](https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUhDZkJncExLbGxxc2RkODV2NmZIaVY4X256N1JlODhBSG51VGRvM0FWTmhYbmFHbVVKSW5rUGRGU2p3UVhlZlNQOGI3VXdDS2VEc29sanFOTTBUN1VlNGM3ekdYRnJMSlk0UUJPQldJT25tRS1FdGlhNGdyd1Ffa1JUWEExOXRGdDFQYTZacTlOel96YUh1YnhvYTZKd2ZtSWFaX2l5R1FTcm5WVi1DVm56b3hSTjTSAcQBQVVfeXFMTUpWbURoM3lhbUtrcjBYVTJZZkZRSmppbmdQYU9Bc1JqdnpGY2wxZ0EyeXdtSTBnd3VMODRvV3VUejJrWmZUOFlTZkl0ZVVGbFhjQjNvWllMUmlhUXBsVE5VSGN4cmx1ZGtvenl5NjVYd2VWTVQtdzhPc3BVMF80eFBlWVZnQzJIMG5RdHdESEJBbEtYbWFsNlhoaGtqamRTaG50U3U4cHlSMFg3LXFINnNBM01wSWI4QUJ4Tlh4ZGhuY1RIZA?oc=5) | Bar and Bench |
+| 2026-12-11 | [Cintas/UniFirst Merger Challenge: Antitrust Lessons for Merging Companies](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTE5iRHAwWjFmOUNmR2Y2TGpMRlBsNXRqSmM5aFB1ajFCdUhCM1JhaXY2T0xWaFd6SDJuRW8wUEZobTlGcWlYS3k3ankyVFdzNm8zZEZYWG1kWWFNckVfRUxjOEIxa0JuVm9EbU1LYXlVejR6Q3BqaWRCZVpyNzBkeQ?oc=5) | JD Supra |
 | 2026-12-11 | [CMS INDUSLAW, JSA, Cooley Advise On Sky Gold And Diamonds' Rs.1,701 Crore QIP](https://news.google.com/rss/articles/CBMijAFBVV95cUxQVklsUHhXUGdiVE1VRUlXM1dnWnM4VEJmUmQ1VmplUUJBQ2FvakdfejVKWDJMV3VDOUdYTGREQmdJMXdVRjRJREJxY0RMYnhyZjhONWw2OVdhdWhMY2FXN1BNWjNEeTBLeFFHMHNuMHE4WGctVGpaSUI5TGZjU05wNFF2bUxzMEF4Ym9zbw?oc=5) | LawChakra |
 | 2026-12-11 | [DFPI Launches Formal Rulemaking Under California’s VC Diversity Reporting Law](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdS01bkNnZElUYmgwSEw0emdFLUMzeGgzRE5kODBUM0pzdFZYTDQ2cktXdk1CRTRMSXpHZi1KazlkUTg0SDNJNEhhcGlNLVFDWGpoZndnWDRYc1oxaDdYSXhmX2tJUDlqdmNIQUVwZk1BdjB3X3g5RnRQX3hSYnhKLTQ4WHJ1Rzg?oc=5) | JD Supra |
 | 2026-12-11 | [2027 California Employment Laws: How Employers Should Prepare](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbVl0TDNHRVdSWk41Q252STBOb3kxUE1JZXBDMThINUJxUDhLdFRyUExNZ3hVVnJUUVZEWHFxUGZEMmVHVVFWZ2Q5WUhTMi0yRUtqUGdCUEExLVRpb0g3ZVZXa28xRWdQbnAyOVBQSEFabzZXYmQ1c0NVMmRNeGFHcnlhWXQ?oc=5) | JD Supra |

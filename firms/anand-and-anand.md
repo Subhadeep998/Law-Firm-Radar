@@ -8,11 +8,11 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-13.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-14.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
-| 2026-12-07 | [ALB Asia Top IP Lawyers 2026](https://news.google.com/rss/articles/CBMifEFVX3lxTE9SYXJ2T2Z1Q1lEdHhmSlNiMEh5bUF3V0ZkMGNLLWliaGZtSUp6eTFURGJyVHBNWEJnSDAtamhMbVBuVTVFOFdZdDFIc3F3bDRlbEt4WXRaZVFnY2ZiaXZwSEFyTUc5LTlyd2NJay1wakM4Vnp3TWx3aUZnYjA?oc=5) | \| Asian Legal Business |
+| 2026-12-09 | [Eliglustat Patent: Delhi High Court Sets Aside Genzyme Application Refusal](https://news.google.com/rss/articles/CBMigAFBVV95cUxOTHdURjRZVjFmOWQwbXJFQng4LWV4SkI1UlVLazl0WG5RTmZGTHpzcmtZS0p0SWNOcVJBMzFraGdzdlZZTUVheVpMeHB2Z2tENm95U0ExM0Q2TjBJOUZiN25OeF9lYWxjT2tCTEI5OFNuSmdHbDNsY04zSUVETk45SQ?oc=5) | LawChakra |
 | 2026-12-04 | [T&S Law advises BLS Polymers on USD27m IPO](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qeGZiVTRvTnBQcmluWDlBbDFVeTRNY0c3eTVHOXluT21sRFhUNjczMl9iX1h2UFFjUEJYWDI0SDVTLVdRd0xVSlRybVQ3dkpVVUxNMA?oc=5) | Law.asia |
 | 2026-11-25 | [CMS INDUSLAW advises catering firm Focus Prism on investment](https://news.google.com/rss/articles/CBMiYkFVX3lxTE40NzFFaGpTSVVYTFBDV3hZcDV6QnBEczdaUXBtY3dpdFRqY3liNlZvMkFiU1NiRWdWZVRjT2JRbHpVNmdXT0NWUGdfR0dLLWs5RTR3ZkJ6dVdwSGNOcFMzbnl3?oc=5) | Law.asia |
 | 2026-11-25 | [Fox & Mandal advises Asian Games medallist on brand deal \| India](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RcU5MNS03bXdQUElTSjBFbWVZX19nb1F6M3lkX2xsNXgwMU9wa1pJcmZ3d3RBUW5MUldhMFRJdEZGUlZEZEh0M3V5a3FLaEhyRWdVZDZYZFpWQkJBazRv?oc=5) | Law.asia |
@@ -25,6 +25,8 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-14 | [Deals of the Year 2026: Make your nominations now!](https://news.google.com/rss/articles/CBMiakFVX3lxTE5UNjN5Um11NXpMek4zM2lLT19SVWh4QTJ1X0w4c1hnVU1mTko5Q1BaMXh5ZXNqWkJ5WVpEZzJvaHpzRlVTTmd2UXhZeExabmtiNVQtamF2U0RIbFJ6MTZKUG4yd1d0TkdtZXc?oc=5) | Law.asia |
+| 2026-12-14 | [IBBI releases rules for insolvency professional panels](https://news.google.com/rss/articles/CBMieEFVX3lxTE9qcVZIbkgxZUZ0MkMwQmdrWUtkUDM3eVJSZEVaMkZWcWlUcThGOFZtRW1kZkNZcnZhY1J0bDBuUWpnNkRGVzhIWHFkVURfa2VGbjFiVVBzS3NjcExWeHRtR2RPd2psdF9mTTFmNE1OaElQdjgzTURWSA?oc=5) | Law.asia |
 | 2026-12-12 | [Spreadtrum Dual-SIM Patent: Delhi High Court Gives 8 Months For Fresh Decision](https://news.google.com/rss/articles/CBMidkFVX3lxTE4ybDVEcTJkQzRkNWVXWHplZ05JZnlnM2FvbkZiNjM5VDZ6OWxIdmJyYVIyTXc1c1BsVjhXcWJ3ZU9NNFBKejFfZkJKMmRWNzhiaGdOSERmZWhBZk9CLWZGS2ZCTmRRbFIxb18wanV6Nnp3TVBzbmc?oc=5) | LawChakra |
 | 2026-12-11 | [RBI seeks comment on framework for long-term bank bonds](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kRXZodGVoeXRhMUNqeVFNR2hUYlBkSV9tcktjTjhWeTFmRDhudFJ6S1BoajRUX2tOeHlFSjdmLWtsa0M4ZnNJc3lVVE5EQXhHeGhIWUU2RFNWUm4wZTBN?oc=5) | Law.asia |
 | 2026-12-11 | [SEBI tightens MII disaster recovery, continuity requirements](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LWndSN01STzhBQVVkMWNibU9XMGVKSktFTV9wN2xSTlA0N1RFZkpXajhnSjJaQ1c5bExHUTNKeHVtX3RfRWhZdXJoZzE2NS1DakdtR19DRjI3SUVYUUxv?oc=5) | Law.asia |
@@ -33,7 +35,6 @@
 | 2026-12-09 | [Eliglustat Patent: Delhi High Court Sets Aside Genzyme Application Refusal](https://news.google.com/rss/articles/CBMigAFBVV95cUxOTHdURjRZVjFmOWQwbXJFQng4LWV4SkI1UlVLazl0WG5RTmZGTHpzcmtZS0p0SWNOcVJBMzFraGdzdlZZTUVheVpMeHB2Z2tENm95U0ExM0Q2TjBJOUZiN25OeF9lYWxjT2tCTEI5OFNuSmdHbDNsY04zSUVETk45SQ?oc=5) | LawChakra |
 | 2026-12-09 | [India’s quick-commerce FDI reset](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pSmtncmd2UUx5OEVWa3FYV0I3MnotMUxrd0lucWlLNDloZmFZUkotWlVXOFcxVUVzTjh5a3NoU1l1ak1LSEg0Z2xTbW1IY3lEblc1eW9KUnNVNElnQl9IdWszMDl1ekFJ?oc=5) | Law.asia |
 | 2026-12-08 | [Supreme Court orders risk warning labels on food packaging](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvOThieUJndUhqM3FNajY5NERVWkljUGxjbWR3ZFlrTWY0dWg3dXVGTWlDa3dlZ0hyYjVRTDBpemhsaUhjUTRHS1V3VzVYcklmWHdOMkpMaFhSQldPRmVocWl6VmNpNnpM?oc=5) | Law.asia |
-| 2026-12-07 | [ALB Asia Top IP Lawyers 2026](https://news.google.com/rss/articles/CBMifEFVX3lxTE9SYXJ2T2Z1Q1lEdHhmSlNiMEh5bUF3V0ZkMGNLLWliaGZtSUp6eTFURGJyVHBNWEJnSDAtamhMbVBuVTVFOFdZdDFIc3F3bDRlbEt4WXRaZVFnY2ZiaXZwSEFyTUc5LTlyd2NJay1wakM4Vnp3TWx3aUZnYjA?oc=5) | \| Asian Legal Business |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
