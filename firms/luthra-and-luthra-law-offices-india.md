@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-14.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-15.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -26,8 +26,6 @@
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-12-09 | [Bombay Law Chambers Ropes In Gajanand Kirodiwal As Partner To Strengthen Disputes Practice In Delhi](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVE5zY0drdzZXem1lNUVVcmljQ0xMSmRvWk9yWGI5QjFKcFhobkdlT0U1ZHlnSlVNNE8xMUZYWjNRZG03SG1JM3FReWZtRzk5d2VWYU1VajRCVWZhWUduQ0swZ3RxaDlid18yUnNoZFJEanprYXcydzE4WjBQZkE1anNVNEt1QzVvYWdtTGxjbW9KbG51NWhTWUZXcU1Ca0Vk?oc=5) | LawChakra |
-| 2026-12-08 | [Bombay Law Chambers > India \| Legal 500 law firm profiles \| News and developments](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQm5LSVYtMTJhSkVWX3FsN1JjalZNU0puZURHb09WQnoxMDM5MFctdDhFU3pNVDVPamJKUUtmRnhYWFR3dXF4TVFTWjVLZWliTmZydWhmSDZMWUpUdGt2d2xIM1pIMGZpREZNcTlwYjJrSEgyVnhPUktsZWxHaXJ0MzdBVXBHdVQ1TlYtUmI1Q3FNOEl4OVZfZW1uTndvV19zcmxENkNhUm1xYTVxNlI5dklXRVBoaVdYeXVFa2M2QTJfYXFFSTcwMXpieV8wNkJjMFBzbw?oc=5) | Legal 500 |
-| 2026-12-08 | [Gajanand Kirodiwal joins Bombay Law Chambers as partner in Delhi](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdlpJeFNVU3k2QkFqTGpHenI2OS1NQ1B5anMzWWx0ZTQzOF9DYzR6UXRjeldudzB6alFqWHNNcTFiVnRhYXRwNVN6YWFSTVJzSU56aE93a2ZuWlpDeW9wTHlxVWNRX3BZYXVwM05NZmRPX0w5eFNMV1NYbWE3UFJmdVFJck5QZkI2U3VrQk1CRkUwT1BEa0hGcmYtdlM4NFpLc2JOYy1lMldKTlRFd01OckJ3ZGttYV81WEZNSURZMVF3VTFlR2xkWEhwM2pabWJaUHMyQlQ3LXjSAd4BQVVfeXFMTWRKUWltMkNDaGJRMzAyUVh6eUNqZ09XWWY0a0kwV0kyN3QzdU5CS1pNcGlmVzc2WFJVV3UzVDVKdXFlbnNBSzlFdGFsX2NSc3g1Z0dvdHNfeTBfNktRNENuYmFIU0Z4YnpXTXplNjlHQ3IzTXU4S045Nk1zbHJCSG5zMWpaaVRGek14cXNuZTJjSUZRQjFsWGtoZzR1VzNFMmM3V3JLd0xPRzRsQzlvc2FaeE1fVjBNcU5XTVUxM0RhSzIxUy1hR3c5UVR5ck4zRkE2UXp2TWZaVzk2aEZ3?oc=5) | ETLegalWorld |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
