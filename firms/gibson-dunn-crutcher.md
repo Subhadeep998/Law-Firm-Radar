@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-15.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-16.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,16 +25,16 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-16 | [Arizona City Police Ordered to Cease Dis](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM1ducllCWDNpalU3Nk8tMXRpcGRicUlUSW9XUFMwdDFrdmhwcTNpbVJSTDliRVdONlVtdTVFVFhFdUREUzBTNVNwTGVYblpXcWpYUzlPYWxYY3N6a3lpWVdWU241b2hiamZ5ci03YUdEcGlJanl5c2dma3R4VmpnVWV3cVNNWGM1Qy1uSGZZdm1PaWxkeXZySjIyR19INHdPWTlIaTFuNUNQQV9LREhVYkdkR3hKa2lyNEdwdDRkUUphUEUzSldQZ0treVRGZ1BCRUh5N2dxckhCU1FrMkp3QzVB?oc=5) | First Liberty Institute |
 | 2026-12-15 | [Where Weil Lawyers Landed in Big Law So Far After Firm Collapse](https://news.google.com/rss/articles/CBMitgFBVV95cUxNcWZjejBRam9uRXRHdGdYMTBtUkZFelNjVldBYmFUOXNrdWpWYlBnSGxfMVBUMGFkQk1CNzJ2Tlp4RU81N0hDWDgyeHlXMTg5ME03b3Z3dVFaTHdaN1ZKUE9JMWwzWXg0UjhyZXlPbmlsU0g5MnJSNHVfemhZSXFFallua3NxLWowZnVBYXZYN25aajVhUFVGRExwb3NLRnBwaEowMnVmUnNZZVFPMEUycUFvVndiZw?oc=5) | Bloomberg Law News |
 | 2026-12-15 | [Urgent Care: WBTV Takes ‘The Pitt’ Dispute To California Supreme Court To Halt Crichton Estate Trial Bid](https://news.google.com/rss/articles/CBMifkFVX3lxTFBIZ21rRDlZNDhPZVpnLVJKUklPbWIzMThXazktamh4MDQ5SjdWRjdCbklWdklYN3lzR2x3NzEzc2RRdVNudmN3ekM2RzZUNmFTWERnRWdOcFMwdzdZNmVXdVJiSFljU01OOXlCeHROQVJZaldTckFKZXNGR2RyQQ?oc=5) | Deadline |
 | 2026-12-14 | [MVP: Gibson Dunn's Jeff Wall](https://news.google.com/rss/articles/CBMilAFBVV95cUxNT2pwaXBqdUtJZ05OcFZoRDB6NUg5MGlNc0RzTXk5RXR2OTBnUWdCRzNjRTBKTzZ6NU9ZYXZsNE1BV1I1akpLeDg1a2ZVUzlSLVVrU0Q2aHRWWm4yY2JkaTRxVl9nakE1aWQzVF9Fa1Jod3dUZHBsZS1zNmxlNE5yZWtVaTF3ZW9YTWJUS2dna3diM2pw0gFeQVVfeXFMTTE0eVVaS19obmtZUzhiVkNJblZoWDVCcHVjcEI4M2JTUFlJR3R0TkFDNTNXek8xRUM0clZndXNkSExuRFBjMTN3WC1LQ29uU2VoT3pSVHVHem02TkFMUQ?oc=5) | Law360 |
 | 2026-12-14 | [The Changing Guard of Supreme Court Advocacy](https://news.google.com/rss/articles/CBMieEFVX3lxTFA3cDN4MjkxY0RiUTAtWEduLWRMd2RrWkxQaU41YmtHcmhESzRFeHRaeHE1UDJlZ1RvNXhLX1JMSkpoODQwT0phZjBHRUp2UDRmSlc4aXJ4YUROOHNobDdtcll5N0pUVFpyNml1WVZLSk4xQVhpVXN6Xw?oc=5) | Adam Feldman \| Substack |
+| 2026-12-14 | [Arrowhead Pharmaceuticals Sells FDA Priority Review Voucher for $210 Million](https://news.google.com/rss/articles/CBMitgFBVV95cUxQLUNmZ1JKM3B4RWI0el9pUG5EcUlpaU05eXlVYXNmUDlXT3J1S2lXcGtYR2lLSFgwcGxDMmZhVml1MzFtQnJ0N0tPYTRzMDlMTGFZNUNpcjJpUXVYQnFlb3EwNk1ySTFpTkozT2MtOVlzcVd6VTc5UUhFbjkwOHREckhKcUxkRlRHTHpJTG4tTk02MjF6N3dvenRqQjRZcGluOS1Tb3I0LXYzTnM2WVpfY2tZVGlRZw?oc=5) | BioSpace |
+| 2026-12-14 | [Sidley boosts London NQ lawyer pay to £180k](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUFdBcVVzTlNZdERoX3ZmVGFFQ0RaMWtBOXRMNHBleWNUZEZnNDJmVnlUMXh2S1FWN2JBNWdfSnBuNmFhUTBUYXhIbDdTTkxnVGlpZU1rSzIwSzdtRTdhY1dBTGtSZ25FVHd6aUdtOGlIeTNRakcxQnE1VWV3WDIyRElYN1M?oc=5) | Legal Cheek |
 | 2026-12-14 | [FET to acquire Variperm Energy Services from SCF Partners](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMWQ0NlZqWF9vNmxNc1dkZnFObFhvUUpnSng0SDVGdU1xZzdrT21EcDFKbWV0bXB3a2p5ckZRbjJTX3drYTBicjJoZU1rak1rYlE2QVZxeExOU1Q0WVpKUE9GR2ZoUzlQeXRGZ25RdjUyWmg0U05URXRxOUpWaU1jb0xteUxMTnB4TUkwdHVRbDFpZk9MeWloMmx1ekRGZ1JFcFlR?oc=5) | PEI Private Equity |
 | 2026-12-14 | [MVP: Gibson Dunn's Jeff Wall](https://news.google.com/rss/articles/CBMiVkFVX3lxTE45SkJ5cWFQd1EyZ2hpUnVhNnpCMXhOdmVQc3BIbENkZ2llN21Yc05Wei1Jb2U2WHJ3SE5GbE0xb0pWdnl6VEVTRjZDd3pCWHJRd1RGTmZB0gFWQVVfeXFMTjlKQnlxYVB3UTJnaGlSdWE2ekIxeE52ZVBzcEhsQ2RnaWU3bVhzTlZ6LUlvZTZYcndITkZsTTFvSlZ2eXpURVNGNkN3ekJYclF3VEZOZkE?oc=5) | Law360 |
-| 2026-12-14 | [Sidley boosts London NQ lawyer pay to £180k](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUFdBcVVzTlNZdERoX3ZmVGFFQ0RaMWtBOXRMNHBleWNUZEZnNDJmVnlUMXh2S1FWN2JBNWdfSnBuNmFhUTBUYXhIbDdTTkxnVGlpZU1rSzIwSzdtRTdhY1dBTGtSZ25FVHd6aUdtOGlIeTNRakcxQnE1VWV3WDIyRElYN1M?oc=5) | Legal Cheek |
 | 2026-12-14 | [NYC Small Businesses Facing Eviction To Get Free Counsel](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRV9oTjVhREF4TWtvUU1GeF92eXY0cGtvamMxQ1BpOFdQRF9Bc09OZmdOcDVzY0o2aHBhZC1nN2ZzQUZnc2VjNG42MDB3SzRnLWdwMGtVR3k1ZlpJLVQ1NUtJQXlZblh1Q1k3bzZsbTd5bTFSRWdMQ2c5M3hLald5VmJLQ0l0UnZIMTlfdF9pRXpsNTNqc05qbXdQTzN5VTRhUVVaem81d0tGUnNZTDNCb21aNHlwVW5RaXNJNTV1MFVZeHNXb3hQUNIBc0FVX3lxTFBGLTFfd1RpODdLSm5rYTgxRHY2akxmVHBfR0ROSnh1YlUzUms5RHlLWG1rZlg3TkhoMTdVM0FSb2twT2t2REpaOEw4Rk1BcXd6VWxQTkVMWW9TSnZSM3BObm1hN0NWaXYtdGxiVERUR3ZCMTQ?oc=5) | Law360 |
-| 2026-12-12 | [Derivatives, Legislative and Regulatory Weekly Update (December 11, 2026)](https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J2Z2RveFhCbWh6SXBxX1VqRlZaQUI1Q2dLOUNTUlZsMWlYam9BMm5PSVZxTjFJZEstb3dHMnJGSC0wRXRVeElYZlNoMHJzUzB2cF8wb09ZNGVYUVFBbE5nV3BCb2FQUzhzd2ZzNDd6Ni1ULWZlaXJkd1M1Y3ZZdGFDangzS1RHRVVTMnZrWU5oeXdXcDBieEJHdUFjQQ?oc=5) | Gibson Dunn |
-| 2026-12-12 | [Gibson Dunn recruits tech transactions expert](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSlJ6OVFPRDE1LUhJbE9UcXp6ckt6cEJ0R1V1NmdxbDkyRnp4cXFyNHNzWGthRklQZm5BWWJDV2xKNU9sSi1BQVFDU1Z2ai1ZNzVHVi03cVVubDQ4WDZUYjZMY1ZYY181RndlSGNJU1B0YTZ3UlBYWmliUEFESnY4MnpKbVprVUlyVWJB?oc=5) | World IP Review |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-15.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-16.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,6 +25,7 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-16 | [Bank of Montreal Reports US$550 Million Floating Rate Notes Due 2028](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWEU3UDdMOF8wYWVZWVBOUkxDTmdRdWpnX05ELVVJUlhQUVcwRVBkSjVySG5zNkhWRXN6SVVvc3YxbmRiTUkza1lua1UtbXdoelJEbGZmczg1U0F1VkJPNENRLWRmVW4xSjYzUWczRklCaDhKRVdrM3dWV0RNb1NoNlBBYWNlV0ZtYktCQl9UTmRpMHpaeWJHbHl4ZDJueEEwb0p6MElQTnEwR2JNWTlBYkNTZVAxaG5WT0hQTGJrb3hSR2RGQ3ZpdkJPWnpVOGwtd1IyT01zb0d4cnkzNXhhM0w4bUNFODZ4TXVkSENmcFZzZmtEeU45VA?oc=5) | TipRanks |
 | 2026-12-15 | [Where Weil Lawyers Landed in Big Law So Far After Firm Collapse](https://news.google.com/rss/articles/CBMitgFBVV95cUxNcWZjejBRam9uRXRHdGdYMTBtUkZFelNjVldBYmFUOXNrdWpWYlBnSGxfMVBUMGFkQk1CNzJ2Tlp4RU81N0hDWDgyeHlXMTg5ME03b3Z3dVFaTHdaN1ZKUE9JMWwzWXg0UjhyZXlPbmlsU0g5MnJSNHVfemhZSXFFallua3NxLWowZnVBYXZYN25aajVhUFVGRExwb3NLRnBwaEowMnVmUnNZZVFPMEUycUFvVndiZw?oc=5) | Bloomberg Law News |
 | 2026-12-14 | [Sidley boosts London NQ lawyer pay to £180k](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUFdBcVVzTlNZdERoX3ZmVGFFQ0RaMWtBOXRMNHBleWNUZEZnNDJmVnlUMXh2S1FWN2JBNWdfSnBuNmFhUTBUYXhIbDdTTkxnVGlpZU1rSzIwSzdtRTdhY1dBTGtSZ25FVHd6aUdtOGlIeTNRakcxQnE1VWV3WDIyRElYN1M?oc=5) | Legal Cheek |
 | 2026-12-13 | [(USEG) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xeVRuTWRZbDFRSnk1Wmx6Vk5LaThXWEtqcHVGd0p4SGk5MjNQRXNxRTdYbGVxcXMydTk2UkliQ1djV3o2SEJockduTWxySWJWV1E?oc=5) | Yahoo! Finance Canada |
@@ -34,7 +35,6 @@
 | 2026-12-11 | [Report: DOJ Settled Live Nation Case on Trump's Orders After Oval Office Meeting With Rapino](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNE13NEF2MzhQZXNwU2pvM2ItUnNVNHh4b0lrWU43YmVKdTVxNFhNVFRYMi1aVTRHRHBSRXIxRUlXa3ktd05IMTZfcjEtNXJMWnB2ZEJENmtHMGw0Sko5RWFrMVdhYTNHVkpkU0pZaVJEaHdLWVVZZFdJTEN1OG9Ray1ZM0t1ZzgxYWdCVUV5eVJtTlVBank0Y1UzWW9zU1NkX0pIRE5JYWYwVXNVdnJPakRJc0E2OVAtNU9nN0ZPZld4ZnAw?oc=5) | TicketNews |
 | 2026-12-11 | [Sun Pharma completes acquisition of Organon in US$14.00 per share deal](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc29ZSlRxNlotcWo4ajZmenFialJVU2dfVEFjdER3QmQ4V2pCVVBaZXk3YXUtM1hrS1FiVkRHanl4dVMxdjh5YWlUbXhpUjdvcmd4SWMyNEpGLWg2cno3VVBqd19XaDZUQTRKR2U4ampONWxQNU1YQTFCbkQycGRPMjMzeG9UdFp2YXVscVNINHRCc0dSdnFzOWxETS1mZ2NDcnYxY2l1T3lJTms?oc=5) | Business Upturn |
 | 2026-12-10 | [Trump’s Go-To Lawyer Has a Plan to Reverse Hush-Money Verdict](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdnFRc05Wak5HaUpoODVZRTFfU25jenNtUExpdFpZU3FEMDlfcFJja29iWWhPRlR1b2czMkxFQnE3RGhFemVOQk44WkRyQWpGdlFzS1FWcnZvQXZDMHhZYlR6dUs1aHN4RUdJZHVhZDAtRnM5MG8tRzVObjR6LTNhSzl1aEs2MkltZjdVMEdnZVI3dlpYb00xNVQzNHFScUpHYlZMZDlWZUFaWFlyNEh6NWVPRVJzTlI2MEVONFZJMUk?oc=5) | Bloomberg.com |
-| 2026-12-10 | [Vanda Pharmaceuticals jumps after hostile bid from Bausch Health (update)](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSFVKM3pqTTc3aXhpWmgwN1B5NE1remdDYjdHdW9YekhFTlB2U1dPUXFDVzl2d0g0dVBkZnk1TzdiaWlhNFpUamdXYnZCaDEzZjFmVVpfYjhVazZ2RkltcV9KM0w1cVhGaVZmQWdsM2lid0hKcktkdlhPUjR0azNtZTZ0YnBVTmdQLWJqd3pCbHJtZ1oyN240c0pFc0owUWY0LUdlZV80ZlE2cmpnbUxnU0RYN1ZhSEU2dTZYZ2NxeG1zUkc2T0hTVDF1R3dYN1k?oc=5) | TradingView |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
