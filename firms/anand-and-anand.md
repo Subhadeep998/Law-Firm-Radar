@@ -8,18 +8,18 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-16.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-17.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-12-16 | [Top 10 Best Intellectual Property Law Firms In India In 2027](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHI1dHRraG9TT0w3Uzd4MGw2TVp5UzN0RHczQ3RWOXUwbDdaY2ltMnNQSmY1ZGx0aTA2SHFCWDJ0U29IUU01LV9FdUJSMWlUNVVlaWgyMVFOUXdLY3ktU1BzdUJBZFRkMzZwdHNwMVlVM1dKdXVGU0Q0Zi1QeHJBeTI2SDRFRHdpdC1mbDlyUW5yN0ZadG5UeGNGZVo?oc=5) | Inventiva |
 | 2026-12-15 | [Rethinking CERT-In’s AI cybersecurity role](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oVTlYQWVNdXd5clhQZGI1aTRqNDRXTzMxOEFFRWF3UG54UVUwWXgyMnhVc3dFV05WSFpHdW1EMW5CdWlGX0YzTEdzdElSa042amR2NzhQNVFNUGM?oc=5) | Law.asia |
+| 2026-12-04 | [T&S Law advises BLS Polymers on USD27m IPO](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qeGZiVTRvTnBQcmluWDlBbDFVeTRNY0c3eTVHOXluT21sRFhUNjczMl9iX1h2UFFjUEJYWDI0SDVTLVdRd0xVSlRybVQ3dkpVVUxNMA?oc=5) | Law.asia |
 | 2026-12-02 | [AnantLaw hires disputes partner to lead new Indore office](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjeDhBR3p3cGJTM3VhV3hkdncta3c3RENJVDYycVRJSjM5aDZranpYYWxWb2RPU3Z5a1VWY0dRYklRdUVKczVXSS1NU3NUdzNMckU0MWNMWDBvWE1pMkE?oc=5) | Law.asia |
 | 2026-12-01 | [Aegis Logistics raises USD375m via QIP, secures Tristar deal](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QWjl6VlRZdHRPaXBRUTdUTElra25UTC1RRW5uYUYwUUZ5RjRMX3hTYzVGallvYTFuNS1SYlcxaFItY0wtZ1JBVUNqVzBsaFV6N09fcG5IU0lZQk91TGEwX3RGWQ?oc=5) | Law.asia |
 | 2026-11-30 | [Inttl Advocare’s Hemant Singh gets INTA President’s Award](https://news.google.com/rss/articles/CBMiYkFVX3lxTE93MkpfTkFBQVZmSjhlSERXVUw0Y015OVZYLXFwR0t6emcwZGRwbWxYamJHZnViZnRiZDJoLTJSNU0wZ3V1ZEJyX0VEWGdyNDVaQWVjRkx3ejR5bWtWVHNaMFNn?oc=5) | Law.asia |
 | 2026-11-25 | [CMS INDUSLAW advises catering firm Focus Prism on investment](https://news.google.com/rss/articles/CBMiYkFVX3lxTE40NzFFaGpTSVVYTFBDV3hZcDV6QnBEczdaUXBtY3dpdFRqY3liNlZvMkFiU1NiRWdWZVRjT2JRbHpVNmdXT0NWUGdfR0dLLWs5RTR3ZkJ6dVdwSGNOcFMzbnl3?oc=5) | Law.asia |
 | 2026-11-25 | [Fox & Mandal advises Asian Games medallist on brand deal](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RcU5MNS03bXdQUElTSjBFbWVZX19nb1F6M3lkX2xsNXgwMU9wa1pJcmZ3d3RBUW5MUldhMFRJdEZGUlZEZEh0M3V5a3FLaEhyRWdVZDZYZFpWQkJBazRv?oc=5) | Law.asia |
-| 2026-11-19 | [BW Legal World Unveils Compendium of 325+ Most Influential Women Lawyers in India](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSDlpSFRSWFh2MlJnNWtjcnhOaDJNSHFtZkpiMklqeFBKQkpscDBMTllIYmwxZ2ZGTmFjR0N5S0FPMmg3YUVjTzNxNlZjdmhLUm81VnNiQXo3WTlLall1bjMtaVZwRlV0S3p3a2RmeERRUDU0OXBoVW1od3pKU3JBRDgzNW9jd2xMWjNudHczTlY1R0NiWEw0aXVhUXpnVU44eWh3dEVCVkxtYURVWkQ4TE5yTUhsdmlZdzlHamM1RDdPUQ?oc=5) | BW Legal World |
 
 ## 📰 Latest news (last 7 days)
 

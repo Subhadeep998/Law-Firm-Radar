@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-16.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-17.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -27,7 +27,6 @@
 |:--|:--|:--|
 | 2026-12-16 | [Luthra advises consortium of lenders on ₹1,891 crore financing for hybrid renewable energy project in Karnataka](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQX0xIb3REOW05R283VUpHZzhQT0tDNURHbnFiSWlpcUVGX3dSaGZJUHhfMGpWZ0xUS3FwV25CV1VIUTFxWVVCbTJTVUVfNDVkSnh3ZDVaYi00QWdtQ0JHVEQ3UTQzcVl0NFgwRkc0MDRFRWJtMmFRM01MNS1IWDhLdlJ1WDdXc3ZvZTkxZHBiWU1WM1VMTXdVUGIwN2lfQzdSNE5lWXpmVGg0MnpWQVhLVU1NYzZXZ2hfSU9nTUpRMW4yU2JmM1NpanBvSU5JRTZFYklCVV9KUE05eWY1MjBHQU9PQzdnZW9ONUtJNFNINNIB_AFBVV95cUxOM0FoZ0NDMFRLRVhSUlFmaVRSSGlISy1wTWx4NXlCZUxzSTVick4xUnZ5V2tocEtrb2FwS3kwWG5iSktlQU52TzdIOUxtdThYNGo0RlhkcXdIcWtjTm5fQ3VxVWlxQ2M3SjcyYUg3YmNsaGpxNHJTakxqVlNlYndicDY5ZUZCVUdkYS02ZE1FYmgzc1BCMk5JNFJUOU13aGZvTDMwaC0wdWJtX3BBNm5BYzlEWmlVQXFqbU42U1h6VGxwYmZueUVOQmNOR0tISUtucGdodXJpZjhmYUo2bkdnRWQzcXpSWEw4VEE0TlNMVFVnTW9hQlg0VkhCaW0?oc=5) | Bar and Bench |
 | 2026-12-16 | [Luthra and Luthra Advises Lenders’ Consortium on Rs.1,891 Crore Financing for Hybrid Renewable Energy Project in Karnataka](https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDg4LXdRaGpFMGxnbG1lSG9HSUMxWHp6N1dRM2pTZERSRjJWRXprbExjTVVvdUExZ0JodjdUd3NSeTVqaE9yVlMwR3ROLTc0QkYza2ZDb1QzRlljVElWRHBweFF6dnZqS2RaSnlmNjB3QldlYmV5dk1iX2h5NlE0emVjMlRvclF2LU1mYmN5cHpTNGNvMTh0bzFTUGZjaWhoWU5ReVJ0WU0xVklNWXU0UXhn?oc=5) | LawChakra |
-| 2026-12-09 | [Bombay Law Chambers Ropes In Gajanand Kirodiwal As Partner To Strengthen Disputes Practice In Delhi](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVE5zY0drdzZXem1lNUVVcmljQ0xMSmRvWk9yWGI5QjFKcFhobkdlT0U1ZHlnSlVNNE8xMUZYWjNRZG03SG1JM3FReWZtRzk5d2VWYU1VajRCVWZhWUduQ0swZ3RxaDlid18yUnNoZFJEanprYXcydzE4WjBQZkE1anNVNEt1QzVvYWdtTGxjbW9KbG51NWhTWUZXcU1Ca0Vk?oc=5) | LawChakra |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
