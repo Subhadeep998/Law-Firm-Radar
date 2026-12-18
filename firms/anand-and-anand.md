@@ -8,18 +8,18 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-17.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-18.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-12-16 | [Top 10 Best Intellectual Property Law Firms In India In 2027](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHI1dHRraG9TT0w3Uzd4MGw2TVp5UzN0RHczQ3RWOXUwbDdaY2ltMnNQSmY1ZGx0aTA2SHFCWDJ0U29IUU01LV9FdUJSMWlUNVVlaWgyMVFOUXdLY3ktU1BzdUJBZFRkMzZwdHNwMVlVM1dKdXVGU0Q0Zi1QeHJBeTI2SDRFRHdpdC1mbDlyUW5yN0ZadG5UeGNGZVo?oc=5) | Inventiva |
 | 2026-12-15 | [Rethinking CERT-In’s AI cybersecurity role](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oVTlYQWVNdXd5clhQZGI1aTRqNDRXTzMxOEFFRWF3UG54UVUwWXgyMnhVc3dFV05WSFpHdW1EMW5CdWlGX0YzTEdzdElSa042amR2NzhQNVFNUGM?oc=5) | Law.asia |
+| 2026-12-07 | [ALB Asia Top IP Lawyers 2026](https://news.google.com/rss/articles/CBMifEFVX3lxTE9SYXJ2T2Z1Q1lEdHhmSlNiMEh5bUF3V0ZkMGNLLWliaGZtSUp6eTFURGJyVHBNWEJnSDAtamhMbVBuVTVFOFdZdDFIc3F3bDRlbEt4WXRaZVFnY2ZiaXZwSEFyTUc5LTlyd2NJay1wakM4Vnp3TWx3aUZnYjA?oc=5) | \| Asian Legal Business |
 | 2026-12-04 | [T&S Law advises BLS Polymers on USD27m IPO](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qeGZiVTRvTnBQcmluWDlBbDFVeTRNY0c3eTVHOXluT21sRFhUNjczMl9iX1h2UFFjUEJYWDI0SDVTLVdRd0xVSlRybVQ3dkpVVUxNMA?oc=5) | Law.asia |
 | 2026-12-02 | [AnantLaw hires disputes partner to lead new Indore office](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjeDhBR3p3cGJTM3VhV3hkdncta3c3RENJVDYycVRJSjM5aDZranpYYWxWb2RPU3Z5a1VWY0dRYklRdUVKczVXSS1NU3NUdzNMckU0MWNMWDBvWE1pMkE?oc=5) | Law.asia |
 | 2026-12-01 | [Aegis Logistics raises USD375m via QIP, secures Tristar deal](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QWjl6VlRZdHRPaXBRUTdUTElra25UTC1RRW5uYUYwUUZ5RjRMX3hTYzVGallvYTFuNS1SYlcxaFItY0wtZ1JBVUNqVzBsaFV6N09fcG5IU0lZQk91TGEwX3RGWQ?oc=5) | Law.asia |
 | 2026-11-30 | [Inttl Advocare’s Hemant Singh gets INTA President’s Award](https://news.google.com/rss/articles/CBMiYkFVX3lxTE93MkpfTkFBQVZmSjhlSERXVUw0Y015OVZYLXFwR0t6emcwZGRwbWxYamJHZnViZnRiZDJoLTJSNU0wZ3V1ZEJyX0VEWGdyNDVaQWVjRkx3ejR5bWtWVHNaMFNn?oc=5) | Law.asia |
 | 2026-11-25 | [CMS INDUSLAW advises catering firm Focus Prism on investment](https://news.google.com/rss/articles/CBMiYkFVX3lxTE40NzFFaGpTSVVYTFBDV3hZcDV6QnBEczdaUXBtY3dpdFRqY3liNlZvMkFiU1NiRWdWZVRjT2JRbHpVNmdXT0NWUGdfR0dLLWs5RTR3ZkJ6dVdwSGNOcFMzbnl3?oc=5) | Law.asia |
-| 2026-11-25 | [Fox & Mandal advises Asian Games medallist on brand deal](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RcU5MNS03bXdQUElTSjBFbWVZX19nb1F6M3lkX2xsNXgwMU9wa1pJcmZ3d3RBUW5MUldhMFRJdEZGUlZEZEh0M3V5a3FLaEhyRWdVZDZYZFpWQkJBazRv?oc=5) | Law.asia |
 
 ## 📰 Latest news (last 7 days)
 
@@ -33,8 +33,6 @@
 | 2026-12-14 | [IBBI releases rules for insolvency professional panels](https://news.google.com/rss/articles/CBMieEFVX3lxTE9qcVZIbkgxZUZ0MkMwQmdrWUtkUDM3eVJSZEVaMkZWcWlUcThGOFZtRW1kZkNZcnZhY1J0bDBuUWpnNkRGVzhIWHFkVURfa2VGbjFiVVBzS3NjcExWeHRtR2RPd2psdF9mTTFmNE1OaElQdjgzTURWSA?oc=5) | Law.asia |
 | 2026-12-12 | [Spreadtrum Dual-SIM Patent: Delhi High Court Gives 8 Months For Fresh Decision](https://news.google.com/rss/articles/CBMidkFVX3lxTE4ybDVEcTJkQzRkNWVXWHplZ05JZnlnM2FvbkZiNjM5VDZ6OWxIdmJyYVIyTXc1c1BsVjhXcWJ3ZU9NNFBKejFfZkJKMmRWNzhiaGdOSERmZWhBZk9CLWZGS2ZCTmRRbFIxb18wanV6Nnp3TVBzbmc?oc=5) | LawChakra |
 | 2026-12-11 | [RBI seeks comment on framework for long-term bank bonds](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kRXZodGVoeXRhMUNqeVFNR2hUYlBkSV9tcktjTjhWeTFmRDhudFJ6S1BoajRUX2tOeHlFSjdmLWtsa0M4ZnNJc3lVVE5EQXhHeGhIWUU2RFNWUm4wZTBN?oc=5) | Law.asia |
-| 2026-12-11 | [SEBI tightens MII disaster recovery, continuity requirements](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LWndSN01STzhBQVVkMWNibU9XMGVKSktFTV9wN2xSTlA0N1RFZkpXajhnSjJaQ1c5bExHUTNKeHVtX3RfRWhZdXJoZzE2NS1DakdtR19DRjI3SUVYUUxv?oc=5) | Law.asia |
-| 2026-12-10 | [RBI seeks public input on wilful and large default rules](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hREVtd1hKdkpZbHRQNTd4dld6N2JPODBKZXFfT1hwRk9nRGdRZzZmYTgwbWJKNmNSdkVWb2lOY2o3OGpsdEw1ZGkwVmN3eTZQa0U0VHRWYmxXcnlXVlkxb1JHZVA?oc=5) | Law.asia |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
