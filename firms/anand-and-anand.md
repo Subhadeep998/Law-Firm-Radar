@@ -32,7 +32,6 @@
 | 2026-12-14 | [Deals of the Year 2026: Make your nominations now!](https://news.google.com/rss/articles/CBMiakFVX3lxTE5UNjN5Um11NXpMek4zM2lLT19SVWh4QTJ1X0w4c1hnVU1mTko5Q1BaMXh5ZXNqWkJ5WVpEZzJvaHpzRlVTTmd2UXhZeExabmtiNVQtamF2U0RIbFJ6MTZKUG4yd1d0TkdtZXc?oc=5) | Law.asia |
 | 2026-12-14 | [IBBI releases rules for insolvency professional panels](https://news.google.com/rss/articles/CBMieEFVX3lxTE9qcVZIbkgxZUZ0MkMwQmdrWUtkUDM3eVJSZEVaMkZWcWlUcThGOFZtRW1kZkNZcnZhY1J0bDBuUWpnNkRGVzhIWHFkVURfa2VGbjFiVVBzS3NjcExWeHRtR2RPd2psdF9mTTFmNE1OaElQdjgzTURWSA?oc=5) | Law.asia |
 | 2026-12-12 | [Spreadtrum Dual-SIM Patent: Delhi High Court Gives 8 Months For Fresh Decision](https://news.google.com/rss/articles/CBMidkFVX3lxTE4ybDVEcTJkQzRkNWVXWHplZ05JZnlnM2FvbkZiNjM5VDZ6OWxIdmJyYVIyTXc1c1BsVjhXcWJ3ZU9NNFBKejFfZkJKMmRWNzhiaGdOSERmZWhBZk9CLWZGS2ZCTmRRbFIxb18wanV6Nnp3TVBzbmc?oc=5) | LawChakra |
-| 2026-12-11 | [RBI seeks comment on framework for long-term bank bonds](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kRXZodGVoeXRhMUNqeVFNR2hUYlBkSV9tcktjTjhWeTFmRDhudFJ6S1BoajRUX2tOeHlFSjdmLWtsa0M4ZnNJc3lVVE5EQXhHeGhIWUU2RFNWUm4wZTBN?oc=5) | Law.asia |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
