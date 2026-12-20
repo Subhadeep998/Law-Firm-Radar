@@ -12,7 +12,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-19.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-20.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -23,7 +23,7 @@
 | 2026-12-16 | [Pinsent Masons advises on Polish aspects of Guidewire’s $1.7 billion acquisition of Hyperexponential](https://news.google.com/rss/articles/CBMimAFBVV95cUxOODJfc1JKRWM3ZnQ2R1U0am1FS1BsQ3ZEdnZCMExObFN2YVI2M2s5dE5yNlhrYTR2Yy01b2JPWmlobFBZYXVzUzBlMFhEeFJFNlVDNFVMbWFmYU9ZZElKc1o3aTU1U0YyS3kwYnZGU1BjaEJaSExsZGRmekliVHcwOFlCZ05rY3A3OXlkdFNFSFJNeDc5ZHVkdA?oc=5) | Pinsent Masons |
 | 2026-12-16 | [EU ramps up trade defence toolbox as it seals landmark India deal](https://news.google.com/rss/articles/CBMihgFBVV95cUxQSnJtSjZTZlRMU1RuUlNSazI1OXJNaGNXWWdhLXY1dTVjUTRGNXlnQTVjQTJ5eEU5WmthaU9KeEJIUnY5RmQ0X093djZYVEZyMU5iSFpCWlhHS1g5dFRBdUgyVW92d1ZWaEhwVi1uT3ljekpRTGx3bkxhSW9QUEdCMnA3VHFhdw?oc=5) | Pinsent Masons |
 | 2026-12-15 | [Pinsent Masons and Baker McKenzie Advise on Sale of Robotec.AI to Xilinx](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkVBOTd4dWpjMWZvU0hzNnhQQjEyYWZkOFpnMG9Walo4Q0xrSUhuMnI5MWtlVzd4ekJOTjlqX3lleTJiT1lWem1kTmlZQXRLblRYVzZnTFdxZFBla3h1djQyQ1RKRHdLTmxCS1ZpbmxSaU15bXBxRnY3cVEwNnNKSjFPeWFDV1Y5UTlVVVc1bldMbkZuT3htYkNuVlp4RTVtX2FWblN2ZjhNbm5MeWpudWxjV01GVURnRWc?oc=5) | CEE Legal Matters |
-| 2026-12-15 | [Pinsent Masons Leads Ripe On Armed Forces Cover Buy](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcVlJXy10NE1MNXVuT25tS2hOMmhBQTRDRHVsdU84ODBOaXNxVmdhZkxIX3pGVHd5OGwzTmtCczJWV2o1aHdBb0dqTEt5VFVhREdrNFBXdlU2NktZeWlrbXhWMENsYkRYT1dCMzdSWHJjdGhxOGxpWWdfSnlBby1XalZRZFU3VFBaM2g2RHNXeklEV2IzZFQ1Wmp6bzVWMUFwZlpEejZwWmZQOWvSAVZBVV95cUxNQ3p6NlRiSTJFLVdyRmEtY0hhckVEajBtb0lUZ0FlR0RYTlhuT28tb0pYZXZEMnhJT01PRThPMGl4OWVXdVZzNWhWMmRpcERiWlphMmx6dw?oc=5) | Law360 |
+| 2026-12-15 | [Pinsent Masons Leads Ripe On Armed Forces Cover Buy](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Deno2VGJJMkUtV3JGYS1jSGFyRURqMG1vSVRnQWVHRFhOWG5Pby1vSlhldkQyeElPTU9FOE8waXg5ZVd1VnM1aFYyZGlwRGJaWmEybHp30gFWQVVfeXFMTUN6ejZUYkkyRS1XckZhLWNIYXJFRGowbW9JVGdBZUdEWE5Ybk9vLW9KWGV2RDJ4SU9NT0U4TzBpeDllV3VWczVoVjJkaXBEYlpaYTJsenc?oc=5) | Law360 |
 
 ## 📰 Latest news (last 7 days)
 

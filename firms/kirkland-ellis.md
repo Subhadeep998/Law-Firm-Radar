@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-19.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-20.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -18,8 +18,8 @@
 | 2026-12-17 | [Ropes & Gray Nabs Kirkland Funds Partner](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSzNzbjFSOWR2VFRENVF4TlM1bWJMVUYzd0J2czZYQXduSl9CdGpua2QzRjZGbG1lMmhCaFpTVThHX3RDaEs4Tk5ZWW51Vm91RjJtX1o0UlpIdkN2S1JjcTl0WGhjem9wX2tsWEI5WnRaNEt2SzVZd1o1dXE0WXNLV2llc2w5LVZ1dk92SzVIa1hpNFFSTE5KRw?oc=5) | Law.com |
 | 2026-12-17 | [Ropes & Gray adds Kirkland funds partner in London](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYWgxVE5iTFVPWmZNT3otUkVxaVhDTFdNQk45YXM3SDlPbDQ5VVVQN24tQVNpUnNMVWstTjRGRXRLQlp0TkpiN0JGbFZLMVNXR09ieXhxdHhmdEdlTERkRmxtNy10SGdoMmg3RFpPc2E2SDUtSWlfTVhELUZJM0JjVER0YlpSY2lfUnY4?oc=5) | Non-Billable |
 | 2026-12-17 | [C Street Advisory Group Expands Law Firm Advisory Practice With Two New Focus Areas](https://news.google.com/rss/articles/CBMivwFBVV95cUxNNVVHbEtzRnlSV1RnQnNpVmUtVWZScjRJY3hDNkZPQS16Q29Ib3Raamszd0Q5dTNKLXNjZ28wQ0trRENjTkg3UkxPcFA2QU5CZVJqWTNQdkhDY2VLVkdEN295OF9fM0dMY0RZazlNOXV2UHVjZWFRUkp1N0g5YVRuOW05MXNWZmRWc3AwQjdWSjgyZG9vYU1jakRUSEUweDdsSWpMSkZYTWNNQW5femU2UFpCNlhyY0JzRkRJS0FRYw?oc=5) | citybiz |
-| 2026-12-17 | [C Street Expands Law Firm Advisory Practice as the Legal Market Transforms](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNXJ5ZnlwQmRVc1JjVkhLeUxNWWdoZUdNa2tvUGpQMmtNSk5jaGFIa1R4dTRNTk1jalQyT0E4VkRJS3Z2WEpzNG5SbWNOWG12aFNFNWNfbWd3VkxnekVtdDByNkJMbE1CNnFETWtPUHFZZnhHS0J4YlJkWU9IZ3dJUUViVTBlUUxjMk0yY3JKTzdCTHJhbExWcG1pOWc5Nk5OWGlZN0x5RzhUQmhOeWNmUk9nZk5IN19FSXlibjlNUEFDcEw5aUJ0UjVycw?oc=5) | Business Wire |
 | 2026-12-17 | [Kirkland & Ellis LLP Data Breach](https://news.google.com/rss/articles/CBMickFVX3lxTFB2aWt1b3dMX2p3TE5kTUNnbFRhSnNZZHMzZWxpa3dGWENweTFMRTI5bE5NYTJva3BhWU1kLW5NNnhRdFpiR0hURnRwT1REbzNNZHZqUDBHX1lwbTVXZ0NOU0tJMC1MTlJjd3k2eXN3dDNhUQ?oc=5) | Federman & Sherwood |
+| 2026-12-17 | [Donald Trump Is In Deep Trouble Now: The Lawyer He Calls 'My Psychiatrist' Is the Democrats' Top Target](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVUZ3T0VrdEpWMGozZmpxcnRNWUplT3F5eS12YjRwdFNLZ3lkLUlKTzB6MFV5OXNBd1g2aGh6UDhmUHlSdnRpWlpaT3pfNjlVdkJCcDh3NXJvWkEyUDhGamI2bmVTbXphY3VMbVBzbkNscXJtaEg5b2ZtYmRFQ01IemZzbzJTWkp3eGV1VFIzeTBMcUxPM25kblZXdjVQOGpLN0c5Mmpyb1phMkdxbm9kUS16b1JMMGxnb2RuTjdRRERGa3hINlZpempDcEtTdWlnaXc?oc=5) | National Security Journal |
 
 ## 📰 Latest news (last 7 days)
 

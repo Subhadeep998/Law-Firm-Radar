@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-19.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-20.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -27,12 +27,12 @@
 |:--|:--|:--|
 | 2026-12-19 | [No more EEO-1: What the EEOC’s rescission means for employers](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2NWakRUQ1BTUkY2NFNyM1NBczVjZC1NbHhDWUp5am5UdzVlSjR6ZlVmWm5hcU5pbEhEN1QxYVRkZ1c2S2tsZXRoWmdRSFRmdFdocnNRV2E1Yk9zdU40bmVwWHdXb0dSdUFvaVBZVFBxMU1HWjF2cDl2Rm5FODFFT1Axa1BtakF4TWh1am8tbTlMMkJOQVRfd08tR0hSd29BSFJjY3c0Uk9NZUE?oc=5) | Ashurst Perkins Coie |
 | 2026-12-19 | [Privacy And Security Considerations When Deploying Agentic AI This Holiday Season](https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWMwWVBDVEhtZGo0NWJMLUFPb1prRU9yVkNLSXdGTm4xdjNLT0prZWFBdnJzNXh1cl9TYV9WVHEyYTFyaVZaV3JtZ01iMnRxb0tkY3N0M1hxUkZrQVBOMkpRQ3pfaFRVWHZpalBqanJDNV96ZlEwdnh1OHhncXY1czUwMVE?oc=5) | JD Supra |
+| 2026-12-19 | [Hugh Ashurst - Photos](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Tb3RTam44TW9TbDcwcHNtd1ZYNmxiX2xpbjRrUzVIR053S0U5eGlkQ2hVQ1dodW9JcjZCNzB0Y3VPenViLTI5bjBCUmtlY29CbDZ6LXlfa3dzN1ZxTmRqTFUyd2o?oc=5) | On3 |
 | 2026-12-19 | [Jacqueline Bonita Lynch-Ashurst Obituary (1960-2026) \| Coral Springs, FL](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2NFMGFySElMaDBjaXpZNi03endhdTV1bE15ejhibjVJMGtXeDRfLVBJSlJ4V0xhVWY4MzJsTXhRX2dMbVlIMHZYaTJwaGhjZjhOelE2dHV4TDRoR1dUOUtscG91UGFrT0lEaFR3cXlFOGdQZ0ZEeXBaZ3BaejBOV0Uxa3NoQU5lS0R6ZGFjWVlRVW8?oc=5) | Echovita |
 | 2026-12-18 | [Ashurst Perkins Coie Governance and Compliance Update Issue 91](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnpING1DdE5Nam1zb2xsRGVocDg5dXpVeEt0NjRpT1N1anVqTDR3Mk93Z0JiaVpmNDdjcTRnT3ZmMUp4aFZFQXdpeW83V1h5ZHpKOVE2WVp5aFI4ZXFfZDRaVlpaSUFtRXo3Mk5PLVlMT3A4VkdrTGxnWFpvNW5hdTFsMHJTSXFubkw4RkdiSXFad09IbkRhWHM1QmRLdXNONk9KamlvZk5pMEtubEhR?oc=5) | Ashurst Perkins Coie |
 | 2026-12-18 | [Rogue agents: what California v OpenAI means for agentic AI](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSVk1bFYyTEVWT2lPenlvU1BaYzJmNDVtcmFTUVRoTXdod2FNTkh1Um85ZnFhellqaEhUM3NrR2hlQzZzUFAwMXR6MmFxVktXcXZUeEF3U0ZpYUkyTXJ0NFhNd21yQkF5UDJ1blEzR0pucGJUMC16ZXFpZGVoWG9RZDlhYXhQRHlkVTRKdVUtbml1RVIzN282VjFhTWtJZHlQdXdWLUIyZDNKdw?oc=5) | Ashurst Perkins Coie |
 | 2026-12-18 | [Preparing for the 2027 public company reporting season](https://news.google.com/rss/articles/CBMipAFBVV95cUxQU1N1cmR2QVM5UUc4UlFfRFNXN1BFMF9WLXVDLTJBNjlCWU8xbW1feFkzTDhMdlJCbWc1VjdtallaMU9mOTROelBqTkdmM3lJaUV6WUxlSHFzX2w3WVY3cFBWMnZHQjgyOGlfeFlxNTJtQmhwNU5fb2tVdnYyWU5KRU1uRnVYWklyc1FzVVJDN0JHQkxscFF6RFBJenAwOUJBbUozOQ?oc=5) | Ashurst Perkins Coie |
 | 2026-12-17 | [The Reconstruction Test: Can You Reconstruct an AI-Assisted Financial Crime Decision?](https://news.google.com/rss/articles/CBMiywFBVV95cUxQQjZPakdyenNvdXpvOFo3N3BKVDNvREdqU3BjMHdBTzl5NW5rUkdMaHFNZ2lXc3ZWOG5RazM1WDViS2RmMnJBak9QamJ3blJGQTFZTWdQUEZmLUJTNlFBcHR4N2VTN0F0c1VEdGhHTFJhOEM4MTI2cTZrVlhrMFhERzRfNjlIbG9HVjBNVlpndk12eFhNdkQ1UzZ1azUyNlVXMEtpUjdubEhaM0ZoYXNuMkNyR1VadEhoZWlHa0hvTDh3bGdSNjF3aVhsTQ?oc=5) | Ashurst Perkins Coie |
-| 2026-12-17 | [Why the UAE Leads the World in Digital Assets Disputes](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTG9WN3BvVXdHcmZmRlpCV0h4Nm5LTWNIZmtHZjZ0WGVmcEkzd1JPbVVuNXZzS0ZsUFl5aGxxVmVQVzI3V0g3WEdvcjFNRFIyY1JrSEExdDlBWFJYMjhqM3JSQjhUbFRwOU9lTlFMYXhrM2d4bTRuZFhyUUZxcW1PMFR0eEIyaWQwamQ0U1UzM0xoMDVCTkxTZjZYNW9yRVdJbXNYUQ?oc=5) | Ashurst Perkins Coie |
 | 2026-12-16 | [Ashurst Perkins Coie advises Galileo Green Energy GmbH on acquisition of Galileo Empower Limited](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdG96SmVCYUY3ZGdZaDRmT0UtQmNHQ0JXUWktVDRUbWdWWDUyQjdlTE8zaFNaU3N4RE9pRzJrcEppTjJ3RTA1X2p4a080bGsxNlJnam1mQkNmLTN2UkVpWWlfZi1YUzVIdkdlcWZsMEVIdUZ1SlNjMDZrYnpvMkF2R2JUX1hSbk1wQ2FWVjF6MXJwNHZTN04tUnFiOWE2dzU5NEdPb21oUEtyLVZvVVdoNmRMQkZndEpyWWxsS3VBSHZMN1NLcDItN25nUGM1RndkaUx5WXNiNTR5ejdJbHc1VlpvZ3h6TXFVbEhscUR4eS1McEFVeWYyamwta0VyN1JjTXBRT0NtZDFzVjQ?oc=5) | Ashurst Perkins Coie |
 | 2026-12-16 | [DOCA Terminated: Can Proponents Get Their Money Back?](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYU1TbEwzT1cwTU1PMjU2Mm03NWtsY2FxTkRYdVh6Zk9mSl8ta08tSndIY0RKajNGeUN6MXJ3a05nSUNRZmJoZ0JtRGJqY2dMb19za3EyVlJhdVR0eW9IQjNkQ3lXNDYzeGdaX2U0MzFFTzZJZ1d3UWRtSW1OcmVtaHJ4ZXlvck5BeXlRa09lc2lhcnJRd1l1WG5yWHZMQnoy?oc=5) | Ashurst Perkins Coie |
 
