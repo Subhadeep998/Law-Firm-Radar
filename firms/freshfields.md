@@ -8,18 +8,18 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-20.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-21.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-12-18 | [Freshfields partners quit after leaked comments about Middle East](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZGxjOUQyNzRZVEVpVnQxbUVkSGlCa2JEaW5xX18xbTJKWmhBNEozVjUyR1AzZm5Vck9iQTlFNm03NHNxQVBhbmpOaXQ1NzI1Njh6dWp1ay16d2xkYWhRYmliclVuV0FWTk1KekRtOXBxRmE1b2VaVVROdDlVTEdJSllsSzM?oc=5) | Financial Times |
 | 2026-12-18 | [Freshfields loses Abu Dhabi partner trio after leaked email](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMV9yNTA5QzlXVkozb1hXRXNSSnRGZENkRzJMMjlvTkZVYkprdERzdXBHUnd3UnRLMng1aTZmb0hEbjlwclFJOWQxZC00Qzk5TFN1OGRRc0FrU1ZuWXc3SGpnS3VOcG1rVi1Jc1BXVnZReThhYTl2UlB3WmZ6NzJfeVFVcWFTWmVzTlg0?oc=5) | City AM |
 | 2026-12-18 | [What the nexfibre/Substantial prohibition says about the direction of travel for merger control enforcement in the UK](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV1A2blZYa1BNbFEzUE1HQjJhcHBZekIwbm80UmVEZHp5OG1URTh2eFYyd2hQdi13MUJEM19UakI3anFzSk5tY0h0bXFwZXVLSUF0NUcxUWVBWjhvS0w3d0FsQmZkMFI3dl81QTVxcWdKSmFPaFpEZ2tMdW83UUo5OGVoM0tUNDRXYVByMEpOVFF6eFoxNllqclphQi1feGpuVEdmZldmSlNMc0VTTEJIYWhMTVpabFl4dGhtYTM5clZIZ3d2SDZobUQwcE51U04tQ1Nja1V2UkJCRWFIaGYwMGtVOHdjUQ?oc=5) | Freshfields |
-| 2026-12-18 | [The UK Government's 10-year Plan sets out proposed reforms for water investors](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeF9CMHNjQUJ0OFBlR2I5dWYycTJUS2VmUXFEX2J3bUJ6bnVRaEtEWlZnU0lVSTJ3NWREaUE4SHhrVXlSVVhicGpVNHh3TmkwMVk2eGkyYWRqaHRpT1V5aUNLUlZ5QmtabDFUOWllMGJCNFFBaFRTYzY3c0VrVGtaX1M2YkRxYWRERk9adml5YWdScDZpQ0QwM0VuQVYybC14MEhLbk5zR25meDNGSlRYNVU2Z2s4b3NCZjFCMVIta2tieG9jRjFPeERSOFB1QUtPRDRfZTdiSjBIekNNSzRyTjJR?oc=5) | Freshfields |
 | 2026-12-18 | [Freshfields Continues M&A Streak With Role in $10bn Uranium Combination](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZzdHQjB4NUlsMk50aUwwSEVLY1l6NThOTnE3NEN4OGQzWXdjUWFaVHcxYTU3NHZCODBWcUtuS1cwWUJZMEJMQnBBWTZLUXNULTV3dzNqVmNzWElvUzhzYnFHR1NwRzNKVTV1eHN5b18zNVFnbGhiTy1RMTNFRExUclk5U1NKVmhVMnJBZTRvNDhNRFA3emZOM2dDY2VRc3U0VERYRWZDcmstNEp4WHdRZnFUVklXd3JCTVNneGdzYk0?oc=5) | Law.com |
 | 2026-12-18 | [Freshfields to lose all three of its Abu Dhabi partners](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZHpTTjduZkgzWXpycTdyelBpcHczRUk0ajhrNHpKdGZZZHJnd3o1cjRZbEh0ZjFQT1RKNnQzS1BFMmZBckl3S20zei1GWk9ETzAyZFI4MTFMOEl3UGJoX1EzN2NQX0hfTWtVX3ByMjFqVE1CUXg2TjRfZy1WSkNZaHRDT1ZLdE5GWnc?oc=5) | The Lawyer |
 | 2026-12-18 | [Freshfields revenue climbs 9% as US business passes £500m](https://news.google.com/rss/articles/CBMieEFVX3lxTE5LV1E3SnI4NF9ZVGZOVnpaMWdybzAxSHR1U1ZtWUVJOXRDUUFBbHhiOGx6V2syd3kteHpReEhrYnZaUDVUS2xlN3gzS0lTQUNWZElaUzJfY1p2Q1R1SjdKZzFCaWlqSW5XNmZGX0NmNGlYRjZHT0FxUg?oc=5) | Non-Billable |
 | 2026-12-18 | [Freshfields faces Abu Dhabi partner exits after losing client work](https://news.google.com/rss/articles/CBMingFBVV95cUxPMU1fbWo2RGNoWmloaFAtaV9ZaUllazFfV0V4VW0tdFJuTTNSMzdNamd1WU8tM0cyNkxZTFFKdUtBS0RwUGdjX2hRREJuWXROekxOdWo1LU9nd2R4RjRZSmhQOVhkQWtCNk9iU205ZWtpTFJoNmdobEs3VVo2SEdZb0xDdFlTOS1hOE94NGtSbmJFTFV4QUZWNV9XSU9Sdw?oc=5) | Traders Union |
+| 2026-12-18 | [Freshfields accounts reveal rising profits as Abu Dhabi partners exit](https://news.google.com/rss/articles/CBMisgFBVV95cUxPejBrTlNhUk9WVXBZTEJqdW5VVlFsVDQ0UDZTSEduSzRaSUNjUk93QVhXdHdQZ09VelJkRlJxQmk1MkZTX3ZXY2NQd0hqTldqakhESUtoYklSWXZXdm5RLTJnLWlSLWVTalhYWi1lWDR3U283TUtPckdfWlRWVEdpLWZOSHZDeFlCTnNjb0xrUkhvNm1WU3RzWjJnSWQxZlplNk1FMmc0OThlYnd3bi1uRmVR?oc=5) | Legal Business |
 
 ## 📰 Latest news (last 7 days)
 

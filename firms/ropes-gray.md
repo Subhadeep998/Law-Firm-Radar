@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-20.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-21.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -28,13 +28,13 @@
 | 2026-12-19 | [CAFC: PTAB Must Not Reformulate Petition Grounds](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcC1DUVoweGRHQlJ3eEItbFdpS3RuOV9pZGk4YUUtejJnaDB2emRIOUp1SlM1RjhLTVc5bmNUNVZwUm5NRzFyOFFXZzZWUFBqeDFFS0VLZ0lrQ3RUT01RRUJodG5yRlQxaUptb2pYWlo1Q1hfUk5nLVlKVXI2UDhfbUZGSHpzN0dRZWtfRUZtWUpXU2w3UXk2TEpkeFpyTWVld2E1SDBtUmJ6aDBMb0VYX2RLVjNJM1cwM25GdkRB?oc=5) | Legal 500 |
 | 2026-12-18 | [Ropes & Gray assists WCAS in acquisition of Trimbles’ Maps business](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUDhtLXkxS3RGNWRtd0RDSWVNMUROb24wMkZWTW9VeWo0MmxhZmlTd1ViQ3FYNFVKU0tKZGctSGpiVm5BTE1RcXEyQkFzRkUzblRWNzdYOVZoNk96X1NmRjlYdXRCTnkxNGxEUjMtR2lROFZtbVlaRW1Wemg3N1ROdG14amU5eGV4UjkweEhsYkM?oc=5) | ICLG |
 | 2026-12-18 | [Ropes & Gray, Skadden Steer $2.2B Trimble Carve-Out Deal](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDBmME9jcFppdzJzQkdEa0N4ZTVyVU5xMmJwNDJ3dEliakFza1A3MWpHamFYVlVCclJ6Rzdrcll5ZFo0UkFfVGVaUHY2cjVzLXB4OHljdWp2VmswUHlwYzRyZEpoZF9zNkR3SlhZMzUxZGN0SnlFZE1NNHhraV9rS2R4LVVhOV9IbUhkWUNkaGhCUng3VVZ30gFWQVVfeXFMTmJmb2d4WmhDdnJjclhOaWpjMUVWSjlhT3lPeWNTc2pHQVFMMWdVOXU2THNPY2V6WDNRYTF5X05rUDNtcldXTVY5LWQxQ1NSejVla005Z1E?oc=5) | Law360 |
+| 2026-12-18 | [Where Weil’s lawyers are landing after law firm’s collapse](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOHpLa2dCbWtnQkVhdzgyVWVqa2Jrd1pKU3VvVENHZTNOMHF1RzJzdE96TWVQQ204WWxwREJZS3I1Qm9TYWdCNXJkelp2LVRCMEhpSkJlV0ZOdG5EZVB0blJ1OUc1d2lrTXprR0dIaUtoQmhKZEZsOWZST0pOVnF3QmpLX1JXUElybllrVGhIN2tSbzZHRWlXcHRxUFVlT2tSWDFZNnIzVWUyOVk0RVBvLUFn?oc=5) | Reuters |
 | 2026-12-18 | [Insurance Recovery Boutique Matches Ropes & Gray On Pay While Handing Out $190K Bonuses](https://news.google.com/rss/articles/CBMiswFBVV95cUxQUmdTOUZyMkl5X2NGMDdmZjAzekxQa0lIdVdsd2RpWWQzZTYyUjlXanMySDhHSjNlbUc0NHZYeGNSdmJpejZVNGpadXY0VElSYmowYzItREJBbzJvZnk4LVI1dDZDSDZrQU1RSTFNMENuRGE2U2Z0Q0tjNUlOSXlncjhhakJQblhsamNsSUdFMjJtLXdKbEZLckYzSWxqeUFhMzVLeWIxeFRhV1VWZnRfRTlwSQ?oc=5) | London Insider |
 | 2026-12-17 | [Ropes & Gray Nabs Kirkland Funds Partner](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSzNzbjFSOWR2VFRENVF4TlM1bWJMVUYzd0J2czZYQXduSl9CdGpua2QzRjZGbG1lMmhCaFpTVThHX3RDaEs4Tk5ZWW51Vm91RjJtX1o0UlpIdkN2S1JjcTl0WGhjem9wX2tsWEI5WnRaNEt2SzVZd1o1dXE0WXNLV2llc2w5LVZ1dk92SzVIa1hpNFFSTE5KRw?oc=5) | Law.com |
 | 2026-12-17 | [Kirkland & Ellis funds partner exits for Ropes & Gray](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbUFVaWZyYVVmVml0aUJuVnIyR0tRR2tQQ3F2R1hNTkVtLTA1anh5NkNoOHViUDBRX3phbFhKYTM4d1VXYzdfVHJVOWRBc1hNZnpHU2FaM0VWSTU0dWVhMHZvWlhJQkhoZVRYdDN5ZmNHcGdwZ1VYclJMV2FoWjdRblBtbGdJRkNwRVM2TEMyUVBkT0FZU3gw?oc=5) | Financial News London |
 | 2026-12-17 | [Ropes & Gray adds Kirkland funds partner in London](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYWgxVE5iTFVPWmZNT3otUkVxaVhDTFdNQk45YXM3SDlPbDQ5VVVQN24tQVNpUnNMVWstTjRGRXRLQlp0TkpiN0JGbFZLMVNXR09ieXhxdHhmdEdlTERkRmxtNy10SGdoMmg3RFpPc2E2SDUtSWlfTVhELUZJM0JjVER0YlpSY2lfUnY4?oc=5) | Non-Billable |
 | 2026-12-17 | [Skadden adds private equity trio from White & Case in Hong Kong](https://news.google.com/rss/articles/CBMiowFBVV95cUxPbk5wMi1jOWFmcm83VzhMcWFGS0FFdmdSZUk5UVV0WWJIWEozUDhtVVI2MTdZTXZNbEpRa1FRMnEwRFkzdjUzdXJzbkxnb2FPQW82cnpLZUZzQnBQMEV6MVU1MTI4X1dXMXBLbVJOWHpKbVJPQzhXQ3ExQ3BUWWh6VnRGdEFVcWlGTnBJbTM0ekl4dnlkLUt3TVFLczVtVXhyV1l3?oc=5) | \| Asian Legal Business |
 | 2026-12-17 | [Alexandrou joins Ropes & Gray](https://news.google.com/rss/articles/CBMifEFVX3lxTE45THF2b0h3LTZmYWgyYXF1WlN1VEZGSjlKS0wtZzJuWDBxWkppaWdLYVRQYzJGOUQ1Qkc4Zjk4LUhvX2xfNzVSNWVuSVpXdkIwb1QzNGw5NjNpOTBIWWN3elJkOVJVQjB2ODNpV3A4WDNBOWp2VzVHaGtTMDg?oc=5) | Solicitors Journal |
-| 2026-12-17 | [European Council Agrees On A Unitary Patent And A Unified Patent Court](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR3hFZzJKTGN1NDhHTVlEeHc1djNwd0xDSFR0OEM3XzAtSmZkVlhZWXRRYXNPdjE0RUlMUGpWdE9NT2JHSWkyNUJkUVdmZHlSOUVBc3NEbmdwdHA4R2QwbjdkcnRnT2VyQXBTUldqWE9YeXdkNE5XOE5GMTNtV1MtNEJxcEljQWpQUkF4TmY0VFBfZlFfNHE0YUhVdk82bnM0T2xFMUNLQURoYmtyN28wX1RfSFltWURyWnlVOHhLZXlLdFQzV0RhdUNReWVEYndQRGl3?oc=5) | Legal 500 |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

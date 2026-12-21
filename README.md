@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/Subhadeep998/Law-Firm-Radar/actions/workflows/daily.yml"><img src="https://img.shields.io/github/actions/workflow/status/Subhadeep998/Law-Firm-Radar/daily.yml?style=flat-square&label=daily%20news&labelColor=0D0F12" alt="Daily news"></a>
   <img src="https://img.shields.io/badge/firms-30-F2463A?style=flat-square&labelColor=0D0F12" alt="30 firms">
-  <img src="https://img.shields.io/badge/updated-20 Dec 2026-00CCBB?style=flat-square&labelColor=0D0F12" alt="Last updated">
+  <img src="https://img.shields.io/badge/updated-21 Dec 2026-00CCBB?style=flat-square&labelColor=0D0F12" alt="Last updated">
   <a href="https://github.com/Subhadeep998/Law-Firm-Radar/stargazers"><img src="https://img.shields.io/github/stars/Subhadeep998/Law-Firm-Radar?style=flat-square&color=E6B85C&labelColor=0D0F12" alt="Stars"></a>
 </p>
 
@@ -28,14 +28,14 @@
 
 | Date | Firm | Headline |
 |:--|:--|:--|
-| 2026-12-20 | [**Skadden**](firms/skadden.md) | [Skadden Salary 2026: Associate Pay, Bonuses and $7.01m Partner Profits](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aaEtycm1ycFBzaE42eFJ4SnFVeEdvUl9DOWc3WDgzVjJ5UmtaSkpvY2xqWHJaYzIzOHdhRUZIZFFYOXU2dUlJUFFXZmVRTWVC?oc=5) |
+| 2026-12-21 | [**Skadden**](firms/skadden.md) | [Inside the Courts – An Update From Skadden Securities Litigators](https://news.google.com/rss/articles/CBMie0FVX3lxTE96Mm5nalF6OERjRUVJUGxCTm5BbmlWaU9DZEctOXk4cXlUMXZ5VmtTNF92dkhRU1ppWk0td0tPRXVwRUhsSGprQnZrZnB3Sk9TNGNPdUxnOWU5aFgzdk1DVTJadnBOblhkZDlXRjhtZ19kM2VrVUZNZ0ZvRQ?oc=5) |
+| 2026-12-21 | [**Gibson, Dunn & Crutcher**](firms/gibson-dunn-crutcher.md) | [Theodore J. Boutrous, Jr.](https://news.google.com/rss/articles/CBMic0FVX3lxTE9STEFKOXp0Wk8tck8xRENNdHlnRl8zbHBYMzNjNVRnQ0gwT2xXekdiWXVuR2p5blAzdXBma0lHVk9jZUNFcDAzdHZrQkRlUUM1c0xlRmx5eFMzTGJzdVpJSXlpRlhfSm5hUWRxS3N3ME5pTk0?oc=5) |
 | 2026-12-20 | [**Cravath, Swaine & Moore**](firms/cravath-swaine-moore.md) | [Boutique Law Firm Bonuses Hit $275,000 as Cravath Outgunned](https://news.google.com/rss/articles/CBMiigFBVV95cUxORW9YQWxSbE5lUV9mVjRGaTk4T08ta29FR1ZNTENpUTBJM1RsQWptUUg2YXN1T2J0SGdWWFhOVlhGbzlEcXV5VDJHaV83SDd1T1dLeXBwM0o0SGZZUXBsZzhXNk5GSUhqQlFfd0FFY05qMi11Z2ctRnhLejd6X3ZFWU5qVHVVdGdPamc?oc=5) |
-| 2026-12-20 | [**Sullivan & Cromwell**](firms/sullivan-cromwell.md) | [OpenAI Launches Astra for Law to Support Legal Research and Drafting](https://news.google.com/rss/articles/CBMickFVX3lxTE9DWTJTODBLS1E5ajlaWW9yemZsLURGbHJyUjJNWWdZME5MdVI5aC15WGRCbW0wMjV5Q2xpTjN2ZHd1ZlVHb1Jhci1kbXdKZ2dkM3FQdEZiYV9IQWE0X01YcUQxS1E1d09JVV9pcDdQWTRfUQ?oc=5) |
+| 2026-12-20 | [**Sullivan & Cromwell**](firms/sullivan-cromwell.md) | [Black Bayou Energy Hub Closes $1.4 Billion Debt And Equity Financing For Louisiana Gas Storage](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWE5lczZobEhyN2tSY0RrdmZITk96RU1VUGZ5QjJyNFBBVm1KT1pRY1dseXNKYnBtbWhDWjBZX0M3SHhuT2JpZ0N2YVlHY1Y1REx0dUc0Wno5Uy1DdW5pZmhWNHNXRllOY0pIck5CV1FkUFdjckhETmNjR1ZRUGtGLVk5VjV5R2NieVk0MFlLVURpbTRpVzdTTGxLYVdZZXRZWDVMNU9MMUFFelY2SkRUc0Z4WQ?oc=5) |
 | 2026-12-20 | [**Linklaters**](firms/linklaters.md) | [Khaitan & Co, Trilegal, Linklaters act on InCred Holding ₹1,494 crore IPO](https://news.google.com/rss/articles/CBMitwFBVV95cUxObmJIcUx2WEVGbWxZLW1vSUJ3WDhIQzU4MDk5cXd1U0x0Sy1iS1BJZlduUVdXSFZ0RlU3b0djM2NBU2FtdldKU1hmcU1rb2c1UUg4NG5mWktYZm4zWU1JU3l3NWYxSDJZU3hzNzFpT0lVT21HZEo1VVRPSmdCZHNCNW1MbEdBUy1VTm02LTRjdGhJMzhvbGRJSEN1WG5wVzVVYmhkWHJnaG9mYTVZa0JIYmZ6Nm8xZWPSAcQBQVVfeXFMTXdZQzlNX09MczhVSmhPQ01tSTJTWnE0WjVjT0Fwb1k0V01jY1R2R1pYWWtYSU9pVWtKcFZ4WFFFYjNPTWh4aThHVnJYZFV4MEdnMzY3X3lVbkVEOGdrdDhidml1NkVETE5OUG5CRU5sWEc5WndEcmFPSTBkcER4T0x3ZUhfVG5MbkpyRHFuay1vN2Y5YkU4TFNJRXNaM0ZvMEdwUFpySlplN1FoUFBYMXVxSTRjOG9IeHhWOTRoeWhEdFdJTg?oc=5) |
 | 2026-12-20 | [**Cyril Amarchand Mangaldas**](firms/cyril-amarchand-mangaldas.md) | [Ruchi Mann Joins Cyril Amarchand Mangaldas as Chief Marketing Officer](https://news.google.com/rss/articles/CBMikwFBVV95cUxPS045di1weUthU1NZYnVMSXRTWnZrSF9yYVE0VWludTc1blY5N0c1clRjeHB2R1UxX2pLdW5MUlNEYkJCQzhPeDBqNE1wc1hrS2xUR3VCRGRGN0lCdWdmb1JtX29aX0lBS0tCTm1sZnRueV93eWJPR2lkM0V1alZ6b3EzbF9aRWJfYUNyV2xMaXRwZ1U?oc=5) |
 | 2026-12-20 | [**Khaitan & Co**](firms/khaitan-co.md) | [Khaitan & Co acts on Constl ₹550 crore fundraise](https://news.google.com/rss/articles/CBMimgFBVV95cUxONXpPU254OVc0ZllpOUQtVVNYaTdzRXB2eTExRTJFZmtyYXRtSUhZeWJDM1pWYW9sbUxyRjRYMXUxcjVNbWRWM0tqWWptLTJxamluUDJRbXdtbmJjd2pPX29MbTh0ZTFvTUF1aDlnaWFWdFRuZW9iV2tEU2JPd0wwR2xfc2lSaVNKaElwSFl1c2Ntc05sbkplQ1hB0gGnAUFVX3lxTE9yYTN1ZmpXQkVfajNIa215WWZ4UlVIZVhBdmxvVUt2c3Rwd2QyY0lIbldieGozcmdEUzluUGJvc0trZ2JwTnIwUGpqRzR2UVIwWVdtLWxDSlF3ZnMxMk1ScVU5VVBoc3U5WjZVczVSeHk5V0w3Skg1Y0ZQMmt5NEpLc3lwOExPX3Znc3VVREJKcy1NSWVBV2Y3NFhkN2FXSEZKV3BlRC1R?oc=5) |
 | 2026-12-20 | [**Trilegal**](firms/trilegal.md) | [Khaitan & Co, Trilegal, Linklaters act on InCred Holding ₹1,494 crore IPO](https://news.google.com/rss/articles/CBMitwFBVV95cUxObmJIcUx2WEVGbWxZLW1vSUJ3WDhIQzU4MDk5cXd1U0x0Sy1iS1BJZlduUVdXSFZ0RlU3b0djM2NBU2FtdldKU1hmcU1rb2c1UUg4NG5mWktYZm4zWU1JU3l3NWYxSDJZU3hzNzFpT0lVT21HZEo1VVRPSmdCZHNCNW1MbEdBUy1VTm02LTRjdGhJMzhvbGRJSEN1WG5wVzVVYmhkWHJnaG9mYTVZa0JIYmZ6Nm8xZWPSAcQBQVVfeXFMTXdZQzlNX09MczhVSmhPQ01tSTJTWnE0WjVjT0Fwb1k0V01jY1R2R1pYWWtYSU9pVWtKcFZ4WFFFYjNPTWh4aThHVnJYZFV4MEdnMzY3X3lVbkVEOGdrdDhidml1NkVETE5OUG5CRU5sWEc5WndEcmFPSTBkcER4T0x3ZUhfVG5MbkpyRHFuay1vN2Y5YkU4TFNJRXNaM0ZvMEdwUFpySlplN1FoUFBYMXVxSTRjOG9IeHhWOTRoeWhEdFdJTg?oc=5) |
-| 2026-12-19 | [**Gibson, Dunn & Crutcher**](firms/gibson-dunn-crutcher.md) | [Gibson Dunn takes Weil’s 23-partner private funds group across New York, DC and London](https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjJWbDhVTjN1a21XOFRzSkxKbk5LdV93Vmpza0k1b0Z6SjNtSHRLeWdjdkVlYlZ1d0trVEJONGxrendJSm1IM2xkUEY5SXNZTEstVUtweGlSdVJXckgzWENJamp3UmxVSnVXZTEwalFEeTRYaXlZczNPWkRIRmZXNEJWeHRBb0EwUGluQWYzUU9WSWIxQnU5b1pSTWdpUWMwYTc0VDNzQzNJX0RlV0dTNEdadjBKWmM?oc=5) |
 | 2026-12-19 | [**Sidley Austin**](firms/sidley-austin.md) | [Big Chicago landlord eyes deal for Sidley Austin’s Loop office tower](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORDIwSnhjYWJuVldsUGRjNWpqNlNKOVdTTi1oR3FjYjVQQVVmemRuT1NkX19ZZC1IQkVvZHZ6VDBKeFA5VGw0eEtqd1FIckYwSnNscFZqclJ0T2V2eXJTT3FhUVVNeUZxbWVULVlmZG14RkhOMXExbC1Lb0wtbVdXZ1BNZ3p4cXpjTGFBOWpFQzlaTnN1bTNQZlV1WW9tNWloRkFIUjdETi0?oc=5) |
 | 2026-12-19 | [**White & Case**](firms/white-case.md) | [Savi Hebbur to Join ArcelorMittal as Group General Counsel](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTWZQelNMOU03Vjlod3FSMnB0bTNGay1na0NiTjZxNE9BejJzUzNzaHAyUV8xV1dZbHo4eHhHMTNCQnBJUUdHYUkzMmRxSmEyRWxsYTl4dWxEVVVzUHlsTkFVc1U4ZEtfOWsza3pVYVM1VVZjSXJUb2YxNTZlYVhPd3hsdlE?oc=5) |
 
@@ -83,7 +83,7 @@
 | [**Ashurst**](https://www.ashurst.com) | Corporate, infrastructure | [Open →](firms/ashurst.md) | 10 |
 | [**CMS**](https://cms.law) | Commercial, technology law | [Open →](firms/cms.md) | — |
 | [**Simmons & Simmons**](https://www.simmons-simmons.com) | Life sciences, financial services | [Open →](firms/simmons-simmons.md) | 9 |
-| [**Bird & Bird**](https://www.twobirds.com) | IP, technology law | [Open →](firms/bird-bird.md) | 9 |
+| [**Bird & Bird**](https://www.twobirds.com) | IP, technology law | [Open →](firms/bird-bird.md) | 10 |
 | [**Pinsent Masons**](https://www.pinsentmasons.com) | Technology, infrastructure law | [Open →](firms/pinsent-masons.md) | 10 |
 
 ### 🇮🇳 India · Law Firms
@@ -97,7 +97,7 @@
 | [**Trilegal**](https://trilegal.com) | Corporate, technology law | [Open →](firms/trilegal.md) | 10 |
 | [**JSA Advocates & Solicitors**](https://www.jsalaw.com) | Corporate, regulatory law | [Open →](firms/jsa-advocates-solicitors.md) | — |
 | [**Luthra and Luthra Law Offices India**](https://www.luthra.com) | Corporate, dispute resolution | [Open →](firms/luthra-and-luthra-law-offices-india.md) | 5 |
-| [**IndusLaw**](https://induslaw.com) | Corporate, venture capital | [Open →](firms/induslaw.md) | 7 |
+| [**IndusLaw**](https://induslaw.com) | Corporate, venture capital | [Open →](firms/induslaw.md) | 8 |
 | [**Anand and Anand**](https://www.anandandanand.com) | Intellectual property law | [Open →](firms/anand-and-anand.md) | 7 |
 | [**S&R Associates**](https://www.snrlaw.in) | M&A, capital markets | [Open →](firms/s-r-associates.md) | 9 |
 

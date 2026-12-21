@@ -12,7 +12,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-20.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-21.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -22,8 +22,8 @@
 | 2026-12-17 | [Water Bill contents trailed in Burnham’s 10-year plan](https://news.google.com/rss/articles/CBMilgFBVV95cUxPLWVCWGJEbE9pYUg2YlladExwOGowS2J1dzZtcWJpVkNaOE9ySUczUGs4eXVwMXc1RXJYQ0V3RFRUMGZNdlJ3ZEhEbFNuX1RicDF0Q3BVUXlHZ201TDN2Tks5YWhVRkNHNjNNSld5OTNwclgyM0V1OEJWa2J3Q1ItOG1kQVdxVGpBYnVsSzFlTUg5dmVpUXc?oc=5) | Pinsent Masons |
 | 2026-12-16 | [Pinsent Masons advises on Polish aspects of Guidewire’s $1.7 billion acquisition of Hyperexponential](https://news.google.com/rss/articles/CBMimAFBVV95cUxOODJfc1JKRWM3ZnQ2R1U0am1FS1BsQ3ZEdnZCMExObFN2YVI2M2s5dE5yNlhrYTR2Yy01b2JPWmlobFBZYXVzUzBlMFhEeFJFNlVDNFVMbWFmYU9ZZElKc1o3aTU1U0YyS3kwYnZGU1BjaEJaSExsZGRmekliVHcwOFlCZ05rY3A3OXlkdFNFSFJNeDc5ZHVkdA?oc=5) | Pinsent Masons |
 | 2026-12-16 | [EU ramps up trade defence toolbox as it seals landmark India deal](https://news.google.com/rss/articles/CBMihgFBVV95cUxQSnJtSjZTZlRMU1RuUlNSazI1OXJNaGNXWWdhLXY1dTVjUTRGNXlnQTVjQTJ5eEU5WmthaU9KeEJIUnY5RmQ0X093djZYVEZyMU5iSFpCWlhHS1g5dFRBdUgyVW92d1ZWaEhwVi1uT3ljekpRTGx3bkxhSW9QUEdCMnA3VHFhdw?oc=5) | Pinsent Masons |
-| 2026-12-15 | [Pinsent Masons and Baker McKenzie Advise on Sale of Robotec.AI to Xilinx](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkVBOTd4dWpjMWZvU0hzNnhQQjEyYWZkOFpnMG9Walo4Q0xrSUhuMnI5MWtlVzd4ekJOTjlqX3lleTJiT1lWem1kTmlZQXRLblRYVzZnTFdxZFBla3h1djQyQ1RKRHdLTmxCS1ZpbmxSaU15bXBxRnY3cVEwNnNKSjFPeWFDV1Y5UTlVVVc1bldMbkZuT3htYkNuVlp4RTVtX2FWblN2ZjhNbm5MeWpudWxjV01GVURnRWc?oc=5) | CEE Legal Matters |
-| 2026-12-15 | [Pinsent Masons Leads Ripe On Armed Forces Cover Buy](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Deno2VGJJMkUtV3JGYS1jSGFyRURqMG1vSVRnQWVHRFhOWG5Pby1vSlhldkQyeElPTU9FOE8waXg5ZVd1VnM1aFYyZGlwRGJaWmEybHp30gFWQVVfeXFMTUN6ejZUYkkyRS1XckZhLWNIYXJFRGowbW9JVGdBZUdEWE5Ybk9vLW9KWGV2RDJ4SU9NT0U4TzBpeDllV3VWczVoVjJkaXBEYlpaYTJsenc?oc=5) | Law360 |
+| 2026-12-14 | [Pinsent Masons advises Trustees of Star Group Pension Scheme](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOGc4MkxHbmVPaXNIQzZFWjVuaHFrenJtOHdEblhZTUdKVEh5U0ctTm1MSTBQTkxXUmZ5d3NaYm5QTDhhOTJTcmxuSDV4Y3NaLVJmOWdYeXlZQUJOTkxTcUhfV2NORFNxREt1ZFFyM3ItRm1McmMtd2dQaUxEMEVmX0ZhRlJITkdVU0lqQXdWanVRaHdwcWNsYlE5b0dGOVkyeFU4OEhfaWZpdlRXdFhYV0M0TQ?oc=5) | Pinsent Masons |
+| 2026-12-10 | [Pinsent Masons advises Principal Asset Management on €28.4 million acquisition of R&D centre in Wrocław](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdkZrNXFwZ042TEp5SDNnakNJbkQtWG1ZaXk3UWJkMW5DSXVteEZrR3JWS0VWNW4ydVVzODVWd0xfWDJrd0NubVdvVVRoTGJpc1p0TGVXOFVKejltVDRSYV9WdW5sY1FEUVMwZl9kSHp1Zm5BM1NXaHNadGN2WHczUEZvR20yU3FvMWs0b2lKRzVLU203azVMOS1oOWFaLV9JNjVOaFZnMXU1a1Jyd2x2RWFLcFd3YU1KMzJtMGNjVFZGdDliM1NkX2xzMzhoa1o5dVMycw?oc=5) | Pinsent Masons |
 
 ## 📰 Latest news (last 7 days)
 

@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-20.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-21.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -19,7 +19,7 @@
 | 2026-12-18 | [Cyril Amarchand Mangaldas, S&R Associates Advise On Integris Medtech's Rs.1,112.60 Crore IPO](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWxhT08tdDR6Z1J3WDFkMVdfSEJZWm14U2FLNTJHYVFMZGg5bHRQMUROeGFQbkJYUUU4R1JDX2pzUUdKNzlVSTJqN1B1M05YRXk3Zy1sUzhHNGxhd25LbWI3YjNqaFRqdUFzcGw2bTFqLTJEeVFwOWxzT0E4SmlqS0ZmelVlcG92SWlMYjctRQ?oc=5) | LawChakra |
 | 2026-12-17 | [Khaitan & Co, Trilegal, Hogan Lovells Cadwalader Advise On Milestone Gears' Rs.975 Crore IPO](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ3RYWGk3TkItUEo1YjFrTndXNkU1V2lGQ215WU1kQW8wM3pyNTQwaXhXX3otWGFUMEpnMi1MOWEwdHBQYmpDQnItVm9lWUU0Zjg5RmNmc25xbFBTTTlfdE5vU19LZm9pWno2NlE5M3NJdnZPdmFtVk1uU3U1S1hTcFVndXF4eFlZaFRaQ0FiY2RzX2h5S2NTUXlvZVgxWWMtRVB2VjRkeDhBdWpaMnc?oc=5) | LawChakra |
 | 2026-12-16 | [S&R Associates advises Selling Shareholders on ₹9.75 Billion Milestone Gears IPO \| SCC Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRW11OVhIeEFZeWdlTzlvUlBISDFjYzZXekwzZnpOaWY1dkhuLUlQejUzMVFsVjhEYVNnX0hNQ00zMG1ZZXRTV2dIcVF0OXZJWWZyeXVwNlpsTzJZWF93QWFNMHpPQWx2VE1Fb3NqWERQTDVZVlNfMDFURGo3Y3BLR2pfVXFQYlhKNEZPdXVOVEdvR1hYbnJIUlkwS1A4UnZHQi1UMkVJSzFNSW9oM3dF?oc=5) | SCC Online |
-| 2026-12-16 | [S&R Associates Advises Selling Shareholders on Milestone Gears’ Rs.975 Crore IPO and Pre-IPO Secondary Sale](https://news.google.com/rss/articles/CBMirwFBVV95cUxQd1Y4VFVYQzB1M0pjYWx1YVV2WnRaeFBZU0hEOGdUM1NuQWozaTdJT1hONlFDZ0Y2RWN6eTV5QXBtaUV1TF9hTG51Q2dQWjVtQlV6LUhDWHV0YWw5SHpuaG5GUkxVa0h5MHpkcTV3akdmbDA1cklVaTFraHdubk41RXZ6NzlMdE13MmJVd0Z6anBOT0dDdC1jbXlhYlVPc1Bka2c2blZfdHhoY1kwVW9F?oc=5) | LawChakra |
+| 2026-12-16 | [S&R Associates Advises Citigroup on Rs.5,545 Crore Sale of Mphasis Shares by Blackstone Affiliate](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUlMyZTRuazk2ZnB5ckliYWVaWjJOcUpNOWtJYTNid1A4VHBpYWNVVll1SHdMa25oR09fTXU0ZmVpQ0tQelFTYkRobkFMaTctdVNtMUw2V3ZVT0IySFVROHBfNmhzSUtZdDhEZDlhc1hDbmJHZVU2TFdicGdNQU1SRDc3S2dzanZYVGFQcWRKMFNPTHprMDNwLWRUdHRWeWU2bzY5b01qbHUwMEVLaHc?oc=5) | LawChakra |
 
 ## 📰 Latest news (last 7 days)
 

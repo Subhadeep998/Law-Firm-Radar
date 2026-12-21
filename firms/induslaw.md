@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-20.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-21.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -30,6 +30,7 @@
 | 2026-12-16 | [Avimukt Dar on the Future of Corporate Law: Regulation, AI and Advice for Early Career Professionals](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4xM2lIeEh0TlRUanRXN3U1VDNXZVRqb3lEejdYM2s0dWN6ZWJTSHZRajVFV0F5T3hZbUZVYzRwMEpUUQ?oc=5) | YouTube |
 | 2026-12-16 | [Luthra and Luthra Advises Lenders’ Consortium on Rs.1,891 Crore Financing for Hybrid Renewable Energy Project in Karnataka](https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDg4LXdRaGpFMGxnbG1lSG9HSUMxWHp6N1dRM2pTZERSRjJWRXprbExjTVVvdUExZ0JodjdUd3NSeTVqaE9yVlMwR3ROLTc0QkYza2ZDb1QzRlljVElWRHBweFF6dnZqS2RaSnlmNjB3QldlYmV5dk1iX2h5NlE0emVjMlRvclF2LU1mYmN5cHpTNGNvMTh0bzFTUGZjaWhoWU5ReVJ0WU0xVklNWXU0UXhn?oc=5) | LawChakra |
 | 2026-12-15 | [SAM, Khaitan & Co, CMS INDUSLAW, Argus Partners Advise On Swara Baby Products' Rs.631.69 Crore IPO](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUxoclB5U3ROa1hldmM1MFljMWk2Z0RlLVhpZkE2R2dOS2wwZzVJLTZfOWhkakVjOHFnQUVKS2phUWNUZ1h5dC1PUkFNSzB5QWZtcklzcFJvVWZwRi04YkpZRG1FemZRMVdhT1g3dFo1VzVBSnQ2TnZudnRsYk9jT19BNDBwUFM1TkNvRmdYNnRsc0Ytd0xoOGlYanZER2xnaFppUw?oc=5) | LawChakra |
+| 2026-12-15 | [The Jensen Huang Test: When To Investigate, When To Act, And What Indian Boards Must Learn](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNEdnejZFMXlHSmZ1S0tYRlo1bDQtaGRpcF9aU0haN1F6aE5NNU1lb3EwOFVnYTRaSFBWVlc2T1FBQTN6WEs4T1JJTElqNXoyeTZncXl5S2NSdnNtU3FLaE9QUWNLa1I0RU04dTBfbVJxWExrcmhvelhUOExUSWFsTnFudTN4QUloalJicU8xMFY3SkJwM2lkcUMtS0d1MUVxNXZSZHl5eVZPX3lSVy0yTDJQMVFab3F2V1VlbWF3MDZDZnlRX3BrY1Z4ZjVQM0c5TU1vRGxaZ3ozbkFMS2pBWUhFVUtOcEtZRHFwag?oc=5) | Legal 500 |
 | 2026-12-14 | [NLU Delhi, mentblue launch Batch 3 of Certificate Course on Mergers & Acquisitions and Due Diligence](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcXZseTBDV2ZpbENBMXJFR051em9ranYxTm0yeUd0VG5mTG9FVzRJeEU4YXlhanhJY2VnQ2dUbUVRb1o4SGNNcGxiWHdPQXZ0RjBQSzFKU0Iya3ViRnVVT2RXNENQNGpZQ24yWVVPUHhqbDlwVUl4QmYzX2N1czA4QlI1c0M2NmVOTVZCakkxU3RWMExTc290OVFyemdUMEFBREM1TFZERHJnSkNVRVpld0MwTF92V1E1b2hOdWk3WGZZVjhiSkphT2FtRTc4eFFid0HSAd8BQVVfeXFMTWxoY204anZ5clVLT29LaTltZUdVQ2NDUk9uTnd4VGRUenBIanh6Z0ZwdEFvanpWR3cwbGZFSWFZQmlReEh1SGZ0cXplQktlM1kyY2VOOFQ5bG1iX2xEMWVlWk9LTFRIZzFMYVpqS05UQ1RUcHlQVXFKQUxaaG5RcTU1cXBLX1F6MnFkV3A4T3luS2VBLWxMeldlZnZGdEhuSVFueW5QMlpsSnh3ekxSSWdfQWhNbWJwMnNZS2dRZnRRV1dISjg5SjAwX092WElqMDNKWUs2NnFMbm5XbTZibw?oc=5) | Bar and Bench |
 | 2026-12-14 | [SNG & Partners Elevates Avni Gupta To Associate Partner In Its Private Client Practice](https://news.google.com/rss/articles/CBMikgFBVV95cUxPTUgxMUV6em1QU1h6Tm9HVG9LY1hLVnk2VmF4aFM0YndQM0h5UEpCZk90TTdIOVFIb2dsbHgySjEyaUlfMkxvQVVyaVNHdnBTSDRmcmtsOFhFem5TN3JGVXNNSjdhMnR0OWNKbWFqaF9MRzBLSDhScER0YlNvQ1dweGRMQTZ5VzlyS2F2NHJiNWNLZw?oc=5) | LawChakra |
 
