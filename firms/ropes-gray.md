@@ -25,6 +25,7 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-19 | [CAFC Clarifies SAS Impact On Pending Appeals](https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1R4YVZWWUNCT1E4MEhVdmd4c2VMc1gtUXdBb1haT0VrempFTE5hc2x6SWFuVk5oOFQ2NE9jb1hNNmRiOTlUcWc5RkRlMlVDSWFEQTlOeDduR3NyWXFxbGVVQmZxdFlSVkFjUUhHT0lsVmZ3TE50d3FURGY4dHlwREoyaGhBdnZ3Q3BTQVA1QjFVRUp2SDRod19kQk1CRFA1dl9pNEdPdm1oNVc4ZzVEZDRMSmhlOXZ2S1E?oc=5) | Legal 500 |
 | 2026-12-19 | [CAFC: PTAB Must Not Reformulate Petition Grounds](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcC1DUVoweGRHQlJ3eEItbFdpS3RuOV9pZGk4YUUtejJnaDB2emRIOUp1SlM1RjhLTVc5bmNUNVZwUm5NRzFyOFFXZzZWUFBqeDFFS0VLZ0lrQ3RUT01RRUJodG5yRlQxaUptb2pYWlo1Q1hfUk5nLVlKVXI2UDhfbUZGSHpzN0dRZWtfRUZtWUpXU2w3UXk2TEpkeFpyTWVld2E1SDBtUmJ6aDBMb0VYX2RLVjNJM1cwM25GdkRB?oc=5) | Legal 500 |
 | 2026-12-18 | [Ropes & Gray assists WCAS in acquisition of Trimbles’ Maps business](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUDhtLXkxS3RGNWRtd0RDSWVNMUROb24wMkZWTW9VeWo0MmxhZmlTd1ViQ3FYNFVKU0tKZGctSGpiVm5BTE1RcXEyQkFzRkUzblRWNzdYOVZoNk96X1NmRjlYdXRCTnkxNGxEUjMtR2lROFZtbVlaRW1Wemg3N1ROdG14amU5eGV4UjkweEhsYkM?oc=5) | ICLG |
 | 2026-12-18 | [Ropes & Gray, Skadden Steer $2.2B Trimble Carve-Out Deal](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDBmME9jcFppdzJzQkdEa0N4ZTVyVU5xMmJwNDJ3dEliakFza1A3MWpHamFYVlVCclJ6Rzdrcll5ZFo0UkFfVGVaUHY2cjVzLXB4OHljdWp2VmswUHlwYzRyZEpoZF9zNkR3SlhZMzUxZGN0SnlFZE1NNHhraV9rS2R4LVVhOV9IbUhkWUNkaGhCUng3VVZ30gFWQVVfeXFMTmJmb2d4WmhDdnJjclhOaWpjMUVWSjlhT3lPeWNTc2pHQVFMMWdVOXU2THNPY2V6WDNRYTF5X05rUDNtcldXTVY5LWQxQ1NSejVla005Z1E?oc=5) | Law360 |
@@ -34,7 +35,6 @@
 | 2026-12-17 | [Kirkland & Ellis funds partner exits for Ropes & Gray](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbUFVaWZyYVVmVml0aUJuVnIyR0tRR2tQQ3F2R1hNTkVtLTA1anh5NkNoOHViUDBRX3phbFhKYTM4d1VXYzdfVHJVOWRBc1hNZnpHU2FaM0VWSTU0dWVhMHZvWlhJQkhoZVRYdDN5ZmNHcGdwZ1VYclJMV2FoWjdRblBtbGdJRkNwRVM2TEMyUVBkT0FZU3gw?oc=5) | Financial News London |
 | 2026-12-17 | [Ropes & Gray adds Kirkland funds partner in London](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYWgxVE5iTFVPWmZNT3otUkVxaVhDTFdNQk45YXM3SDlPbDQ5VVVQN24tQVNpUnNMVWstTjRGRXRLQlp0TkpiN0JGbFZLMVNXR09ieXhxdHhmdEdlTERkRmxtNy10SGdoMmg3RFpPc2E2SDUtSWlfTVhELUZJM0JjVER0YlpSY2lfUnY4?oc=5) | Non-Billable |
 | 2026-12-17 | [Skadden adds private equity trio from White & Case in Hong Kong](https://news.google.com/rss/articles/CBMiowFBVV95cUxPbk5wMi1jOWFmcm83VzhMcWFGS0FFdmdSZUk5UVV0WWJIWEozUDhtVVI2MTdZTXZNbEpRa1FRMnEwRFkzdjUzdXJzbkxnb2FPQW82cnpLZUZzQnBQMEV6MVU1MTI4X1dXMXBLbVJOWHpKbVJPQzhXQ3ExQ3BUWWh6VnRGdEFVcWlGTnBJbTM0ekl4dnlkLUt3TVFLczVtVXhyV1l3?oc=5) | \| Asian Legal Business |
-| 2026-12-17 | [Alexandrou joins Ropes & Gray](https://news.google.com/rss/articles/CBMifEFVX3lxTE45THF2b0h3LTZmYWgyYXF1WlN1VEZGSjlKS0wtZzJuWDBxWkppaWdLYVRQYzJGOUQ1Qkc4Zjk4LUhvX2xfNzVSNWVuSVpXdkIwb1QzNGw5NjNpOTBIWWN3elJkOVJVQjB2ODNpV3A4WDNBOWp2VzVHaGtTMDg?oc=5) | Solicitors Journal |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
