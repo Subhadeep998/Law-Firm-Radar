@@ -12,6 +12,7 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-22 | [Cleary recruits two private equity partners in Hong Kong](https://news.google.com/rss/articles/CBMibkFVX3lxTE15Q0NEVVpBRVZ6Q2NmbDBwalpCbTFGY2RQc3oxS3RHQTVJd3NSUWlwY3plZy16N3RBOGVackZHTGVzb2NJMWRyelFfdWlPc3JqMENnOUNfbUI3akJHN2Z0SGhzbFVraGNhUzJEdVBn?oc=5) | Law.asia |
 | 2026-12-22 | [Trane Buying Baltimore Aircoil in $6.75 Billion Deal to Beef Up Its Cooling Empire](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcHIteDdmSTlwT3pTanNVekpTSnF1bVZFWkFRLUJRRjJfYzItR1AtenItdnVpVy1ORExKTzduWXpReWJJR2IzdHhfRVhlV1pEUjhxYktTWldDandwbWlBbjJDTXRIcnRiSS1LT250UEVQblF5Wk54dzRXSkh4OXFYWVNOcFpkQzI2M2R1QTdpTURRYzJFMUJuZ3JWa1J4RDN2cFlXdG1xUQ?oc=5) | USA Herald |
 | 2026-12-21 | [Affinius Lends $170M For Santa Monica Multifamily Deal](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRXZfb2hscENTMUs3UUdPUHpCMW4tTWtabTR3YnQwTHRsWFNVaHZoYU4xMk5OOTlTTlB1ZXdyMmVwdG45SUZSS2ZHcFZtNktWWlR5dWNlR1RkLWszUFN2cU1KVXBUX1lSZTFxUXNtNm1zWHFRNUtoYndlVWN5c3dJZmZoekctWmJIWjNBNVF2R2tfX193NGRIQzYzaFlQZTlvd3ZqNEJTaUpMWFJGckdEVVAwUm1zeDBSQ3lZTGdqaFlOMDdC0gFzQVVfeXFMTXdRX2RyNUJhLU0xd3JkS3dZeHdUZFFGYUJLVmQxSmV2SVlSOXN2S2JxT2dpRjB1X0ZPUUl6cE5jbWtTQ211eVd3eTFKQW85OW5ITDl0ODhZY00zNnlIZktPakd1UU52b2RWVFpqRnFLNS1TZw?oc=5) | Law360 |
 | 2026-12-18 | [Ropes & Gray assists WCAS in acquisition of Trimbles’ Maps business](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUDhtLXkxS3RGNWRtd0RDSWVNMUROb24wMkZWTW9VeWo0MmxhZmlTd1ViQ3FYNFVKU0tKZGctSGpiVm5BTE1RcXEyQkFzRkUzblRWNzdYOVZoNk96X1NmRjlYdXRCTnkxNGxEUjMtR2lROFZtbVlaRW1Wemg3N1ROdG14amU5eGV4UjkweEhsYkM?oc=5) | ICLG |
@@ -19,7 +20,6 @@
 | 2026-12-18 | [Trading Places: Citi poaches from JPMorgan, Jefferies’ new MDs](https://news.google.com/rss/articles/CBMipAFBVV95cUxNWmNtYmVFWGtTUTAyemc1eElfM25JckpTeDhielVTN29qYl9GcWU3TFJtMjltbTVzaWxxUkg1NE9oUVc1T0hqbTZwZVNIaXk2cmkxQWFFX0hzYlY3NWFpTzhyMTFmVHNlR19LYm5BR1FRVnBWeExIZkFjZ2c3X05JaUxPV1lLQXZzNjZtUzJacnlBOXU2STlvLVRzbnYzM0xab0ctbw?oc=5) | Financial News London |
 | 2026-12-17 | [Ropes & Gray Nabs Kirkland Funds Partner](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSzNzbjFSOWR2VFRENVF4TlM1bWJMVUYzd0J2czZYQXduSl9CdGpua2QzRjZGbG1lMmhCaFpTVThHX3RDaEs4Tk5ZWW51Vm91RjJtX1o0UlpIdkN2S1JjcTl0WGhjem9wX2tsWEI5WnRaNEt2SzVZd1o1dXE0WXNLV2llc2w5LVZ1dk92SzVIa1hpNFFSTE5KRw?oc=5) | Law.com |
 | 2026-12-17 | [Skadden expands HK corporate practice with three-partner team](https://news.google.com/rss/articles/CBMidEFVX3lxTE9WaVRybXhiQ0pqS284STVwWENnUjlJWkc4YTJrTXplanhoNk0tYW1BQmFVd2NIR19qRkRwWXQxdExIM1NDNFdyTXNLOHNuZFVPZjZGcTNBcjJBdVhFd2tGMEZSbzBTYjd0d2VoQWtmRDRxMUxo?oc=5) | Law.asia |
-| 2026-12-17 | [Kirkland & Ellis funds partner exits for Ropes & Gray](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbUFVaWZyYVVmVml0aUJuVnIyR0tRR2tQQ3F2R1hNTkVtLTA1anh5NkNoOHViUDBRX3phbFhKYTM4d1VXYzdfVHJVOWRBc1hNZnpHU2FaM0VWSTU0dWVhMHZvWlhJQkhoZVRYdDN5ZmNHcGdwZ1VYclJMV2FoWjdRblBtbGdJRkNwRVM2TEMyUVBkT0FZU3gw?oc=5) | Financial News London |
 
 ## 📰 Latest news (last 7 days)
 
