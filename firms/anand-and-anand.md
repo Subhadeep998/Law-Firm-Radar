@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-21.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-22.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -31,7 +31,6 @@
 | 2026-12-15 | [Rethinking CERT-In’s AI cybersecurity role](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oVTlYQWVNdXd5clhQZGI1aTRqNDRXTzMxOEFFRWF3UG54UVUwWXgyMnhVc3dFV05WSFpHdW1EMW5CdWlGX0YzTEdzdElSa042amR2NzhQNVFNUGM?oc=5) | Law.asia |
 | 2026-12-15 | [ARC boards in a changing landscape](https://news.google.com/rss/articles/CBMiW0FVX3lxTE12QjdPa1JLWkYtSVJTT3AwclQyLXR3T1ExRnR3a2I3enBZdDNLUVZuUWg4QzNuU3hjYVRTSGFSb3htN2RmemM2cTBYTV9uWkY3OTg3OGg4TkpXV28?oc=5) | Law.asia |
 | 2026-12-15 | [India-Mauritius tax treaty: Purpose over paper](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ta05YYVpUTkJ3cTAwZ1FhbjA4dWNUVm9RX3k4N1pTVmF3RmhBR1pkRFdhMnlWMzJJZWpmb3BLYkNDcElEcXE3Zlg5SUlLaFJZOHRuQVBraw?oc=5) | Law.asia |
-| 2026-12-14 | [Deals of the Year 2026: Make your nominations now!](https://news.google.com/rss/articles/CBMiakFVX3lxTE5UNjN5Um11NXpMek4zM2lLT19SVWh4QTJ1X0w4c1hnVU1mTko5Q1BaMXh5ZXNqWkJ5WVpEZzJvaHpzRlVTTmd2UXhZeExabmtiNVQtamF2U0RIbFJ6MTZKUG4yd1d0TkdtZXc?oc=5) | Law.asia |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

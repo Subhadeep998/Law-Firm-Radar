@@ -8,18 +8,18 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-21.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-22.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-12-20 | [Boutique Law Firm Bonuses Hit $275,000 as Cravath Outgunned](https://news.google.com/rss/articles/CBMiigFBVV95cUxORW9YQWxSbE5lUV9mVjRGaTk4T08ta29FR1ZNTENpUTBJM1RsQWptUUg2YXN1T2J0SGdWWFhOVlhGbzlEcXV5VDJHaV83SDd1T1dLeXBwM0o0SGZZUXBsZzhXNk5GSUhqQlFfd0FFY05qMi11Z2ctRnhLejd6X3ZFWU5qVHVVdGdPamc?oc=5) | LawFuel.com |
+| 2026-12-17 | [David Boies Net Worth](https://news.google.com/rss/articles/CBMijAFBVV95cUxNcGxtTVE3MWdReU5fRzA4NWN3Mml0WG5UUlByQWhvYktKREU5VlppWlBvZ19RYkV5TGhaWmpjTXU5X05hcTg1VTFwQ1R3Um9GX0tXTDFmWkpjbTNrZzRpQjZNUjBOdF90S0E5ZDk4WEJRQWxYNHM4VnJKRXdHTk5pM2JmZUhnbUVpdmpadg?oc=5) | Celebrity Net Worth |
 | 2026-12-15 | [Where Weil Lawyers Landed in Big Law So Far After Firm Collapse](https://news.google.com/rss/articles/CBMitgFBVV95cUxNcWZjejBRam9uRXRHdGdYMTBtUkZFelNjVldBYmFUOXNrdWpWYlBnSGxfMVBUMGFkQk1CNzJ2Tlp4RU81N0hDWDgyeHlXMTg5ME03b3Z3dVFaTHdaN1ZKUE9JMWwzWXg0UjhyZXlPbmlsU0g5MnJSNHVfemhZSXFFallua3NxLWowZnVBYXZYN25aajVhUFVGRExwb3NLRnBwaEowMnVmUnNZZVFPMEUycUFvVndiZw?oc=5) | Bloomberg Law News |
 | 2026-12-14 | [Goldman Sachs Set for Record $133.8M M&A Fee in Sanofi Deal](https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ0tuTE9ZS3N2cjROYWZ2ZWZFNmJGcWtmcFVqblI1MTUzYndxdVJKRkJvLWtvOUttS0toejJmSVFFVGFjWXVLZkRGYy1ISVRkOWVvNmtmRjNMNm1CVm9VdldNMVBHMjgycVphbV9oLW9ramNLZzNZRHFXM3J0SHJSWVRLeXRraThvS05uZXJVbExWTGk4NllDbWZSeldSVGpmZjNmUGRnanhRUEtlLTJGdFc3NE1IS0lqX2djMHUxTzk1R2RWNXdfbUF3UmI?oc=5) | Eurasia Business News |
 | 2026-12-14 | [Biglaw Firm Sweetens The Deal For Senior Associates With $465K Salaries](https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWVlWUlMQng4bS1seUhaUjhqRUdSSkZmLXFZdU9JRFRBS1A5NTdIYUxwYlRoWUdVM1hQYndibVIxZ0hBU19BUXB3Q0dOR2o0X1VRRXlqcU1hM1YtM0RQYlNlRUI3MEhkVGdLVWk3ZU1YZGN2QzVBa1pmT0RyaGR4Z1dsME9aV0Z3NTRkdW5VNzVQUkxtZHRQQkRZUkJfb29wTThmNUVn?oc=5) | Above the Law |
 | 2026-12-11 | [Cravath staff insider trading case highlights deal confidentiality risks](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQU1GVTdFU0d0X2tPRGFUZ3k5dlBaSGpGbEFNR1FteDFLckJlU25pQUhHZ25xS0JPMjl1dnNCdk5UcUxOQVh1SVlWWkJFYmlBemJfcnpLd3h1b185azQ2TUhydV9NZ2JCUXdXbFNDcWRhcC1UR00yZXBkYTBybGlwdFQ3UXVlM1VCeUtOSDUyZTZQUUpNV2NFVUpWenVzcHct?oc=5) | Traders Union |
 | 2026-12-10 | [Cravath Eyes Los Angeles Office for West Coast Expansion](https://news.google.com/rss/articles/CBMizwFBVV95cUxQY09QbFh0QXNsWWF5aEg5Q1dlU2Y0bTZwWDMtR043VlFTaTkwd053YXkwVnA4Q3gwX09Oa1hxOUN0LTdQcnlyb0xrMTV6QWd0UWdzYzUzQ2xPTU4wOEZuMHZyRFh3OVVobzQ0YXBBYmhja3MxTzZYOHJ3UEFjVWROazdmQlQwQmpwSUxlSFNVTUw2aEtXdFQ1aDFfa0x3aFRQRmhSZ1RJamxDZmpRc0dNYVI5LVhxSXBnTU42MkRTc2pDZ1ZmNzRKSDA3RFNuT2s?oc=5) | Wansom AI |
 | 2026-12-10 | [Cravath Could Be Headed To The West Coast](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YZ3pnX3hXeFc5TVBSQk96Q09HRVJCdjhiX0NsQWh6TFVPLVF3aWMzSTJCQlpXYlktWU82RG5ET29BaThMaUs2VUlwem1OUllHUnczcW92eThBTVJQNGR5OXBNa2hfcmhyU2dNeEl5QzZuaHd6dkR6cXIzNDAya2M?oc=5) | Above the Law |
-| 2026-12-10 | [K&L Gates adopts Milbank‑Cravath salary scale, raising first‑year associate pay](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb1paanFERTV2Mzlka2FRMXlLZzNDNTQ5UmlILS1YeTBXa3pfZDZValg1SWpoVFpSZ181RWdkSmtjTVFHLWhaZzdUSkFyeFhCVkhhQ1p2Mzl2ZXJjcHNNNWUwSEdjWnFYVDlZWm9lN1NVaDRUUl90Vms2dmxVNk5FTnVXUjlHemdiQUFIS0tfalpxaXJ0MjNOY1dxMFFVUUlPNlJJemt6ZTVZZTQ?oc=5) | Lawxy AI |
 
 ## 📰 Latest news (last 7 days)
 

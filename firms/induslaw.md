@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-21.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-22.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -27,7 +27,6 @@
 |:--|:--|:--|
 | 2026-12-19 | [CMS INDUSLAW Advises NABARD On USD 200 Million AIIB Climate Finance Facility To Advance India's Climate Transition](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa24tY1ZZdG9kRnp6TTBwcURTSUZQa1FJekhxaTVrS1lFTEJCb2pSY2VjODFzYXlLWlVqUzI0b1NuUFNqUWhjQk1yZDN2aUttRVNiSXlJdHoxSVp2U1pRWWdkZFNKeldzVHFkN1lUcE14M2E1NWtCcDJreDFVbnhQM0V5NVpyZmoycF9BQmNDZlJndThIbVhGRXRhd1F4dldaUVpmOXNzbG9pMHBjVzV1UnprN29naUZiNnZyRUFtQmxHcWs4NzNVRDlhaDZ4cElZVmhfZFJxYXdzeHcxeVpmZXBMZHY0MF9kSHBXX3pWNA?oc=5) | BW Legal World |
 | 2026-12-17 | [Saraf and Partners, CMS INDUSLAW act on August Energy securing $25 million investment from PIDG](https://news.google.com/rss/articles/CBMizgFBVV95cUxQNllxZFZndHdnS0NMMGFfSUpyLVFTMDQwOWZNcmVqMUZUV2JkOWxiWWw2OHdqQklrYlRUbm1QQWF3ZWV1Um1TdzZwNDVXX2NXcWlyTGRwOHo0RnhrTkhoZWlCWGwyTEQyUHd4SXhhdmx4V1JSR0d0dFhtc0hkWi1YWlVCcnlhU2JNUEVuYmhkR05LNWhSUDNucEN5LWdad0JxX2x2TTNpNndta0JkRDFpTHZiM0hxV3owY0I4WFlfWDNoTlVaTmVHVWdVUlVjQdIB2wFBVV95cUxQLUt5S1lqUWVKMVR4akl2RktCa0MySXdaZ0tTRE1ieW1pWUk4eG5kczFZWHlqRnBhaEVLcV9KZXlqT1oyM1A4N0x0R19uZHBPQUs0anRyeFY1c0c1aVRmbmhtSFFrdmRFSDBjWWo2Nm40OUVOYmV1eExwOWlRdDJSa2NwX0hQc0ZRbExma08xdzF0OHl1TWozVVhHR1NkLXlXRVVLYTVXak9vRHdpMVF6VURCYmd5Z0dkaTlRUHFWQ1NYd1ZaM1QxbzN5RDNsUzV3VVhjc1ZSaHM4ek0?oc=5) | Bar and Bench |
-| 2026-12-16 | [Avimukt Dar on the Future of Corporate Law: Regulation, AI and Advice for Early Career Professionals](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4xM2lIeEh0TlRUanRXN3U1VDNXZVRqb3lEejdYM2s0dWN6ZWJTSHZRajVFV0F5T3hZbUZVYzRwMEpUUQ?oc=5) | YouTube |
 | 2026-12-16 | [Luthra and Luthra Advises Lenders’ Consortium on Rs.1,891 Crore Financing for Hybrid Renewable Energy Project in Karnataka](https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDg4LXdRaGpFMGxnbG1lSG9HSUMxWHp6N1dRM2pTZERSRjJWRXprbExjTVVvdUExZ0JodjdUd3NSeTVqaE9yVlMwR3ROLTc0QkYza2ZDb1QzRlljVElWRHBweFF6dnZqS2RaSnlmNjB3QldlYmV5dk1iX2h5NlE0emVjMlRvclF2LU1mYmN5cHpTNGNvMTh0bzFTUGZjaWhoWU5ReVJ0WU0xVklNWXU0UXhn?oc=5) | LawChakra |
 | 2026-12-15 | [SAM, Khaitan & Co, CMS INDUSLAW, Argus Partners Advise On Swara Baby Products' Rs.631.69 Crore IPO](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUxoclB5U3ROa1hldmM1MFljMWk2Z0RlLVhpZkE2R2dOS2wwZzVJLTZfOWhkakVjOHFnQUVKS2phUWNUZ1h5dC1PUkFNSzB5QWZtcklzcFJvVWZwRi04YkpZRG1FemZRMVdhT1g3dFo1VzVBSnQ2TnZudnRsYk9jT19BNDBwUFM1TkNvRmdYNnRsc0Ytd0xoOGlYanZER2xnaFppUw?oc=5) | LawChakra |
 | 2026-12-15 | [The Jensen Huang Test: When To Investigate, When To Act, And What Indian Boards Must Learn](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNEdnejZFMXlHSmZ1S0tYRlo1bDQtaGRpcF9aU0haN1F6aE5NNU1lb3EwOFVnYTRaSFBWVlc2T1FBQTN6WEs4T1JJTElqNXoyeTZncXl5S2NSdnNtU3FLaE9QUWNLa1I0RU04dTBfbVJxWExrcmhvelhUOExUSWFsTnFudTN4QUloalJicU8xMFY3SkJwM2lkcUMtS0d1MUVxNXZSZHl5eVZPX3lSVy0yTDJQMVFab3F2V1VlbWF3MDZDZnlRX3BrY1Z4ZjVQM0c5TU1vRGxaZ3ozbkFMS2pBWUhFVUtOcEtZRHFwag?oc=5) | Legal 500 |
