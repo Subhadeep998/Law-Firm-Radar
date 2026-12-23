@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-22.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-23.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,15 +25,15 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-21 | [SCMACS program hosts annual charity luncheon, all proceeds going to benefit the unhoused](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNTjI2WDRoR3JLcnFkTU4xTmsxUkNxNk1RdmxiWVhHWEZDVkpHd2hCQlJ3RE84cGkzOVFvNElsekFyZXZxMlJCVDF2VWZDZHpNcURWNlF0RUxoLXgyRDl0OVpUTENRdWdvZXRodlJ1U25DZURWc0xUTjRTX3E5b0NQMFA4TnBJOTNPRWZ3c0JBZTB2T0RSSWx0OHgtMUVJWTgyMXVMd3NDYjd6ZHRlZHh2emtPUlhwbGE1TEF5S3o5QTVRektWbGlURkxSZVFBZDFteEl4YWdTWUdFUV9NelQybXZuZmVFS1pPSHZBdUdrTzhZM3lQWTVrY1ZkTQ?oc=5) | deltanews.tv |
 | 2026-12-19 | [Advising Société Générale on the financial restructuring of SEQENS](https://news.google.com/rss/articles/CBMitAFBVV95cUxPNEQ3dWozR3BNb1U3bDY4emxTRlY4dk1lRnJhd3JGV1VVU3R2U1VRaEpmZjFGc3NGRDF4VFE3cE1lZU1WNnFtVVU1RFg4UlBJWFdHcGwwTk14RzNocWdubVQ5ZEFXNEJlX3VLX3hhdmxMTDE5S1BPVkEzZm9PZ1hTeUlHY2lUTmJlYmFQWDVTRm44V0pVeXpjX3I0M2RIQTVSTDNSckhEU0xoR1pNaXhNdHlsVUM?oc=5) | Simmons & Simmons |
-| 2026-12-18 | [3 Firms Guide Canadian Uranium Investor On £1.5B Rival Bid](https://news.google.com/rss/articles/CBMingFBVV95cUxOZWtpYUtTcHNxWER5Zkg2VVY5VHhYSDc1UGlKN3Z0b2pMOXJxVER5S0FLLXotQVlYWnN6WkxROFU4NEJGQXRkUS1oRldRbGVJU1JwRGw1TTVlbjZpbzBJbHlvUXJ4aWFmN3JCd2Z6WllZWHA2QkFFUnN1b2ZEMDdGa011aFg0MU9td1E3MGpLWmFPWmR0Y0J1aEphWFdqZ9IBVkFVX3lxTFBqLTExMWFuUGNqTUlKQnBZZjVmUXZCQ2V4YUx6Y3FwZFBCNWFIaEx1QllIOGdYZWxpOWNscGh4YjVPQWoxSmlpLXdBaXJvLTMwbzdUV1hB?oc=5) | Law360 |
+| 2026-12-18 | [Freshfields Staff Costs Jump £73M Despite Headcount Drop](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQW5VN3N1eG5WODNzS1pzSFExcWFBV3ppcDZnNm9VRExFLUdrME5DU2I1Z2czdmtHTUtHbXlhWWUyRHQ0RnJtdnFsb1dYdzEtTVFYZFhvblFCdTJFbGlhc3owelhXazkxOFR3ZURLdkFGd0NQLTRFXzl0TGlKREZlZzU2RTlnaGRGMy1qVVBUQWtad29FOWVMYWFmVdIBVkFVX3lxTE56VzlmV0dpNGdlYUFyeC12TjVvM3pGbHQ0ZXl6U2VRdTlQS3NwMnhHUm1QNVJoUS1kQ2VrVDlPMkYtRmdTZlNwWVV1cmJUNXpJejhFQktB?oc=5) | Law360 |
 | 2026-12-18 | [Getty Images v Stability AI – What the Court of Appeal decided](https://news.google.com/rss/articles/CBMivgFBVV95cUxOeG9EemZoYVlLdmo1VGU5ekhUQk9jalV0WVIxOE92QlFmNWJPQTN2UzZrM3M2Ni11YS1DQkJHc2lPVjRpZ2FhRU9fWUFSRFVxN1A1aklVNmh2XzByU01lUExjMXFSRkZKVExKSXJyNm1MM0dzbUpMVnRhSDczcFRSVjhvVWt1a001VUxaQzk4YXkxWmRTZ2ZLUU1aeEFodkJfNnJ0d2U1UXExamFwQVJnVzl6S1ZZNjJfRHVZMThB?oc=5) | Simmons & Simmons |
 | 2026-12-18 | [Protecting automotive designs: the value of registration and rights](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ1ZQVXRLS19WTkdBR3ptcFRpa0hCT2pQOVQ1MmpLQjFqcGhEWEg3Q3diV0ZrSUFmUVI2Z05jMFJDcVJyMmRoeEw4Xzg0RlAybTdWUU1FazJiTnk0MjNYLWVGbENjLXR2dXRsV3ZrMXIyT19WZGZZeGVnaFlETXRfZDJSTTFHMVR3bGh0d0tEdFZjdDBybVdXUFotV21XekViUFBqZThjT0pJVTFFdGpDd2MxTmVWT0I3bktTOGZGekxyUGRWenI3MVVONldwRnRNQXJOWlFUOA?oc=5) | Simmons & Simmons |
 | 2026-12-17 | [From selling products to winning clients: 25 years of wealth management](https://news.google.com/rss/articles/CBMidkFVX3lxTE5uMVdBWEowcGNQLUxEeVNRTk1tN1RtLTgzWjdOajVLbTJQMW1sVFk4YW1mUWVVRDdmaUVlZ3hGTmF1WjVvdFFsa1M2WUtYXzNKNkNjQnFWSWtMT0gyc2M5a3FZX3dLbGhvRDdKRUxpTFBxM1JTTXc?oc=5) | Professional Wealth Management |
 | 2026-12-17 | [Simmons & Simmons advises British Land on £375m convertible bonds](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMHZwTld2b1JlckxCRk9YYlMtakFITDJzMEVRZUxqdkdoekdRQ0FraE9vVUduUDJDZHA4cnpRVDNCeDFGNmYwdVNGQmFqUEo5cHJfeTJwVThMS01lcVNHanFSU1dtMXVfamNISVpydE5TeURtTVF0WGxiT1NLT1oxNWljZ0tDVXZBNGV2dGM5alNuM29oWmhkeFRTVWlTLTVDVFFfcW5XMnNPVU1WZFlKOQ?oc=5) | Simmons & Simmons |
 | 2026-12-17 | [Simmons & Simmons advises AEP on €341m renewables vehicle first close](https://news.google.com/rss/articles/CBMitgFBVV95cUxOeUZGQy1tNDlRd2VhaDBKUFN1d3ktbzM1U3N2MTdkTHliVldMdzlMV2x1bUxtTmZHamFzeDdRalJ2OWhHQ2YwS1dDS0xKRmF5bko4bzRKYmEwMFlSdktoV2J0b3FCTXBZaHZIN1pNbUhZLXpLaTR2ZEhxUi1QQ1dpZnJ4NExPekpZVG1zMlNrR2lhS1BBOWNYakZfQkNkcWFkUlAzTHdPZGFDWWlCOXV5NnFoRF8xUQ?oc=5) | Simmons & Simmons |
 | 2026-12-17 | [Taxation and grossing up interest on discrimination awards](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRjhWZ1d6Y3Q0UmcxNS1nRzRUOEJkUDZVcDZUSFZRRkFyS1JaeWdZdzhnTnVobGJmSkdqQkRDQkM5YXBtNXhBclFBQVNCcS14OGhFNVg5UzBpUWFHSGZaTmxHNjU1ajBGSXNwR2YxUmNkMXltT2VYcElqNmFGQjlQZDNIcEdhVUJZRmt0WmkzQ3NycnJiaHk0bFdGdHMwM3IxYjlqSzQyMWtMTUVmTEVvQ2E2V0Z2LUtHZ3FhQV9TbVlGT29BVjl1amc4ZGM?oc=5) | Simmons & Simmons |
-| 2026-12-15 | [Primetals successfully defends steel coiler patent against Danieli at UPC Milan](https://news.google.com/rss/articles/CBMitAFBVV95cUxNZnVLSmkyUl9leU9ucTdSUm1RZlV2MnJYVFA5NDBieUFQZDBNQ05rcVlBQ2VkWG1hM3VDRFNEeHJCc0lBTTdQOFJUbDVlU2FXYVEteU5Qc1NkZFRHYlVJZXZubVNJd0p2MG00ZEtvdG1kaWk2SklpbWRuNlkwUWtEWVFMQ1llVlpNQUM1RnRzVVpGb2RMMGlzZzViT3RZaXp4THVWaXVLYlpWdFYxNFl0cXNHd0E?oc=5) | JUVE Patent |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

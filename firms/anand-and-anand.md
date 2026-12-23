@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-22.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-23.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -30,8 +30,6 @@
 | 2026-12-21 | [Bombay HC dismisses Skoda’s USD1.24bn tax demand challenge](https://news.google.com/rss/articles/CBMickFVX3lxTFBINnllM0ZiVHlEZjVWaHpsTlZHYU03NmlYbDc2RXM0RWpFLXVtSFFJMWNkQzA5RC1naFotcV82c2VJT3dxc0F2ODFVWUlDbkt1U1B1M2lKajBhbVFNR2Q5eU0xRlNDZ1ZLR0RJenltOWhrZw?oc=5) | Law.asia |
 | 2026-12-19 | [(Advertisement) ILW Institute Launches Advanced Legal Drafting v7.0 With 12 Practical Modules; Live...](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQclJXTDEwdGd1cVVaTjA0S2lsTGI0VDlhTjFjbzdiYnFCbkxiVklNTU8tSXQyc3dTdTAwakhzd1VaSm9yY3Zkb2pRSlRtTnpHYm51NWxuaFJXaWRCMExiRjM5UGcyQUhmenRoQmJHdV95Tlp4eVZWRVJlX0N1WS1oMEVlWk51bGJUT09zT1pQNHdNMEFtZHVXdFpGX2s1SGRUVjF2dS1MSzk2Y2JWWjRGanI0ZWdUd2ZvZk1xVWZ2Q1hLRXpybmlJetIBzgFBVV95cUxPM3NLMlRZSDNWLWVneFhEdHpqOEdwaVdlSHdLN0dabnl0amhjNTBaNUNjMnJuOS1XbTFBSHpQblBNTzFsSjdJb3BxUWZ6dHcwcmFWTXo3UjdBcGowT1hNanJCRHNFVUNmYlFkal9WMWtjR0ZfYTJ5WDgtaThCaWtZemlQRHZ2aFJGUXFHV1dLM0pSaWUzclo2N3Qyb2FiWVF6LVh3UnNobTlnOHVkZ2JDWC15SEFGSEVjZnF5TXRaZmNmWFZ3dnJIQnBHaWk2dw?oc=5) | Live Law |
 | 2026-12-16 | [Top 10 Best Intellectual Property Law Firms In India In 2027](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHI1dHRraG9TT0w3Uzd4MGw2TVp5UzN0RHczQ3RWOXUwbDdaY2ltMnNQSmY1ZGx0aTA2SHFCWDJ0U29IUU01LV9FdUJSMWlUNVVlaWgyMVFOUXdLY3ktU1BzdUJBZFRkMzZwdHNwMVlVM1dKdXVGU0Q0Zi1QeHJBeTI2SDRFRHdpdC1mbDlyUW5yN0ZadG5UeGNGZVo?oc=5) | Inventiva |
-| 2026-12-15 | [Rethinking CERT-In’s AI cybersecurity role](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oVTlYQWVNdXd5clhQZGI1aTRqNDRXTzMxOEFFRWF3UG54UVUwWXgyMnhVc3dFV05WSFpHdW1EMW5CdWlGX0YzTEdzdElSa042amR2NzhQNVFNUGM?oc=5) | Law.asia |
-| 2026-12-15 | [India-Mauritius tax treaty: Purpose over paper](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ta05YYVpUTkJ3cTAwZ1FhbjA4dWNUVm9RX3k4N1pTVmF3RmhBR1pkRFdhMnlWMzJJZWpmb3BLYkNDcElEcXE3Zlg5SUlLaFJZOHRuQVBraw?oc=5) | Law.asia |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

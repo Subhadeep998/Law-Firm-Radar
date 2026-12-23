@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-22.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-23.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -18,13 +18,14 @@
 | 2026-12-14 | [Goldman Sachs Set for Record $133.8M M&A Fee in Sanofi Deal](https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ0tuTE9ZS3N2cjROYWZ2ZWZFNmJGcWtmcFVqblI1MTUzYndxdVJKRkJvLWtvOUttS0toejJmSVFFVGFjWXVLZkRGYy1ISVRkOWVvNmtmRjNMNm1CVm9VdldNMVBHMjgycVphbV9oLW9ramNLZzNZRHFXM3J0SHJSWVRLeXRraThvS05uZXJVbExWTGk4NllDbWZSeldSVGpmZjNmUGRnanhRUEtlLTJGdFc3NE1IS0lqX2djMHUxTzk1R2RWNXdfbUF3UmI?oc=5) | Eurasia Business News |
 | 2026-12-14 | [Biglaw Firm Sweetens The Deal For Senior Associates With $465K Salaries](https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWVlWUlMQng4bS1seUhaUjhqRUdSSkZmLXFZdU9JRFRBS1A5NTdIYUxwYlRoWUdVM1hQYndibVIxZ0hBU19BUXB3Q0dOR2o0X1VRRXlqcU1hM1YtM0RQYlNlRUI3MEhkVGdLVWk3ZU1YZGN2QzVBa1pmT0RyaGR4Z1dsME9aV0Z3NTRkdW5VNzVQUkxtZHRQQkRZUkJfb29wTThmNUVn?oc=5) | Above the Law |
 | 2026-12-11 | [Cravath staff insider trading case highlights deal confidentiality risks](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQU1GVTdFU0d0X2tPRGFUZ3k5dlBaSGpGbEFNR1FteDFLckJlU25pQUhHZ25xS0JPMjl1dnNCdk5UcUxOQVh1SVlWWkJFYmlBemJfcnpLd3h1b185azQ2TUhydV9NZ2JCUXdXbFNDcWRhcC1UR00yZXBkYTBybGlwdFQ3UXVlM1VCeUtOSDUyZTZQUUpNV2NFVUpWenVzcHct?oc=5) | Traders Union |
-| 2026-12-10 | [Cravath Eyes Los Angeles Office for West Coast Expansion](https://news.google.com/rss/articles/CBMizwFBVV95cUxQY09QbFh0QXNsWWF5aEg5Q1dlU2Y0bTZwWDMtR043VlFTaTkwd053YXkwVnA4Q3gwX09Oa1hxOUN0LTdQcnlyb0xrMTV6QWd0UWdzYzUzQ2xPTU4wOEZuMHZyRFh3OVVobzQ0YXBBYmhja3MxTzZYOHJ3UEFjVWROazdmQlQwQmpwSUxlSFNVTUw2aEtXdFQ1aDFfa0x3aFRQRmhSZ1RJamxDZmpRc0dNYVI5LVhxSXBnTU42MkRTc2pDZ1ZmNzRKSDA3RFNuT2s?oc=5) | Wansom AI |
 | 2026-12-10 | [Cravath Could Be Headed To The West Coast](https://news.google.com/rss/articles/CBMif0FVX3lxTE9YZ3pnX3hXeFc5TVBSQk96Q09HRVJCdjhiX0NsQWh6TFVPLVF3aWMzSTJCQlpXYlktWU82RG5ET29BaThMaUs2VUlwem1OUllHUnczcW92eThBTVJQNGR5OXBNa2hfcmhyU2dNeEl5QzZuaHd6dkR6cXIzNDAya2M?oc=5) | Above the Law |
+| 2026-12-10 | [K&L Gates adopts Milbank‑Cravath salary scale, raising first‑year associate pay](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb1paanFERTV2Mzlka2FRMXlLZzNDNTQ5UmlILS1YeTBXa3pfZDZValg1SWpoVFpSZ181RWdkSmtjTVFHLWhaZzdUSkFyeFhCVkhhQ1p2Mzl2ZXJjcHNNNWUwSEdjWnFYVDlZWm9lN1NVaDRUUl90Vms2dmxVNk5FTnVXUjlHemdiQUFIS0tfalpxaXJ0MjNOY1dxMFFVUUlPNlJJemt6ZTVZZTQ?oc=5) | Lawxy AI |
 
 ## 📰 Latest news (last 7 days)
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-22 | [Zero Networks Reports Surging Demand for Automated Microsegmentation as Cybercriminals Target Global Law Firms](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMG5hNXBnM19yemg3S1hMLU1IeTQ0UFBYYzB0THUwaUw1UXJmRzYzNzBJU0NqRHhNNlA5MHBnZzZ3OUdpRVhZbVZYd3V3dkF1cHJqWFRsbk5od0pwOEtiV1phRW1DUTUtQ216VEcweEdwam9PZWF5T01wU3V1OS0zMXF6U1N5VVhsR08tblQzS19keUtsZGw2RHJtNWhaTzZFQWFzQVVCVDM5blp1N3k1OU11dFI2ZmhBRTZsLXdPYU8wR2ZuX2E1TGYzeGNRclYwOWpKQWFnZ3N2ZXJTN25GXzVWXzRLd0NUaHN4LTJZUlYxVURuU2gyY1QxVQ?oc=5) | Business Wire |
 | 2026-12-20 | [Boutique Law Firm Bonuses Hit $275,000 as Cravath Outgunned](https://news.google.com/rss/articles/CBMiigFBVV95cUxORW9YQWxSbE5lUV9mVjRGaTk4T08ta29FR1ZNTENpUTBJM1RsQWptUUg2YXN1T2J0SGdWWFhOVlhGbzlEcXV5VDJHaV83SDd1T1dLeXBwM0o0SGZZUXBsZzhXNk5GSUhqQlFfd0FFY05qMi11Z2ctRnhLejd6X3ZFWU5qVHVVdGdPamc?oc=5) | LawFuel.com |
 | 2026-12-20 | [Skadden Salary 2026: Associate Pay, Bonuses and $7.01m Partner Profits](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aaEtycm1ycFBzaE42eFJ4SnFVeEdvUl9DOWc3WDgzVjJ5UmtaSkpvY2xqWHJaYzIzOHdhRUZIZFFYOXU2dUlJUFFXZmVRTWVC?oc=5) | Legal Desire |
 | 2026-12-20 | [Groombridge Wu Hands Senior Associates $155,000 In Combined Bonuses, Matching Cravath Scale](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMUdIUmZGeWtjcnBTMEU5N0FLbzdHQmZYTkVDTFk4UEFmMm5KelpFYVJxX1h5Z0hJeUJuV1J0b3BRdWpqaFE3SmZUTXcybDJjLUF6RWtXQnRZUUFqeTI5NFpvdm9xbTFTQ3M1Rl9sdGMwcHBlR3dSWkVMS21aLXpibElRbzZLeldidVFhMl9iTU5DZUFHemYwZC0xUnhhZTNNVFEwYktZRmdYUVQ3M04wWWg2ZW1uUEpn?oc=5) | London Insider |
@@ -34,7 +35,6 @@
 | 2026-12-17 | [The best Philadelphia Phillies snubbed by Baseball Hall of Fame voters](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTW5OOGw4c2JaLXkzSmo2Z2pQNlBua3RDcjU0VHRwaGRoNDZKNFVyOEl2UXhqNUR6THBoTmNZYTlpSzUxNFFRaXFxTmJubXBmVUpXSUM3OURrZkpqVEdaZll1ay1oQVZOZF83Sm1NeVJuazFvTzU0MjNsOGV6UjFpeXJHSU4wNVhNQ2tIYUxoOE9UTjRjTTF1VVBDQ3d2TVhwUVBN?oc=5) | That Balls Outta Here |
 | 2026-12-17 | [David Boies Net Worth](https://news.google.com/rss/articles/CBMijAFBVV95cUxNcGxtTVE3MWdReU5fRzA4NWN3Mml0WG5UUlByQWhvYktKREU5VlppWlBvZ19RYkV5TGhaWmpjTXU5X05hcTg1VTFwQ1R3Um9GX0tXTDFmWkpjbTNrZzRpQjZNUjBOdF90S0E5ZDk4WEJRQWxYNHM4VnJKRXdHTk5pM2JmZUhnbUVpdmpadg?oc=5) | Celebrity Net Worth |
 | 2026-12-16 | [Boutiques Bet Big With Market-Exceeding Bonuses](https://news.google.com/rss/articles/CBMingFBVV95cUxQZ2dqUnlRbUtETFpNZXkzMEM1Uy1nOFFkV1UtLWZ2dFNZTFY1MEVOV3RHYWduS2c0aUVWSzE4SmgzMllHYkMwRDBWcWwzTDRIVkxJc0JLcnhJd3ZHZ1h4QW4tYmNVR0dhWElqUHU1MUJCT1hoYzlySHhvTTQ1SWg2UjZrTjQySGROT3otcXVBTGcxZWZCcVBGWGZaTzczZ9IBXkFVX3lxTFA2MTdfTWlray1WM2FYT1Rlakxnb21FaDhQbWpyRW1MRVFBVE45ZVU0S3NOWlB3ZWM4d3k4eTVUNnVOYTJGYnhyelhUQWFzQ3JMTGc3a1YzN3hwbnpKX1E?oc=5) | Law360 |
-| 2026-12-15 | [Early Milbank Matcher Is Handing Out Special Bonuses Of Up To $25K](https://news.google.com/rss/articles/CBMinwFBVV95cUxOblhaMTM5bi1PcmppZVhOb3hyakptUzRyV1I2WWdPd2dsQkZCenFEVkxRZmNWRC13bGxXVDVBRTFseTZCQ0tTdDRSaDRuVFR2VHp0bG1nR2hLZ01BWUlfN05wQldiSXNyLXV0QU40ek5Palp1MjNQMGtiNVFhODAxMXdfalNaUE9scy0xTXVFXzlLWWVaajdhaWVlWjRRVVk?oc=5) | Above the Law |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
