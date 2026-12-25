@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-24.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-25.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -31,8 +31,8 @@
 | 2026-12-23 | [Latham & Watkins Advises Pigment on Planned Acquisition by SAP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTlZjMEFydEdRU29kV2trWHZlSTRkNVJ4S190MGE1UDJ2M1N6UnFaVVFlb2FvV2xyV2lBTzBMclVkSlJRcW9FRkxTclZ4Wmt5WlRHaGF6TlRjMm9pNS15ODhLOXl5TXdtWTFxQ1ZoNUlFZUhTNmNRYXhqbVFYN01iSzdYMHhLand3MWdzZUVn?oc=5) | Legal Desire |
 | 2026-12-23 | [Watkins Advises Apollo in Acquisition of Strategic Minority Interest in Silicon Ranch](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOanhhQ1NNdzlmd1hQSEstOVhHNi1JTEhhSlVZLTJPR1A0aUlrZXc0S3V5ZWtQX0dtcWs5c2x2S0hxWExnb3RCOWRJYjV4amlraVh2VjNRQ3VJazRxLU5iZHVpaEhOZHZTbl83UzdyN0NoZUJWWGV3X0RlekRvYXBtOFlvQ3RIQnF0X1FsS0I2ZzkxVklOdFNkTjNxX3lvVXEtUVQxc3llSW1ra192VWgyWnRNcmVUZC1mMTA0?oc=5) | Latham & Watkins LLP |
 | 2026-12-23 | [Latham & Watkins Advises Ramp on US$3 Billion Financing](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTExpeEVxc0UwUkVlY2dIaHA5djZ1SmFIMWsxY2RBQTdoUkdwQ3FaTmZrWGdISUZxRlJ1ZjVBZ3hIcl9QT1hyYTdpSDlUUmJ6V0M4dkxiZHN2YWw0ZjRqWEl5VzNXLUlSd3ZWY3I3cVp2UjNLVndRc0FJS3VJVWxCV0xiSQ?oc=5) | Legal Desire |
-| 2026-12-23 | [Watkins Advises Lenders on Invenergy’s US$2.079 Billion Revolving Credit Facility](https://news.google.com/rss/articles/CBMipwFBVV95cUxQeWlzSlNha0szQWN6UzBibWh5U0hTcFkwanY1V21ZOS1XcWRNLXlzY2ZUckQwUVo1VWRPTXFnb24za2FCQmZkeUtHUlBqYWE3Wi0wWWRIZmdWTWkwaEotRnU1QXg5TGxGMjBCcjR1dlFrelpKN0JHT1dmUWI2RE9Rd1BUaHhDdlNKWjhfR1JycWI3LURNelVQQkUzYkZNWFhiaHU0WWxaWQ?oc=5) | Latham & Watkins LLP |
 | 2026-12-23 | [Latham & Watkins Advises Summit Partners on the Sale of a Majority Stake in OTR Solutions to TJC](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeUY1T2NfS3hEWjNMLW1PbkVadTQ3bnM1ZEJyWHMyS05fX3dFQm8zRnFTdkw0QjlvNWM0VnB3VlJyNTlPeDR1VzBvRWtBbl91ZmFSS19lY0hDVTZlWG5fZ3ZWNVVXc1VZVE1qWFdEcmhjWDk5Sy1VajJnVU1pSC1xWmFpLTJ0SFhlNnk1ODRBZGtyX0Y4U0UyQ051NVRNNm1UVVBNTGtSLVJMbzRvOGhRNWUtd2dfUDVZXy04?oc=5) | Legal Desire |
+| 2026-12-23 | [Watkins Advises Lenders on Invenergy’s US$2.079 Billion Revolving Credit Facility](https://news.google.com/rss/articles/CBMipwFBVV95cUxQeWlzSlNha0szQWN6UzBibWh5U0hTcFkwanY1V21ZOS1XcWRNLXlzY2ZUckQwUVo1VWRPTXFnb24za2FCQmZkeUtHUlBqYWE3Wi0wWWRIZmdWTWkwaEotRnU1QXg5TGxGMjBCcjR1dlFrelpKN0JHT1dmUWI2RE9Rd1BUaHhDdlNKWjhfR1JycWI3LURNelVQQkUzYkZNWFhiaHU0WWxaWQ?oc=5) | Latham & Watkins LLP |
 | 2026-12-23 | [Latham, Ropes & Gray advise on Trane Technologies’ $6.75bn BAC deal](https://news.google.com/rss/articles/CBMirAFBVV95cUxONDZJVXZLaUVKTXlSYlE4MXBvNk5RbF9LV1ZaajZjbjlSc3k2OXBpM2Q2bWRSMjhzMmxtblkzZ0doaW1iVDE5UDZYZHBYaVZDQmNZOGVuMEk4RUFWdVgwV0lpQWphNTM5anBEakxwYnU1ZGppaGxuM00yRDZNUkJWTDlBc2tneXNzTTBxZXBqV3A0LU9MSU0wR0VjT0hwT3kybXpTZ2FCZzZLd3Zp?oc=5) | The Global Legal Post |
 | 2026-12-23 | [Latham & Watkins Adds Irina Tsveklova As Energy And Infrastructure M&A Partner In Houston](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYUJQMlcxWS0zWWZDdjAzZ2pvYnZpWFA4UHpwQlA4VnpKdTViZHZBS2pGcVF1UlgydF96bE1qUTJ1dlZ2bGhVWlAzTTdqbEVqbU1JWGF5QVN0SHViTVlGVmxLLVI0U2otT28tQ0F6OERVMTdSWkVpQV9qU1AySWp6cjZxblZUZUJPRjF5bzBjV08tVENIbUpOQ1hPX0gwbEtlTXFWZjVTdnlldw?oc=5) | Pulse 2.0 |
 
