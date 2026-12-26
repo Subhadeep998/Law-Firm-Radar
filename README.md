@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/Subhadeep998/Law-Firm-Radar/actions/workflows/daily.yml"><img src="https://img.shields.io/github/actions/workflow/status/Subhadeep998/Law-Firm-Radar/daily.yml?style=flat-square&label=daily%20news&labelColor=0D0F12" alt="Daily news"></a>
   <img src="https://img.shields.io/badge/firms-30-F2463A?style=flat-square&labelColor=0D0F12" alt="30 firms">
-  <img src="https://img.shields.io/badge/updated-25 Dec 2026-00CCBB?style=flat-square&labelColor=0D0F12" alt="Last updated">
+  <img src="https://img.shields.io/badge/updated-26 Dec 2026-00CCBB?style=flat-square&labelColor=0D0F12" alt="Last updated">
   <a href="https://github.com/Subhadeep998/Law-Firm-Radar/stargazers"><img src="https://img.shields.io/github/stars/Subhadeep998/Law-Firm-Radar?style=flat-square&color=E6B85C&labelColor=0D0F12" alt="Stars"></a>
 </p>
 

@@ -1,4 +1,4 @@
-# 📰 Daily digest — 25 December 2026
+# 📰 Daily digest — 26 December 2026
 
 > The top headlines for every firm in the radar, refreshed every morning (IST).
 > Headlines and links only — click through to read the original reporting.
