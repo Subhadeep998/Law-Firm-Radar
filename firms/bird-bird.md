@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-25.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-26.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,15 +25,13 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
-| 2026-12-24 | [2026 Annual Review: The 9th MaRisk Amend-ment for Credit Institutions and Financial Ser-vices Institutions in Germany](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVGNweVJ3ZUxkMnE2TEgwTHp5cmhJVVlMZmZkVWFCS2E1VkthX1c3WGVndTBsdmlNM0tLODViZkQ0R1FuOWEzUXh2RTdqOG5Kc25ZNU1WcHNGZUQ1RXBmcHJWRmo0R201Q1JrUGM5WkE5QVhyaHNjcV9XWGZmSWJwdTNuRllQWHpFTElr?oc=5) | Lexology |
 | 2026-12-23 | [Bodycare files notice to appoint administrators eight months after high street return](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSzN5RmIzc0h4c195bU51UHIwcTBSTTBWVzgwVGZtLVV3NGNILUc2ZC1FZVRmaVMxNFNIQmNfV1BOWTk2cEZ3a1pZVDR6aF9BX2VEV1kwdVZRbzJJUmk0QUtZSTd2dXJxeUdwYVZ1alN1UkpXWlkxZHRCdVhhMGUwelR6Z0stU09Yc0Vz?oc=5) | Home of Direct Commerce |
 | 2026-12-23 | [Bodycare files notice of intention to appoint administrators five months after high street return](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZUdud1k2bzJCa0h6bHI1SjJ4Tmk3aTY2NFBWQnlXZVZlaFVlbnJTbFZwcTFTX05UeTVZMkdaM3M4STRjTm5oZlBiQm9UbTEzd0ZDWXpoZFp1UU5tYkRMQTBkN05pUmdEcVMyRzVnZnEya252OUl3U3cya3Y3amEzc3ZvVTQwOUpZMFVJODh5U1BHZkw2NS1DaDUxUGV1eVVtdndoSUJCamJVcnB4VXRWdGpndUo2S0xWa2NGbkFwNF9ZeG8?oc=5) | TheIndustry.beauty |
 | 2026-12-23 | [Bodycare files administration notice five months after comeback](https://news.google.com/rss/articles/CBMihwFBVV95cUxPQTc3bWJlNXJQVnlWMFN0MGZELXE1ekZidk1tUHFsZTN4WWtjRm9feTZvRjJSaU1CbXU4Ni01dkdGcVBjR1FqM1N2VTIyZUNKcTRsWFdzXzhObzVVRGdfblR2WFBQTGZ6aVNzZFgxUXRRUGhOV21OQ1hMVHJfZmpzTnl1bEVnb0k?oc=5) | Business Matters |
 | 2026-12-23 | [Major beauty company files for administration 8 months after UK high street return](https://news.google.com/rss/articles/CBMingFBVV95cUxQZ2k3RVdRWGxzX2pPY1RrY2pNZ0JVYTgtQkxKY2s2cFV0Sms3S2hWUl92d2V1SGpzZ1BvOVh2amJ4S2h2b2RrR013bjJBdTlMekgtZHVzZG92VDBJaFdiYlRUTV9hNTNPYmdJMlE4TU94Z2MwbUV5VFJiak1vZUlJdGFmV0Z1UWgta2xaZlMxMzZ0ckZQUDRaLWl5Unpldw?oc=5) | NW Mail |
 | 2026-12-23 | [Major beauty company files for administration 8 months after UK high street return](https://news.google.com/rss/articles/CBMiowFBVV95cUxNelJ4eDd3VlhSaXpCZGJYb2k4OWE0ai01Z1VHLXNodWhaQWZOMWEtQVYzZzRsUjV2Mk52RndtQ1FXWXlnYjVQUGpaMUdURXljeHN1RWhOeFk4cnZGY3ZSMU9BdTRHdEtSX1ltc0RmRFJpZjIxcVVzYjJBYUxlSjBJS3dybEJ2RU9QNDF0a2FWSThscUtJWmhLQXIyZEhzb0tOMU9R?oc=5) | Lancashire Telegraph |
-| 2026-12-22 | [Bodycare files notice of intention to appoint administrators](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbHhCcjNiNHYteEk4N0lYN1E5ZkJWV2JPTjluT1FnYVE2RlpBWlZJaFQ0bm90S3FVeUU0b2x1QUJ6TE5wSUg3SVR6bDN4aXNXNWo3NWhlVzJmUkhwa3lVRGVVSUxMak14ZzRGRDBCNTd5cTZfUVN0WjZFeUh4aEN1Y1l5LThRUDV2bXhKTGs1VkR0WDc0eGZVQmRTM0JXWUJIZUpoQzBiWnRrbXJv?oc=5) | The Grocer |
 | 2026-12-22 | [“They have smashed their targets”: Bird & Bird CEO on moving into Ireland and beyond](https://news.google.com/rss/articles/CBMizwFBVV95cUxNaloxYkVMVm9BQkxSVXRpa1dKV25IWF95NHM2ejdqaFlFTmstSVA1UGZJa2dzMXZhTG1ZMEk3SkZpbzhqNXpqTmtuTVNqcjdIZUtyTzFJdWFRNk9rUWQ2enB0VHJJY0hyZWRHYTJ2NzVZdDlnbXRDM2duTFFnWHJyRDE1ZzFGUjBxUmpWRFU4alY2STNXZ052S2ZKci1JSnBzYVNBb0dIalNDT3hoR3VsM0RjYWdna1BXb25vMzdjTG5XaHR2eW5Fdk1EQmlHQkU?oc=5) | The Currency |
-| 2026-12-18 | [Munich Regional Court sides with Stada in bortezomib formulation dispute with Accord](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSnZWNTVSaFhoOS02SElITEhMc09kbjFpcG5zVklLdk05Nk5KbXZ0QS1XSVNjazB4S1lzWGVTeDdwWVljRi1jODJpZEV6c3lQV213V3RGRTdWN3dMbERvLWN1dnU5dkdEOGdrUlFxVXJLcUpDMl9FT0Ffa2FZNnFQd2QwMlYwRnF6Z2x4TWM2bVRCMkN1SXB5TzVXTGR5WTBkZVcwODBIb3NpUEhZOFBQM01UY1hfNVlCcG5V?oc=5) | JUVE Patent |
+| 2026-12-22 | [Bodycare files notice of intention to appoint administrators](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbHhCcjNiNHYteEk4N0lYN1E5ZkJWV2JPTjluT1FnYVE2RlpBWlZJaFQ0bm90S3FVeUU0b2x1QUJ6TE5wSUg3SVR6bDN4aXNXNWo3NWhlVzJmUkhwa3lVRGVVSUxMak14ZzRGRDBCNTd5cTZfUVN0WjZFeUh4aEN1Y1l5LThRUDV2bXhKTGs1VkR0WDc0eGZVQmRTM0JXWUJIZUpoQzBiWnRrbXJv?oc=5) | The Grocer |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
