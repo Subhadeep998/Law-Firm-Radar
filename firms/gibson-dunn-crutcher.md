@@ -25,6 +25,7 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-25 | [NBA Finals ticket prices: What options fans have for Game 3 at MSG and watch party locations](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbURLdWx2OWxDX01SbFFWc1FJZWNON3lEbldScmY4MzNNVW1UV1pxUEhfSi0tZTVLTnZMMzVaOVBrelU0UVNhajhMWUZxZHY2UUM4Z2pCb3MtTHhWY25VSUoyRmtSYU50VlhXbTZBVHZOeGUteU9QN3VrOTV0YkwtYVpvUUFiYmlneVg3T1kxRnVmX2pvN3JzMEdLNWNVZVJ4VkpB0gGoAUFVX3lxTE92aG54Nk5KcjUyUmNuTUhrMld5cWI5S3hPal8wV3BzRXg3T3JYY2JyaHFjcDhrSmxhUVUwUUlHNlpPd2xzbFJxRFA3WXhkUzgwSnk2M3hEYlNNc2s2TEhfTVNXZ2hTS3NZak9hR2xHSTlTc3NCMnZNd0xlNFZqNVFmenBJYWc5Nkkyd2VDUy1laG1RTnpsMkx3c2lib1EwaFpNZzZKanJVWQ?oc=5) | ABC News - Breaking News, Latest News and Videos |
 | 2026-12-24 | [Gibson Dunn Promotes 46 Lawyers to Partner in Record 2027 Round](https://news.google.com/rss/articles/CBMickFVX3lxTFAyN3ZPVFpXMVB0ZWNWYUNWLVVXRzZxRFNGSk1mU3dvdzMwZ3hiT1p5ZkpucFZqSWRVUEZ3dXZoWU1kMVhQNGthV1dVTkZ5dkY5QmxBY0hDNGFveUJOZ2UxZEVKM0oxbmlTZEN3QWNoWkNYUQ?oc=5) | Solicitor News |
 | 2026-12-24 | [Spectrum SportsNet sues Lakers in latest twist](https://news.google.com/rss/articles/CBMid0FVX3lxTFA2OUZLVHhGNlBXZ2hCanNFaV9CTi1jcGlTZ09ZTi1zaVhaVFpqMURhUDllME9lU3Y3THJDSG9lbkc1clhzUjVsSWgyX2VUdHdKV3QzMHBVVlQ5QXZwb3hTdXhrTmpnc1p6WU9WRm0xa090eC1XMVBV?oc=5) | New York Post |
 | 2026-12-24 | [LIV Golf New Jersey LLC bankruptcy](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MT0F5UHZwNXNEd2YxdDNUd201VEtWM2hnUFVvQVlnWVd4RzAyX21ZWWVoYm1tTG1na29rQ2MySGJHVVhsMERFWHhXU21fblVtekdyc2dMSmUybW5sZ0Rra2tjcFJpaUc3?oc=5) | ElevenFlo |
@@ -34,7 +35,6 @@
 | 2026-12-21 | [The Houston lawyer at the center of SpaceX’s record-breaking IPO](https://news.google.com/rss/articles/CBMijwFBVV95cUxPeS1yVGNsaU41M29yc3Y4MzRWaUQ3emtRVlNsV0E0cmZGUjVrZnNVSDVOU3ZNNlJGV3VWM3pzcGsxTWVYNHZJUTdheS1OX0pvalozNDF1MG5Gcm5kUHVSSnZyR2swaXhzMjlVYm5nSlBZQmhMTGZ0MzNtb3ZkN0toYld4TkU1SWQxeUJpQVR1WQ?oc=5) | Houston Chronicle |
 | 2026-12-21 | [Thriving in their 40’s 2026: Katie Townsend](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdmM5bTRsSV9WLURNa04xS0NPN1poc2RqdVV2ZzZtbjZXLXNqYWphb2NucUhyWjdGTWI2Q1dudUhmVjl6ZEM4bi1GZXM1LWlSTG1EWXc1alN2MmFzZ0d4aU1jb2gwTnFmdWV6em1mc3Qwcnd0M1Y4VWtqRktxVU5tVGQtbmx4QkhETy04STRtTm8?oc=5) | Los Angeles Business Journal |
 | 2026-12-21 | [Theodore J. Boutrous, Jr.](https://news.google.com/rss/articles/CBMic0FVX3lxTE9STEFKOXp0Wk8tck8xRENNdHlnRl8zbHBYMzNjNVRnQ0gwT2xXekdiWXVuR2p5blAzdXBma0lHVk9jZUNFcDAzdHZrQkRlUUM1c0xlRmx5eFMzTGJzdVpJSXlpRlhfSm5hUWRxS3N3ME5pTk0?oc=5) | Reporters Committee for Freedom of the Press |
-| 2026-12-21 | [Mapping The Weil Diaspora, One Partner At A Time](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeExXY2tqMjFEYTdVVFRhOG90SjlDTUJyVlFPYXhYbGNCY1k0Y2dDYVppWmM4Wld5NEdFdmVXbncyNXFMRGp5a1d0RjctTW1zRm5tNkFkSzF3aWtKbkFVeFNhTEJiWG1KYkREMVpON0l4M2RkQ1R3ckdOQ2l5SUZRdkN0blQzWHUw?oc=5) | Dealbreaker |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
