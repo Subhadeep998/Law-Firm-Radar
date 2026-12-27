@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-26.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-27.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -19,7 +19,7 @@
 | 2026-12-11 | [Simmons & Simmons advises Tikehau Capital on acquisition and financing](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEtwOVltOGNJQTg5QUJMUW5sUVozeDRJYXM1MzRRcjFZd19ZVzZzVE5YUW1FcjRIM0xrVFQxLWx4RktleGZsekRMOE8wQVYySFpBbXdQb0R0bkpQQzhmeE1XU2JuLXhYWElMVnlWUGx5dGtkUGZOZHBnTkJ1Q0ZiVmN3NEduTHB6ZG9PNnVaekFHbnNGQXhBaDZlb09MdmY3RGxIVXI4WFRTUzNpYVIwWldsZnJVcldM?oc=5) | Simmons & Simmons |
 | 2026-12-11 | [Leading employment partners to join in major Middle East expansion](https://news.google.com/rss/articles/CBMitgFBVV95cUxQS0Q2X3BPNGhXVXBaRlVuZWp6SURBb0RWYlVtUG1fYWh3MmF2b3EzRUVTdEVJRjlVcGdyQ196S2F3RVdHT1lidmJmYWR5MG5VdHZPU2tpYm1pTWt6WE9FbmR4ZWs5VHZuT3IyX01PNU9FdlpwX0xkZG9VbDNiRmdjUk1XbWdvekxxUzF6dzItVmlFRFBOMjhhcjhNVGFoT09JZWNubWszREZibnpqOXNjTWUxdEhQQQ?oc=5) | Simmons & Simmons |
 | 2026-12-08 | [Simmons & Simmons hires projects partner](https://news.google.com/rss/articles/CBMilgFBVV95cUxOT1FIN0Fic2tPZURfb2pWZnZZcjI2YkhKOTB3ckZjWnRyTVdtckpDQnNoWXNBd2F2OTBkRVU1ZGdrRjU3TTdiTnlCQ1d5eXphSEw2Ykl2UTAwTXk3X1phNEFWVXoyb1dDVzZwMVRrbDl6TWJjUHVrMFFCQkhVQkI3NDJQeF8zenJaRGtUVEZ6b2dFc29ZSFE?oc=5) | Partnerships Bulletin |
-| 2026-12-07 | [Freshfields sees further projects partner exits as Simmons swoops](https://news.google.com/rss/articles/CBMilwFBVV95cUxPR181XzJZMlNKLUhscVVWUlhFZkNZbHUySnNQN3BfeFBBX1pZOFdnMzJjemdxSmYwX01wWmR4ZThudjNvTEhBWW1mb0t2Q1o3bmlDOGdUdnVBeDlhQlpLeVF0TjEtMXFPUnpraHQtdDR4RENLUE55clNGQnRwbmh6T2RMb2tzSWg1YjhVamV1QV9GSnlaWlln?oc=5) | Non-Billable |
+| 2026-12-07 | [Simmons & Simmons grows major projects practice with leading hire](https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1VibW9oY19ZZk13ZTg4NHpZa192UDlIOU5nS3ZvYll6d2pWT2t0WllKX2dpNVVBTTQwYXdKXzBYZFF3M1RfTlNEYWNTS25nSW82SUFtVWxudjg0OUdaeXFlRnpua0haNGFZOWNIVjFlbG4xbkgwbERFTXEweEVSZE5mUkRPYmVvTnc2cmR0QkRFd2RFT29yRk8tZERSc3FaYm5EYW1QZU52dWNCT0pSYTVR?oc=5) | Simmons & Simmons |
 
 ## 📰 Latest news (last 7 days)
 

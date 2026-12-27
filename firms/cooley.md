@@ -12,7 +12,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-26.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-27.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -31,8 +31,8 @@
 |:--|:--|:--|
 | 2026-12-24 | [EDGAR Filing Documents for 0001213900-26-132455](https://news.google.com/rss/articles/CBMingFBVV95cUxNQ2lndVJNdEE3STJWRkZrckhGcS1rYm5CNkdyVkphTFVPZDRQUG9sb0NyVTMzWjNjb0JPaE96NThBN0JITlFNbjllV2ZSWDlzenpFSkNCbkROeW5OSFZESFhlRm5xTG5Md01OeG9hN0pyWkgweGkwNkF6NmN6RWNiZEU5cUw3aUVhc3JtUk95NnVhVWUzeVNiTkd1dHVSdw?oc=5) | SEC.gov |
 | 2026-12-24 | [Brian Johnson Wins Senate Approval to Lead CFPB](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmNhR19uaXh3OXVQRG9FWTFrQ0x5d3dWQTRtTHN2NlRud2FaTXB0eHB1blBWb19MTzNCUkprXzZqckhYVUJ1RElkV0YydGN3RXd3LXJCZzFtNTF4dEFIYWU2NTJsd21FbDdzMVR0TXE2emRGS2cxWjB1MGZNN25nbDgzaw?oc=5) | Cooley Finsights |
-| 2026-12-23 | [DC US Attorney Publishes Report on Debanking](https://news.google.com/rss/articles/CBMif0FVX3lxTE1JYUQxS21XcEhBMG9qaldnc3R6NEhCelNKVlpuMWFIcFBkR1VvckRsTnFkT3pNTTJTMklyeDE5ZVdHOXpDeng0bWthRHZJeUZLeUlERlhZV1JoejNEdWJ4LW53VGZxUzVIbDN2UDNwTTl4Q2xMMVhFS1cyalBTZW8?oc=5) | Cooley Finsights |
 | 2026-12-23 | [CFPB’s Size and Spending Shrank in FY 2026](https://news.google.com/rss/articles/CBMie0FVX3lxTE1qTE4wWlZTOENzYWR1M0xTQ1B3OFR6NS1lTDByWHZnSlJBUVVYbC1lVXhPdnFobFU2Q3ZvU3FrSlI0Q0ZvMlRMWS1RTFozWS0xR05VYTlIYmpIVmZfLVhoUnZZRHJTSjJGTXZYTHhUU0tNMGpBSGs5VlFJVQ?oc=5) | Cooley Finsights |
+| 2026-12-23 | [DC US Attorney Publishes Report on Debanking](https://news.google.com/rss/articles/CBMif0FVX3lxTE1JYUQxS21XcEhBMG9qaldnc3R6NEhCelNKVlpuMWFIcFBkR1VvckRsTnFkT3pNTTJTMklyeDE5ZVdHOXpDeng0bWthRHZJeUZLeUlERlhZV1JoejNEdWJ4LW53VGZxUzVIbDN2UDNwTTl4Q2xMMVhFS1cyalBTZW8?oc=5) | Cooley Finsights |
 | 2026-12-22 | [New York Comptroller’s Shareholder Proposal Legislation Raises Preemption, Conflicts Questions](https://news.google.com/rss/articles/CBMigwFBVV95cUxQcFBWa2F1am9taURib0pPZ0d6VTRyR3dWSllkbjBmb2FVNzZ6ZzZjQlNSTXV5RDZBOEZfdzB4aUtWZ1k1WTZ2ckFQYkw0SUtZODdKSWUwZ1F6VGRBX3J2M0NkVG1NZVlTRG5iSXcybU14TExJbjZnS245aG13U3ZtZWkwOA?oc=5) | JD Supra |
 | 2026-12-22 | [Cooley enters pro sports sponsorship market with San Francisco volleyball franchise](https://news.google.com/rss/articles/CBMixgFBVV95cUxPOHVvb2s5eVh6VmNsMm1IZW1HXzVuMFUxYlBPRzk0LTBnaWRJd080bmkwWnRHODNBM2pHV1BXWmVWVm4xZnlTd04tZlB4UEd4ZWtUOVRfY1hZNE9ZNGFsZi1nY2RERnlOOUozWk1JYl9obUNIcVlkRm5QYnNxWHhSVkFGNG5pRjYtckFyU0NqTHVfNS1hY0ZVanFXY0lXRVlFOUt0YXdMR2hlRkxDMHduT0ZHZGJibEV1NEhwUHdWa3MxR1NuMkE?oc=5) | Daily Journal |
 | 2026-12-21 | [FDIC Finalizes Genius Act Rule for Bank Stablecoin Issuers and Custodians](https://news.google.com/rss/articles/CBMipgFBVV95cUxPWGM4b0xzZDRselFqdkNjcDlpUkZiT1hITU9xRllZME5UczhUclNtNldTb0pycnYwTm9WTXlrVGY5b3Y4VzFMSEw4bjhxUG1NbWtmOGhWMXh1UEhaa1ZOUWFjWExJVUxpN1BUanM4RkJjT1ZfREVGZFJKSDNSd0lrMmVSbWFlRlZlSjBzazBjNTdlSDlrVHREY3N5Rm1aVUpKU3VONkJn?oc=5) | Cooley Finsights |

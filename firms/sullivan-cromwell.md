@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-26.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-27.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -29,6 +29,7 @@
 | 2026-12-25 | [Uzbekistan to transfer 10 state-owned companies annually to Franklin Templeton](https://news.google.com/rss/articles/CBMiX0FVX3lxTE91TENTZTc3ZmJRNXNJbVF3eWJsLWVmeXdlVFhHbFRteDFGbVpFdmtVRU95d1ZwSEE1WVRrMHRwSjFDaWVObGVtajJaRXo5eGxwM2VManVUZGItOXFLcnZV?oc=5) | Trend News Agency |
 | 2026-12-25 | [We will expand our economy to $460bn – President](https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2NiaWVlNWs0VktJaTFnQVJZQ3ZlRk5JSDJxZk53aDh3Y1c3NnJPbTd6aWtRVXhkMldKbWdrbjBOdW9kYTQzZlRnWWt2RkU1QkpmeXFra0FUQUFLWDcwbkFrLWVSUXJONFNadkJUQzVfMW9WVjRHaGhoeDlQUkVOLXhsajl4X3NPSm5LR2pjR1ExQWd1YzN3?oc=5) | Qalampir.uz |
 | 2026-12-25 | [World Bank offers Uzbekistan 10-year cooperation programs worth $10 billion](https://news.google.com/rss/articles/CBMitAFBVV95cUxQYVJPS0Fla01ER1I2T2tNLXBkVllpSHV0U2ZYdWI2a1FsVGR3UkN2U0pPMlJrbk9vV2pWc2RZLWdpMUZhR3hWS3F1M3dSN3U3RUlQUFB1RHlENHdXUXZ2bmdzWV9nYmlJd25NRkhXTHJSczFnWlZ4NmpjNFc5bXlaWEh5UnNGWHdLbzVmTS1EOFkwdlRJV2tZeXlrRWtkSWVOdlFXeTFycjhVMHg2Y2VYR2lYNGo?oc=5) | Kun.uz |
+| 2026-12-24 | [SafeSpace Global Corporation (SSGC) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GOUVQQi12Y3B5SHRIS3hUUFNTVkw5V3JNX1VBM25vTF8wV0JCVFJyUUlTcjhkaUx4cXZod3NfYlV6RGswRUlUWHNUUXpGd2FiZ2c?oc=5) | Yahoo! Finance Canada |
 | 2026-12-24 | [Christmas Eve Filing Brings Cox Closer to Dismissal of Federal Defamation Lawsuit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ19qVFIwcXFNSURDVGZMRklNREdnM3JIY2FVV0lfRjBrY0xocWRFSEVOaVZreWxMS1JQZUJxV1FIcENvYjVoalhLSTg5RmNQMk1tZFg3UjhPTk1IeVRNalQyMzY2ejZ4X0R3aFo3U3pyTWo4TGxoQUJZV3dlSlF4bHp1T2p4T1dTTDRCd0xhUndzeTFSdWpQMDZ3S0UwdFNQZHo3Q3RCZzVabzlUR2JlekFYa2wwR0xsMXNRWQ?oc=5) | Talk of the Sound |
 | 2026-12-23 | [Kirkland & Ellis Salary 2026: Associate Pay, Bonuses, London NQ and Partner Profits](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ta0FmS0MyUmxUX0Z3WWthMk82SnpRbkpURU5lQ3FJeGc3MGJCZGo5STQ0eW9iTTFfN3RLamcxTFd3VllaTlRpYktYeTFZWk1fdGg2ckJhLWpZUQ?oc=5) | Legal Desire |
 | 2026-12-22 | [Latham & Watkins Salary 2026: Associate Pay, Bonuses, London NQ and Partner Profits](https://news.google.com/rss/articles/CBMiWkFVX3lxTE40dC1ZbzZ0Z2xFN2tYbzRUMmZGTk9UTU0yblU4QVpyT3RXY0xmUFV0dUpsNVFDaW8tc2k3STNyRFZOcml3SnZ3Q2JtMnBFdXlZc2ZySmpyRGpVQQ?oc=5) | Legal Desire |

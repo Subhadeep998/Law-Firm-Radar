@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-26.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-27.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -32,9 +32,9 @@
 | 2026-12-23 | [Big Law’s biggest moves of 2026](https://news.google.com/rss/articles/CBMifkFVX3lxTE5OUGdZS3JzSTVfVExtY050VkVlV21qMXNJb1RnVGhYU2FURnRCa1F6RWM2dUkydlNzczJHVi10bmZpR1BrMHlObmNkQm1MZG1YaWxfOEVyTjFwbndjZWlCbGxDbkU1T29iVVNXdEY0OFRKazRHWW50UWpjT0Nldw?oc=5) | Financial News London |
 | 2026-12-23 | [Applied Systems heads to fourth PE owner with sale to GTCR](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcEdNbDFUcmZxRmRKcW9wd2xyV2l1YWQ3dlJtN0p0LV9wam9mTlE0aXlocjZESXdXdG5YdDA4bzYzWDlOR3RScVNsZFMtOWMwVWhhOG9kdVhKcGlKODU3aW5XcGctTW1xX3Q3a1pCSmV6Qk11SDdZamtFT1pHRUpPdXpRUXdVQVlaTl9j?oc=5) | Alternatives Watch |
 | 2026-12-23 | [Maryland Rep. Raskin Puts 6 Trump-Connected Lawyers And Lobbyists On Notice Ahead Of Corruption Probes](https://news.google.com/rss/articles/CBMifEFVX3lxTFBEbEZZMU9nX2dKLUZVdnB5Z1JOY0hTZ2dTekhvZDRxTXJKRmVQdEFnUmxKOHY3bEJZOVh0WHIwYnZzelJZSnlVM1g0ekRDTWNwalRkakRQd0NvQW1Sa2s4WWliSVAwelk4bjZCT1hhVXVtcDhnejI2YjZhazY?oc=5) | AOL.co.uk |
+| 2026-12-23 | [Maryland Rep. Raskin Puts 6 Trump-Connected Lawyers And Lobbyists On Notice Ahead Of Corruption Probes](https://news.google.com/rss/articles/CBMixAFBVV95cUxPY3FWNWdfUEUyUFJGbi1EUVo2M0NiR2V0VHBpY0k3VkxkMnBXbVFfLS1OUU5TcUt3N3pxMFIzbElkYkZtNGJsQ01RdnYydjZkS3VTVHpENFY3NUkxUlR6MlFHWWpTbVFlVTJMNWRpMTlKNWp5NnRHSmNRMjlsd0tvSWVSWnNqZlRrVEdJemlvSTlfWXotYXFpTkt0N3BWQm5mT2xqeWMwWHJLOEQ4ektQMWo4bjlBZWs5LUtCRTA5THRTVmRs?oc=5) | Tampa Free Press |
 | 2026-12-22 | [Cleary recruits two private equity partners in Hong Kong](https://news.google.com/rss/articles/CBMibkFVX3lxTE15Q0NEVVpBRVZ6Q2NmbDBwalpCbTFGY2RQc3oxS3RHQTVJd3NSUWlwY3plZy16N3RBOGVackZHTGVzb2NJMWRyelFfdWlPc3JqMENnOUNfbUI3akJHN2Z0SGhzbFVraGNhUzJEdVBn?oc=5) | Law.asia |
 | 2026-12-22 | [The Year That Reshaped Big Law’s Restructuring Elite](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVy1tUU9LODk2Z3E1N0liNnVMNGZqS3UxTkJoUXJDOThHNmpfTjNiRFlMb1lVWmdOSzMwRjdIQTFURmtZNDhJZ2duSW1fZ2lmTWNSN3htSDl0enlwb1RKTWNxT1RCcHhIcm9ISFlDcWZ0US1TOGZSSG1Ddm9qZkJoRldUUEIwMGdsSXlpXzRPR2xiNkwxM01wMmdpRQ?oc=5) | WSJ |
-| 2026-12-22 | [Skadden Bolsters German PE Team With 9 Weil Partners](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYkdzbjVTZVpMWUZfRXVLUlRVdmJfSy1zN2lyWjk5SjRHemFOMkhsWkowbk5YdVBXejNpcjZ5QVhVYVozMkxqcnlXMG95MmdaUm0zQXlfZzJKaXcyanl5dE5HZ1g1dkRJWGFnMk9PZ2JUbktBRzdnUnZxaEVlblNyYzBtcHN6NnI1b2JKVmk3SlNiRFR5OW5j0gFWQVVfeXFMUG5QSXJMMVNsWE1sOEVrMmtNd0Ffa21EYVdfUXZUS25CUWhNNy1kWm5ndkpuZFNsYW1QMUVfTFM0ZnRMd1E2RGh3WEJSTVpISkphX0lmMHc?oc=5) | Law360 |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

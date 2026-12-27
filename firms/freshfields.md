@@ -8,18 +8,18 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-26.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-27.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-12-24 | [Catalina Ford Picks Cahill for January Move From Freshfields](https://news.google.com/rss/articles/CBMidEFVX3lxTE5LSXVrdDVDNVZXc1RyUUpRN21XYUZaOEdSYjQ5WkZOaUVIeENPLXBIUlBWUEo0VVZ6dGxBQnlRc1VGRFZMdmtmWUk1TmN4c3plajB3emdPNnJVQXRhUGJJd0I4VVlYNUNkZ19JYUUxRjF0REFr?oc=5) | JDJournal.com |
 | 2026-12-23 | [Cahill Lures Freshfields Finance Partner Before Hogan Merger (1)](https://news.google.com/rss/articles/CBMitAFBVV95cUxOM3ZncEJwNm9GdnhBcF84RHJNbW8talRJZWJJZFBYb0hvbVNmcWxobm91RF9wVERvNGJ0TXQwLVpMNkdYdUlVS0prcjlaNEVBWGg3NFRrUlZKeUswb0h6Z3ZoNXJFVTVLelhjRW1jTGQteUNXcUxqNmxtOWlVbkdqNU1hNjQtbXlidnM3VHRzalM3bUpWUjdCVWQzbk44TEFpS0M5UkZtNkM1RE0xQU5JaXBPWTM?oc=5) | Bloomberg Law News |
 | 2026-12-22 | [Freshfields Loses Entire Abu Dhabi Resident Partnership In Fallout From Sovereign Wealth Email Gaffe](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQzFNcTNPVzNPRUFpMW03QVdEUndPRnliUGFOVEVxOG5vZW5MUTZuM1d6TUtyTTIxUWlFTjNzX3pCSnhTTGlPNDdwdDk4RE1RS3RUNXF6OF9qLXVKd19DbThwOGlsaFJQbXBrOTNyTDRvellTTHJKWUFIYXlWVTJRZThCOHlYTWhYV0M4SkVrZExsc2VKUGdIS0FkMm9PNUtLWVV5ZmpMY09ESy1SaFFQT3Zhbm96X0pBeWJLd3E0SFVxZjFVX1B6cA?oc=5) | London Insider |
-| 2026-12-21 | [Freshfields US Revenue Jumps 13%, Outpacing Global Growth](https://news.google.com/rss/articles/CBMirgFBVV95cUxQTEZtRGRWTW9wWEhWV2Jib3F3b09yS1ByWnV5NTV1ZFdzQkZlT1FXZ3FxYmRvLW13V0RtaWJsSmkwSm1YTmVtZXc3MXFjSzFod1ZiVmNjakRKLTk5UmdzdXBudjBvaXhjbU9XN1RhWkpfYmZLTGZ4RE5uN2JVVjNDRjRGbk44UGxXbDVsajhFc3ZyMXFsdFlwTVl1ME85bE0yMWtpMzlFT19KcFp3dnc?oc=5) | Law.com |
 | 2026-12-21 | [Freshfields partners quit following leaked comments about Middle East investors](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTERsc3dBeXFLb1JOQ2hZQ005dk5PZ3JwYUY5V044aXZCYjJBSFJmVEh5UnlSbl8xOGk0Q1hRcnhOSlg5RGNONXhDb190UWtUTDU3TXZwQmVQZ3JLOXo4TVFabWpUS2wxRlk5eFFGYU5vV3JWRVB6RjluWFIwLVhkOEI0T0ZoeDZzZlhGS2dtWl9UWEdyVWVLUmtNbTEwckxRVU5MY2pCeWFyT0tVOTR4ZFdkZFYyZw?oc=5) | Legal Cheek |
 | 2026-12-21 | [Freshfields Loses Its Abu Dhabi Partnership After That Insulting Email About Middle Eastern Money](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUTZSbFVPUmg0R3otZjJ3cldHdlNKcmZuaGZYbU9GZ184RXgtSi01QzFGMmpZbXE2Sl9wUVJFZXJnRUdLZ1hsdHdsc29fUGhYaU1MQUtpcUdoV3lseWVvUHlrTmt0Q1l1TmIyekZLb0kxWFJYcE1OMEY1V1FSQ3dONm5hY0pvMlRZcHJNNFNFeDBwbFNmTWVQRXFEQTlueDZXSm5xVkwwenAyTFZCZlpaaXhvY3hoQ0pHVEJHaW94bF9SX2RCLXMzNFhn?oc=5) | Above the Law |
 | 2026-12-21 | [Freshfields Looks Beyond the Billable Hour With 2026 Responsible Business Report](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTmxlZWNQcllXWndzSDR5anVpb1lId3MwWW5aN2g2b0RZNHotTEg2NFFSeGE2UVl2aC1EaTNZVjVvdUt5SVN1MnpnYW9rbjh2Y21QTXVzTU1iSElzdFlaSW1vaXNwSTVUN0NvVXBFNnd2NGg2ejF2WjBsVUFuT1VyNzJ5RGctSGxoZHpQSGIxcTE1ajJTcWlYa2FtTUMwcmZLZGw3YmdfSkI?oc=5) | LawFuel.com |
 | 2026-12-18 | [Freshfields partners quit after leaked comments about Middle East](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZGxjOUQyNzRZVEVpVnQxbUVkSGlCa2JEaW5xX18xbTJKWmhBNEozVjUyR1AzZm5Vck9iQTlFNm03NHNxQVBhbmpOaXQ1NzI1Njh6dWp1ay16d2xkYWhRYmliclVuV0FWTk1KekRtOXBxRmE1b2VaVVROdDlVTEdJSllsSzM?oc=5) | Financial Times |
+| 2026-12-18 | [Freshfields loses Abu Dhabi partner trio after leaked email](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMV9yNTA5QzlXVkozb1hXRXNSSnRGZENkRzJMMjlvTkZVYkprdERzdXBHUnd3UnRLMng1aTZmb0hEbjlwclFJOWQxZC00Qzk5TFN1OGRRc0FrU1ZuWXc3SGpnS3VOcG1rVi1Jc1BXVnZReThhYTl2UlB3WmZ6NzJfeVFVcWFTWmVzTlg0?oc=5) | City AM |
 
 ## 📰 Latest news (last 7 days)
 

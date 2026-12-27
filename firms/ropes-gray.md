@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-26.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-27.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -31,9 +31,7 @@
 | 2026-12-23 | [Ropes & Gray, Greenberg Traurig Alums Up For Mass. Bench](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2ptWXZfa0ROOXh1ZnlmVy1hV3F1OE51Wkx6REtsci1oZVJ6U0ZKc1dkVTV2aFkzUV9Ob3JLdEZLVXpseUxaQmpqTExiRXFuRVZwZlp2V0stWXZVREZTSUotMmNFNXhWaWxjQXZmUUt0VDl3bDlhUmhQTnlqT2dDdHRyOEhiaHRmNWpRWU1nWDU4VDdJZURB0gFWQVVfeXFMT1RTTjd3S0VBb1hXbjFMTmFlaVRUck44LXJBdzA5TG1CTXdNWEFKWHhZMUwwUTZQSExtQVF2c0c3d1NXcTRmbGxzeUV6MzJwSHpvaHhtNHc?oc=5) | Law360 |
 | 2026-12-23 | [Alessandro Capogrosso on Reporting Requirements](https://news.google.com/rss/articles/CBMigwFBVV95cUxNeDBCUHJwQkR5ek51Zi1pSWNNc096c0FtMjgzOXJFaURBYmxTR0Y5cF9idnNsNm9veU5fWTJYQnVtMHY2ckxGYkJqMjFwb0RSY1MzRlJ4M3NUbWFvSVVIclZ4bjJtNlVLSUpQbFJvZkxfZ3lzaUNvMVlHUkNVTWdiOTFiYw?oc=5) | JD Supra |
 | 2026-12-22 | [FTC's Merger Remedies Study (Video)](https://news.google.com/rss/articles/CBMisAFBVV95cUxOeThWVmE1Uy01dzZ1RnN5TjBycnVGaWJ5WWRoN1hRcUF1Qy1FSENnNkcyWklEWjNzOG9WamlqMy1zNmx4T0trWnBCbGZZenhfaFlvYUtJMnEwU2d4elVnSThDNjNOS3RYVExSaUQtTHh3Wml6M0J6OWtuRWlNYUhtX2hLVEF3enF0cllRU1JqaVhwcXJ0aUUwZ2lkMWcybDFxWmczTTZ6cEVoQTVmNW5kWQ?oc=5) | Legal 500 |
-| 2026-12-22 | [Trane Buying Baltimore Aircoil in $6.75 Billion Deal to Beef Up Its Cooling Empire](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcHIteDdmSTlwT3pTanNVekpTSnF1bVZFWkFRLUJRRjJfYzItR1AtenItdnVpVy1ORExKTzduWXpReWJJR2IzdHhfRVhlV1pEUjhxYktTWldDandwbWlBbjJDTXRIcnRiSS1LT250UEVQblF5Wk54dzRXSkh4OXFYWVNOcFpkQzI2M2R1QTdpTURRYzJFMUJuZ3JWa1J4RDN2cFlXdG1xUQ?oc=5) | USA Herald |
 | 2026-12-21 | [Inotiv court raises Ropes & Gray's final fees and expenses to $2.8 million; closing Precisium's case is next](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wSVVJYjRkMDd3WktVM3NNX3BlV2loR0xONV93WFJ5LWVRZTkwc29qZDE1ZFlvTVFFZWNjU0IxTDFRWmFmTlphTlZ2akJrS2lMalJUcFBSRC1XMFBpa25XZHFIOA?oc=5) | ElevenFlo |
-| 2026-12-19 | [CAFC: PTAB Must Not Reformulate Petition Grounds](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcC1DUVoweGRHQlJ3eEItbFdpS3RuOV9pZGk4YUUtejJnaDB2emRIOUp1SlM1RjhLTVc5bmNUNVZwUm5NRzFyOFFXZzZWUFBqeDFFS0VLZ0lrQ3RUT01RRUJodG5yRlQxaUptb2pYWlo1Q1hfUk5nLVlKVXI2UDhfbUZGSHpzN0dRZWtfRUZtWUpXU2w3UXk2TEpkeFpyTWVld2E1SDBtUmJ6aDBMb0VYX2RLVjNJM1cwM25GdkRB?oc=5) | Legal 500 |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

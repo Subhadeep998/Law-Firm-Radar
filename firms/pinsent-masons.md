@@ -12,7 +12,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-26.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-27.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -36,8 +36,8 @@
 | 2026-12-22 | [What the European Commission’s new guidelines on exclusionary abuses mean for companies of all sizes](https://news.google.com/rss/articles/CBMingFBVV95cUxNelIxZDMwN1JoRGdXemZ2NnpwU2hYRzVrcUlvUmY2T2E1YXRtRHFxN0VYbjc4VWhMOXFiMVJMbWlPUHNLNTBCUktWazQ0TjQteFRGMUdTdzBoVDVpLUx1aTluSG84Y1hxeFFIRmdQSUNlWnpLS3hsR1lSaXJoRS05Tlpwcm9ySlJCZm5qRGo1Yk5WMFA3NjN0UlB2Rmk2Zw?oc=5) | Pinsent Masons |
 | 2026-12-22 | [‘Martyn’s Law’ regulator sets out compliance and enforcement approach](https://news.google.com/rss/articles/CBMimwFBVV95cUxQR3BVcUNRdW51TjY4NWI4el9mbzh1ajlVSDVqbEZBdFN0bHdzYTFQQzR1akN3SG5VM1h4dDRBUHJpRlIwemRkNTdLNk5xc0pfZVppajNBdXljOFZWVU1jSFhqcnd6NUxKcU1UME5rRTk2X01ETXhrb01rY09xVUhrWUFobXpWNXdXSjlTdnloQzNwZTZsME12X3V6Zw?oc=5) | Pinsent Masons |
 | 2026-12-22 | [Employment tribunal reforms welcomed but more investment needed](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaVpSRlI2c0ZUSUVjTm1hUC05ZDA4WjhOZ2dnWU0xaE1Xcnk0RkxtMzRSWmQyVFc1MGJVVE5PS2NtZjBPWmNxbjJkZHZHMEtXaDJFVEdMaGFoTFNwVFVfOXllN3h3UUxlUXJFajZYdjdjWWxhVVVsSERCN0hSYlBJM3VnU3JTUGZtRXJ6Vk5KUmtCa0Nlb2dicE5mRQ?oc=5) | Pinsent Masons |
+| 2026-12-22 | [High Court asset freeze highlights FCA crackdown on ‘loan note’ market](https://news.google.com/rss/articles/CBMingFBVV95cUxOeUszaW5VUUxjT2Q0b1RPNUJISzBjWnl3TFRidjJIdFFUNnpiSVVudmRiUkZId3h3b1BWMF9IbHBOYkF3R1kxYmlEQ1ZUZk5JR3dVbXhvVVU4OERSdEZXbktDNVZveXVnR1RibWtRa1JLdGVaaTVwa2lfUFRFNm9zTkRtMW1yaXN3ZUx0YUtFTjlQR0RETXYxRHg3Y0ZPUQ?oc=5) | Pinsent Masons |
 | 2026-12-22 | [German employers urged to review recruitment practices following discrimination law reforms](https://news.google.com/rss/articles/CBMitgFBVV95cUxPclJ2RTFHRG9DN1VPYTBZdU12b01oei1XenV0ZXg3eUNCa0JjcHRWa09rbXhCM3F0ZWdPbHZWRS1sVnoyVV9WWHNiUkp6V2ZIclNEWXB5SUV0WXV6cXpRYWhyMU1jWTVFMTMxSXduWlVZckpTR1lnWFRiU3M3YlhSWkhjUE1aMGZnNkRJcEUyczVsVTF4d3lsX2NxblFNVnNSMUlpR2Zqdkt2NDh3dExkZF9oelp1dw?oc=5) | Pinsent Masons |
-| 2026-12-22 | [High Court asset freeze highlights FCA crackdown on ‘loan note’ market](https://news.google.com/rss/articles/CBMingFBVV95cUxQSUF6MGxlS1phY3l2ZVVRXy1DWmRRR0ZSVHo1RzJxcV9OR01xak1WQXFpX3hxVHN5c2JMdFJmNFo5UG02ZXBiaWdWZFA0VmhJdmc4MkZXa19mS3ZISWl5bURLVXVwQnV1QmtUb0Z3cWlGRDVTOXFSeWRLcUpmU3NRdVAzQUtPakt2VVZIR2otYkFaa2s0NUJadXpucjltdw?oc=5) | Pinsent Masons |
 | 2026-12-22 | [EPC reform in England and Wales: landlords get finalised policies](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkNXRWFiLUhjRUZVcnIyV2lnLVlxa3N5aWhXQmh4NmJOR3hmeUc1RzBRLWp0Z1I1dXZOVVdSUWlvOGlabnBXWTAzLVZDV0xocmZWOU5FbzZLRWJLZzk4M2pzM2hiUjZvd3hGSUhkbGRMSnFwdlhzSTlpVkxWc1FjYlh5ZWZXUXUzRk8tTU5VX0NXWFRaZmprazlrVWt3SFN3N1E?oc=5) | Pinsent Masons |
 
 ---
