@@ -12,7 +12,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-27.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-28.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -34,10 +34,10 @@
 | 2026-12-23 | [Pinsent Masons advises on £591.3m Moray West offshore transmission disposal](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRm5MWTJHZjNSTFVJZlVFOHd0UGNKQURoUFV2TEtwWnAwZ0xkUFFjeWZIWVNNR0pFcmJmYWpKQVMwSDFiZ0hpNDZkMUQ4Wko1dXV1azZOSWVmaHpoYlc5T0FBNmVPOHJ2VENwZVJ0RTFIQkcyVDVILXFEZWJXNlJIQWo5VERXTmFjRXVnM3U2dndVN2d3UkZ2SXVYek9XZ2NfOFpHc044bktWOTNoVldTYURYenRmaU02b0ZNQ0wtRWRmN0E?oc=5) | Pinsent Masons |
 | 2026-12-22 | [Saudi data classification reforms could prompt business governance reviews](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXdfc2ZvaVBOM1hxMUt4RlRkbjhaMzlaTnJzOWQzNHNyODJwT1ZuT1V6NW1ZRktLMFVwZjZaWW1nTlRnOE5Vb2pMZGFpbi1ycktYMTBFeEkyR2I2QUM5clVHS3VJZUZjUmI3bVhGU1JQX2FNM0t0bF95N2toVU5xdV9NajE0MVI4V0FqT0lhWWVPQXJGSkoteVIxeHlyWU5acGg0anZoNEJJTGhIQVpkYg?oc=5) | Pinsent Masons |
 | 2026-12-22 | [What the European Commission’s new guidelines on exclusionary abuses mean for companies of all sizes](https://news.google.com/rss/articles/CBMingFBVV95cUxNelIxZDMwN1JoRGdXemZ2NnpwU2hYRzVrcUlvUmY2T2E1YXRtRHFxN0VYbjc4VWhMOXFiMVJMbWlPUHNLNTBCUktWazQ0TjQteFRGMUdTdzBoVDVpLUx1aTluSG84Y1hxeFFIRmdQSUNlWnpLS3hsR1lSaXJoRS05Tlpwcm9ySlJCZm5qRGo1Yk5WMFA3NjN0UlB2Rmk2Zw?oc=5) | Pinsent Masons |
+| 2026-12-22 | [EPC reform in England and Wales: landlords get finalised policies](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkNXRWFiLUhjRUZVcnIyV2lnLVlxa3N5aWhXQmh4NmJOR3hmeUc1RzBRLWp0Z1I1dXZOVVdSUWlvOGlabnBXWTAzLVZDV0xocmZWOU5FbzZLRWJLZzk4M2pzM2hiUjZvd3hGSUhkbGRMSnFwdlhzSTlpVkxWc1FjYlh5ZWZXUXUzRk8tTU5VX0NXWFRaZmprazlrVWt3SFN3N1E?oc=5) | Pinsent Masons |
 | 2026-12-22 | [‘Martyn’s Law’ regulator sets out compliance and enforcement approach](https://news.google.com/rss/articles/CBMimwFBVV95cUxQR3BVcUNRdW51TjY4NWI4el9mbzh1ajlVSDVqbEZBdFN0bHdzYTFQQzR1akN3SG5VM1h4dDRBUHJpRlIwemRkNTdLNk5xc0pfZVppajNBdXljOFZWVU1jSFhqcnd6NUxKcU1UME5rRTk2X01ETXhrb01rY09xVUhrWUFobXpWNXdXSjlTdnloQzNwZTZsME12X3V6Zw?oc=5) | Pinsent Masons |
 | 2026-12-22 | [Employment tribunal reforms welcomed but more investment needed](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaVpSRlI2c0ZUSUVjTm1hUC05ZDA4WjhOZ2dnWU0xaE1Xcnk0RkxtMzRSWmQyVFc1MGJVVE5PS2NtZjBPWmNxbjJkZHZHMEtXaDJFVEdMaGFoTFNwVFVfOXllN3h3UUxlUXJFajZYdjdjWWxhVVVsSERCN0hSYlBJM3VnU3JTUGZtRXJ6Vk5KUmtCa0Nlb2dicE5mRQ?oc=5) | Pinsent Masons |
 | 2026-12-22 | [German employers urged to review recruitment practices following discrimination law reforms](https://news.google.com/rss/articles/CBMitgFBVV95cUxPclJ2RTFHRG9DN1VPYTBZdU12b01oei1XenV0ZXg3eUNCa0JjcHRWa09rbXhCM3F0ZWdPbHZWRS1sVnoyVV9WWHNiUkp6V2ZIclNEWXB5SUV0WXV6cXpRYWhyMU1jWTVFMTMxSXduWlVZckpTR1lnWFRiU3M3YlhSWkhjUE1aMGZnNkRJcEUyczVsVTF4d3lsX2NxblFNVnNSMUlpR2Zqdkt2NDh3dExkZF9oelp1dw?oc=5) | Pinsent Masons |
-| 2026-12-22 | [EPC reform in England and Wales: landlords get finalised policies](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkNXRWFiLUhjRUZVcnIyV2lnLVlxa3N5aWhXQmh4NmJOR3hmeUc1RzBRLWp0Z1I1dXZOVVdSUWlvOGlabnBXWTAzLVZDV0xocmZWOU5FbzZLRWJLZzk4M2pzM2hiUjZvd3hGSUhkbGRMSnFwdlhzSTlpVkxWc1FjYlh5ZWZXUXUzRk8tTU5VX0NXWFRaZmprazlrVWt3SFN3N1E?oc=5) | Pinsent Masons |
 | 2026-12-21 | [French rulings offer guidance on public policy objections to arbitral awards](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3VGeG9EQk1tZmFFc0YxZVdFTEpDandqWkNuN1pvcnE0RlNJeWlmSGZYcDNlSGdDbklvWUJCM3R2c2tzXzg5VVA5UVNGV1lsc0NqeHdBZ2dGZjBlM0QzblVQS3h3OUtQck1ub0E4R3NhY1FWUW5yNnNwZWx2eWthTDlFSUR0NnV5bE1CUXAxOTZ1M093QkFpUDE3REgyY1Zk?oc=5) | Pinsent Masons |
 
 ---

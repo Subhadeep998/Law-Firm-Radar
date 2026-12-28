@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-27.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-28.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -30,8 +30,8 @@
 | 2026-12-23 | [Bodycare files administration notice five months after comeback](https://news.google.com/rss/articles/CBMihwFBVV95cUxPQTc3bWJlNXJQVnlWMFN0MGZELXE1ekZidk1tUHFsZTN4WWtjRm9feTZvRjJSaU1CbXU4Ni01dkdGcVBjR1FqM1N2VTIyZUNKcTRsWFdzXzhObzVVRGdfblR2WFBQTGZ6aVNzZFgxUXRRUGhOV21OQ1hMVHJfZmpzTnl1bEVnb0k?oc=5) | Business Matters |
 | 2026-12-23 | [Major beauty company files for administration 8 months after UK high street return](https://news.google.com/rss/articles/CBMiowFBVV95cUxNelJ4eDd3VlhSaXpCZGJYb2k4OWE0ai01Z1VHLXNodWhaQWZOMWEtQVYzZzRsUjV2Mk52RndtQ1FXWXlnYjVQUGpaMUdURXljeHN1RWhOeFk4cnZGY3ZSMU9BdTRHdEtSX1ltc0RmRFJpZjIxcVVzYjJBYUxlSjBJS3dybEJ2RU9QNDF0a2FWSThscUtJWmhLQXIyZEhzb0tOMU9R?oc=5) | Lancashire Telegraph |
 | 2026-12-23 | [Major beauty company files for administration 8 months after UK high street return](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXlKMnNibmxoSFllY0VyTGJsSl92VlRSZVVENjdrcThIckwteUJsclhFaFI1b3d4SGVmZjRHeUZNTVNuTC1rZnh0R1g1X2o3dDFEeU55dVZkYmdhZ2h3c1lTSGJ6Z0M3V0dURWUzTHZmLUp4Q19tY1YySksyVXJCcDJSQUJneVAtWWQxSWVVOTVMS0JSSkJjOE44cEgxS0NPRXA5dw?oc=5) | Telegraph and Argus |
-| 2026-12-22 | [“They have smashed their targets”: Bird & Bird CEO on moving into Ireland and beyond](https://news.google.com/rss/articles/CBMizwFBVV95cUxNaloxYkVMVm9BQkxSVXRpa1dKV25IWF95NHM2ejdqaFlFTmstSVA1UGZJa2dzMXZhTG1ZMEk3SkZpbzhqNXpqTmtuTVNqcjdIZUtyTzFJdWFRNk9rUWQ2enB0VHJJY0hyZWRHYTJ2NzVZdDlnbXRDM2duTFFnWHJyRDE1ZzFGUjBxUmpWRFU4alY2STNXZ052S2ZKci1JSnBzYVNBb0dIalNDT3hoR3VsM0RjYWdna1BXb25vMzdjTG5XaHR2eW5Fdk1EQmlHQkU?oc=5) | The Currency |
 | 2026-12-22 | [Bodycare files notice of intention to appoint administrators](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbHhCcjNiNHYteEk4N0lYN1E5ZkJWV2JPTjluT1FnYVE2RlpBWlZJaFQ0bm90S3FVeUU0b2x1QUJ6TE5wSUg3SVR6bDN4aXNXNWo3NWhlVzJmUkhwa3lVRGVVSUxMak14ZzRGRDBCNTd5cTZfUVN0WjZFeUh4aEN1Y1l5LThRUDV2bXhKTGs1VkR0WDc0eGZVQmRTM0JXWUJIZUpoQzBiWnRrbXJv?oc=5) | The Grocer |
+| 2026-12-22 | [“They have smashed their targets”: Bird & Bird CEO on moving into Ireland and beyond](https://news.google.com/rss/articles/CBMizwFBVV95cUxNaloxYkVMVm9BQkxSVXRpa1dKV25IWF95NHM2ejdqaFlFTmstSVA1UGZJa2dzMXZhTG1ZMEk3SkZpbzhqNXpqTmtuTVNqcjdIZUtyTzFJdWFRNk9rUWQ2enB0VHJJY0hyZWRHYTJ2NzVZdDlnbXRDM2duTFFnWHJyRDE1ZzFGUjBxUmpWRFU4alY2STNXZ052S2ZKci1JSnBzYVNBb0dIalNDT3hoR3VsM0RjYWdna1BXb25vMzdjTG5XaHR2eW5Fdk1EQmlHQkU?oc=5) | The Currency |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
