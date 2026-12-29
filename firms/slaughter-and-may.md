@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-28.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-29.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,16 +25,16 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-28 | [EU Circular Economy Act: A Turning Point For Circularity And Business Competitiveness?](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMXdZYnF2Tmp5elBhcGUwOFo3cnhnSnFYejJyel9COTVfRkM1eHROSmV3RUFpVW5jb014OEJRR0FlYjM3WTJIMXJiQXJlbjB3ekRNU0MwTzVoVUdGSWdxQTVCSTlaUjRhZ2ZicWp0Y1k5d0ljb1ZrMjlkYUM5UkRKMU9CNWNrMEdVcTlHQ0hGbE4zZk1yZkZYekozOHZ2QjRSU3BXYVJrRDU1d0ZWNXJuN0VHV2FZc2piekJKcmNWbnZhOS0xNDlST29CZnQzNENjbnVqa1RQYVJxak9SLWFEVHduYw?oc=5) | Legal 500 |
 | 2026-12-27 | [Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTEhZRXY3TFlxZ3c5TWhycXItV1k2bDNQdThJQUJTYjZ5Z19wR1VjcVNla180VXRhSWViMl9MNFYtUjlLaHEtVDloTDVMaVJjWThSNFZXQ0w0Zm5JWUdKbU5WVXIydm9ETk9HUVBZRDlWczhzekx2TU5ha19qU2FETXB6VHQ?oc=5) | Financial Times |
 | 2026-12-26 | [Wholesale Markets: Project Athena And The Tokenisation Roadmap](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNXRQc1pmdDZtZDlZYlpnWWVPaFp6ZnhKcnNRejdNNUpLcnFLWUZ6ZS1QT3JsV0lVTDU0VGJQWmJmQW83aVhKZXlKNWF5bUlJY0IyWjhGNkl6c1FzV3V1M21lWEV3SGE5WGE1MlFSSFpmVEVfSGh0NWxITDM5d0VFaHB0N0VFeXpSX01WSWZEdkw3cFpUbWFEakVYVXJRQjR0eUQyQXpZYWxQZDFIVTE4dUhISFJNbzZsMTRpd0Jua3VGdw?oc=5) | Legal 500 |
 | 2026-12-24 | [“Dark Patterns”: How Design Shapes Consumer Behavior (Video)](https://news.google.com/rss/articles/CBMixwFBVV95cUxQTXJLOHc1UUhEamFocDdyWFRGUDE1c3lPQ25PNHNma3V0cDRFTFpjTGdzNEEta2RwbzhjdHd5UWptTFBDS3VUT1NFcUZ2ajlOU016alRTbzVmbW9oR3hhNjRpRG9Cc0czZndMTDc0YnpNQVVfTnpTem1JT3ZpWlIxOTQ1V3N1c2RPOXRrU3RpdjJFb0tuRkMtcjRZQXlUU0pFaURmVFkxckw0V1NmMEdtSmJySE8tMVN0bmtrd2pQTzdwbWRENWZN?oc=5) | Legal 500 |
+| 2026-12-23 | [Barrister Denies Negligence, Points To EY In £32M Tax Case](https://news.google.com/rss/articles/CBMinAFBVV95cUxQT0RaLW5XX0VHVjZxX0MxWkNRTVVyNjNuUWFtSHJRWjdtNVJsLUx4OGdDaEdlRkhHOE93N0NYWm4wM0VvWDFuRTRacmhpT3YyeGlqYktMZktMQlJRbk9JdmNtOExTZzRGZklTbDVfY0c4N2lDZ1FHaURoUlBZbFc1NW1DVHp2X0ptb0U0Rl9EQ0JYNUNHdGUwR0g0djPSAVZBVV95cUxOZXF2bUJGUU42OEk0d1Zwc1VxRHZ3NWo5RjdnaU9zTjFCcnU1dnY0UEtlTVIydGZ6MGVlMmNWZmxFcEh6b2dSQjJXeXhSY25ZM3h6RVRSUQ?oc=5) | Law360 |
 | 2026-12-23 | [Scotland's growing pull on City lawyers](https://news.google.com/rss/articles/CBMiekFVX3lxTE54a2ZBLXhjSTFLVmIwZGEzSmtsdThqaFFLVi1BUXA4ZzgwZ0U1ZzlzM0NIZERIQUZOYjZrODFvenk2SVFRUURvY19tMVBycS11aWJDU0FYMnRlNDZVLW11UUJ1NFdOVDFwTzRwdklybXcwOEx0MFNFVG53?oc=5) | Non-Billable |
 | 2026-12-23 | [One in ten organisations have no GDPR data protection training in place, research finds](https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXhOQ2NJd3QxRmhGcm8yNnF1TVk1V3RLTFJtX1A0WWJSUzY1VUQxUFl0UTJSejVLVWltMzczZGZoR3daaDVkek9CQXhCd29KNGFpblpGZDdzekRKaTJidEFnZTJQeDk3cWIyNktLVTN2TmdBOW9tMmNLNnRWLUdWYm0tNXUxT2VMeHhZNkVUSmNpWnI3ckY4OFhQMXhWaXRmMi12NUpyQmZlZTJO?oc=5) | HR News |
 | 2026-12-23 | [Sidley promotes six to partner in London as City expansion continues](https://news.google.com/rss/articles/CBMifEFVX3lxTFBJeUVyZjNHWEJFTFAxWlJweHljcUlTWlpNR1FpWXU2T0JMSVhHblhGN0MyRE1peWZ5aEFfS1doRWp1VWxWZFhBSVFrbkxINWltXy1CZERLYmlfX0hnNXc5MXFfTkR2WGlMSGp1d0ljWUpZYmdsbnRfN2NVajA?oc=5) | Non-Billable |
-| 2026-12-22 | [Recycle, Recycle, Recycle: Key Considerations For Research, Medical Education, And Other Secondary Uses Of Data](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaW5JckVnX1BCYUFpLUNzWVpwek85QldVbzBELU5WYnVZSkM3WXlzVXNCZnpuZll6ODVMUzQ5bE1Qa3Bfb0U0bVdNZGxuaWdMaEdEbXZlMDE2R3BZV2s4MXJIMG05Z0w0TFhTbFNobktndUVRTGp1UmRiRWg4ZDR1QksyN0FYTnEya1prTHY4TVNuZVl1NXZNZ2VqdUZYRUJTZEczbFZMZVYyVzkxTnlWMTBCcEpoQ3hIX1ZBN2YyUUtPT1FDeDd1cDFxdFFmeEpKRUgtTjVja0wxd0ZjdkYtNFpQNXgyZVltRG9HU3A4a3pqM00wYkpnSWdUbWJWQQ?oc=5) | Legal 500 |
 | 2026-12-22 | [Why private equity is still talking to law firms - even if few deals have emerged](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdU9QR2RoVXVPY3BFaG1KTnhTNW02bDRYeERDSjZSdTRzODY0TE00S0dOQ1E2R0NEX2ZhWDJpcV81OUdlUzA3Rlh1YV9mYTIwSG1ROEFDUTBhYVZoellhbWQwU1BsTjUxbEFpQ1pwVDlaT2JNa1JvNDhYSF9NUVRnVGhLM01EaEc1aEhn?oc=5) | Non-Billable |
 | 2026-12-22 | [AI Productivity Gains, The Billable Hour, And The Broader Challenge To The Professional Services Business Model](https://news.google.com/rss/articles/CBMiggJBVV95cUxPMUZ4cVNvbjZLbWR3eEh1VzEyNkVTY2NfdUVaNE8xX3d6WnZMQXJPdzBQTlZoLW90R2VTYjlxTV9wQ0g3Q0JpTDBOMTNoMFdBSWFCTVJhQkY0V09zTlM1QlNqTGIta1daYzcyNjIyQU80bEM1WUtGVGhqVUh0WkFSUl9QcUV5UE5SWmFTS3ZET0VKZzZqbXJNb3ZWc1I0elZBbWhqU21ZSkVfeVdjem1DdGVvVjd4Q3hERGdEM3VLaHFpcmlsOHVEOFdwRTM0ZmZ3cFdxMnY0Vlc3aG5EWnZKTWdZSmphU0FoSDFNN3NBWVNnQ3N3ODFPMjNGNlliSjctaFE?oc=5) | Legal 500 |
-| 2026-12-22 | [Early Take-up Of AIM’s ‘Capital Access Window’](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTEY3SWJneUxNRGFyVjM1cWFDTDFBTFNRVFBNTnRmd0dhZDRDV25rSmtnVGJUMFZyb0N0c1NSRW1iRjM2S0hyVlljaTROVkNCUEtfcGw3dHVna0c3WHhlMEQxR2ZfMU92UXlDUmtxa0E4cHctYTZ0QzZDSFVteU9WTUgxYVVkclZaRjZFTGlucV9mUnpxOU13NDRkaVgyclZoOVZwUVMzUXpzLVJubkZSQnlyYkxya2lSQ29NUGN3?oc=5) | Legal 500 |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
