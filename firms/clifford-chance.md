@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-29.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-30.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,15 +25,15 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-29 | [The EU Pharma Package has (finally) been published: what’s next?](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNek05NWJpcmQyWWl6Q1NPSDF1YWpSZlFsTVFEd2lFbWJUVW84WXFFRGFfNmc0Q01IWlJwQUlTYnNaOHhROEZTYS1LYkFld09SeUw0b253WGg4cUJ3WWZhVHlBUXZyYUxzNV9tX2ZTVHF1N0o0ejloa1I2TEFzOVFZaUU5bjk1MExhM0V1WVZqR0thbURYQWZMaVphTTRwQjJLb2dNOEV0UDZvajRjNzF5STlLVUFfS1ZTTkhWZkNTYlB3bjZXQUh5RV82UVpBZmh1andwYWdCQXpjcVMzXzMxQlZSSXFwNTRWUW5rbVpUQUZ5YjE0ZFk2MjhR?oc=5) | Clifford Chance |
 | 2026-12-29 | [Clifford Chance advises Huahong Group on RMB8.27 billion semiconductor transaction](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ1lRbmRWUUQyOU5fQzVhemNYUFBDVDBoQ3BTUWM1eDJwY0pyWHl4VkYtazdseEI5NWtxLUNrc2RDYVZwa3Frdkp2ZEpYRXFBeDZTcE42b256RGx1dkpMNWllY1IybFh6X05oQlRwd0xmS0xPTVdWQnlpWUJzaktqX0RpeUlDNnU0NDk3Q3R1Qi1qVkh6ek1GSmtBSmVEWWo3LW9XNHI4NGY1T2czTmNzaVRMVW1URFlQdmsxaTZWNDMxZ082Y0ZWR1JkQTU4cm1k?oc=5) | Clifford Chance |
 | 2026-12-28 | [Clifford Chance has advised ABSG on the acquisition of a majority stake in River Academy](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZE95UnpmR0xwbUt1alB2bmFtOUVnSk1jOVV3X1VmYjB2djB4Mml0VWZHU3pLTzFGSTEwVFYzd3JERVJCM1RIZEZQeHR1aVZVN01ETnppRlUzbjdobXhHN3lQMndpY2ExaXRsUlVVRl9LNWotanE5NDF0UHU5WG14Skl1LUZaSE93MkdwbjAzdVAyckx0ODFSQnF3MV9obDduZzJTV24xOFplcVkyZ2duU2FPTmlaLTRnaHFYN3VkUGNRR1J6WVNmR2N0U01ubUJoWGRad2hOOHp3dw?oc=5) | Clifford Chance |
 | 2026-12-28 | [Clifford Chance advises consortium on acquisition of Bunge's Wormerveer site](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb0tQdkk4SlR2T25pSXVEbUJCNllkVVZFbzZlc2xtdDVDUFZsZGluZ0Rwa3p4cmszbU9yUTBRSVJCSTJhMmUzNzRzYkMzY1o2WTIzNFZnajAzSnoxYW9xV0RlR2JPQ2NfandoY1BvNUM3dFFlTDJKazUwaFUtWGFyNkxWSVBNSkxvbkhtdWNVVnNWUFdwaFJ1dUMzZmc3YVBuV0tkbXNrVG1DRjEtVWMtRVJPbjNGbUtRVVp1ZC1faExoWmt5bVR1Zg?oc=5) | Clifford Chance |
 | 2026-12-25 | [The People's Bank of China Data and Cyber Security Measures: Practical Compliance Guide For Financial Institutions](https://news.google.com/rss/articles/CBMiugFBVV95cUxNcXFTX1lUM211Q0JBX0tsMURCM2lETGVydEFWTFowdXZTSXlGNHZxTC13R3k1X2huVkdJUGJuWXVvek1HaVpzQjJmM212UVdsLWRHdmxWa1hFYTNsSEVFaGhmNEl0ZGhObDZGWXFzREhVa2VOVXduX3dzS1RDOGNjOXNELUROMFhVV0RxWFdEbnNSN0ZMdHBEdkpNSDZReVhXWWQzLXZrVXB6UGlkZzNZQkpZMjlpTmtnY2c?oc=5) | Clifford Chance |
 | 2026-12-24 | [Clifford Chance advises Emirates NBD on proposed acquisition of ICD's stake in Dubai Islamic Bank](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN0M4aTZYMnBVM0JSRy10TFVWSzlOSmU5TFRlcmEwX2h4Vy1pbXJwaGc5dDJTTDNMbG1mX2h2OUVMUW5JV1VlaURHU3hGUXROMGdPYlBrUXlKVzZNSTZIdUxZdEZXbms5elZmWUV3MGdkeWhRaGUyNVdZYjgweHczTV92Tlg4aFNTckFLNVZid0dLS1RROXBMOEJoRmRZZEhnREc0cTBHOUR3ZDRXN0RSQ0JkWWtUN181WlpUNXhxOEd4ZmFhV282TDlqUVF1Q1ItN2VEMERsSTlDS011M0RkWEJoOVQ?oc=5) | Clifford Chance |
-| 2026-12-24 | [Most Recommended Law Firms in America: Legal 500 Top 10](https://news.google.com/rss/articles/CBMieEFVX3lxTE1OdFFkM0s0YUhVNl9TaUJGdjZqRThZaFBUdnJSUHZWYl9KUGhFN2MxZXFrUWV4YmRqZEtTNUYwZEFmOUFnd2I0RzFjdmppdG03WWw3MjRyc1FrN3NuNXRxTW05Q1BmcHd2Y2tkTmxGSEplREk1Ulc2UQ?oc=5) | LawFuel.com |
+| 2026-12-24 | [Germany’s 12th GWB Amendment Enters into Force still in 2026: Key Take Away's for Businesses](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX19WdDBpX1VLYTB6c2xpbHVieEV5ZHFxbUFlSFRIa0tHWnY3VlBFSko4ejdGX0lFbnJWRnozUHc5MWROa1I2S2RoSEtESTBncXBzT19CS2h0SE5mV1NIaURVb0hWRXAzc1pjUVFEenBzcW1EVEFJQXJyRXVfS2U0WTViV3lzUzM0cGc2UGIyVnFTV0hhdWd3dmF4em5QZVdmVWVqam5Ed3hqdFhlNmswaEpULXNYRWI1MEJ5clhIZ0VqREs3NEtnR09JOTNvWWVlZ0wzVm4yUEpGTFVMM2I3NFhzYnc?oc=5) | Clifford Chance |
 | 2026-12-23 | [Clifford Chance advises IFM on Aqualia stake buy](https://news.google.com/rss/articles/CBMigAFBVV95cUxPclM4R2NYeFVNbXh0TVRRbkgxRXZOdXRZbjZZdGhlMVVESWdTMlgyRHptQzYxQ1pZRmhzSWRxWmd3TGExOG5lLWZteU9GVXdPVUhTeWUyaXFfVHlyYWhYMDR5ODIyRTRIM1k5VVJqc3VqNV9uNVJiSUgycGdCUlNVeg?oc=5) | Iberian Lawyer |
 | 2026-12-23 | [Clifford Chance advises Colesco Capital on its debut credit fund as the firm surpasses €1.5 billion in AUM](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbnJZQmlnNFRXeG5QUFl0Y2ZuZ1JOMERuSTZ4c0RxMlpFT3VwZ1JJN3lCSTVmSlV6STZfZlAzenYxNGtWVUhhMWllY2NGbFRYSkZkTEhfMDFvVVpnOENtcDJSTHloMmlSUlMzeG1LVmxOa2s4d1JqdzBOLTJtOXdqY3NiT1VSUWlRbllJdjhXNjgwYnJFc25nRVM0R3M4czB3N1MwSWY5ZVdiRlJpbGF6dEFIcWVNUVpQdXlveVJZRndZVC1lWm9iT1Z6SQ?oc=5) | Legal Desire |
-| 2026-12-23 | [Big Law’s biggest moves of 2026](https://news.google.com/rss/articles/CBMifkFVX3lxTE5OUGdZS3JzSTVfVExtY050VkVlV21qMXNJb1RnVGhYU2FURnRCa1F6RWM2dUkydlNzczJHVi10bmZpR1BrMHlObmNkQm1MZG1YaWxfOEVyTjFwbndjZWlCbGxDbkU1T29iVVNXdEY0OFRKazRHWW50UWpjT0Nldw?oc=5) | Financial News London |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

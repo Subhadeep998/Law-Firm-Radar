@@ -8,10 +8,11 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-29.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-30.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-30 | [FN’s biggest legal scoops in 2026](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWXJCeXFleDdybWJ1X3lEdzE0cU8zU1EtQ0FvQkc3Sm5rSWd2a0xtcTN6TloxZmJoWUdheHNsaHVkX1RyV2lUdmlWcG5NZDY5VG9lUHZFVDJBSXJZNm8xZHhNZzhwblltbHdSUEtSMEZhUDYxbUUtWk9pRVBlaVNMc1VlWjZMbjdjSnlyYVh1MA?oc=5) | Financial News London |
 | 2026-12-29 | [California SB 54 EPR Program Plan Approved](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMU02VnQ1b0d4c19yTUJIdnllV2FnZnppbmx0eVVUN1lnRnZLUFR2NXYwc2tOSWJTdWROOUx3SWNqZkc3aDY4Q193R3hKcTR4N3llVjNIa0hRdy03V1lxaEhKWjlWblIta2QtR3hzelU0WFV1RGhOdU95cThwT2RNaGRZbjM2Sm1iWnJScmNwbmV0eXVELW5fWFFydEVicnpOZFJDWEp6a3o5V2M?oc=5) | Ropes & Gray |
 | 2026-12-24 | [Philip J. Smith Obituary Dec 24, 2026](https://news.google.com/rss/articles/CBMibEFVX3lxTE4xM08tbFczUXNuU3lQbTZVM3B2MkZIZkN5MTJXckIxeW9yVkIzOFpnbzJfbm0zVlNVRHZZQmMwWFNmdktZZHZvYk51OWlVdWI3Ty1vdmJmamJVa2d5LV8yekRjTGtqZlJYbjR4LQ?oc=5) | O'Donnell Cremations, Funerals, Celebrations |
 | 2026-12-24 | [Charlesbank Hires David Hutchins From Ropes & Gray as GC](https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWwzbGxORThZb1VuMHMzdGpwVEk3Y1pTVWowRlNpNkpUQW9FdkEzbnRySWYxT1dLUGdlT012dWNmSGVPQWd2ZkRVenAwSjVrRnZ5MXNZRFdwbExqem9pRllfVHhOcDlaQnNRRXFkbVdUeEdmY0tKVzFIYldpNjF2dTEtZVFYS2s?oc=5) | JDJournal.com |
@@ -19,21 +20,19 @@
 | 2026-12-24 | [Catalina Ford Picks Cahill for January Move From Freshfields](https://news.google.com/rss/articles/CBMidEFVX3lxTE5LSXVrdDVDNVZXc1RyUUpRN21XYUZaOEdSYjQ5WkZOaUVIeENPLXBIUlBWUEo0VVZ6dGxBQnlRc1VGRFZMdmtmWUk1TmN4c3plajB3emdPNnJVQXRhUGJJd0I4VVlYNUNkZ19JYUUxRjF0REFr?oc=5) | JDJournal.com |
 | 2026-12-24 | [Bar Exam Scandal: Arkansas Delays Lawyer License Suspensions](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUlBwaUpINGZ0YUlMUUROZXQ0cFJZVFdfaTBobVpEVVpnbGNuMFJqdzVGYUxTRHhONXVjb3dWX2ZBakZOb2NqbUxRQUJ3bndlVUd3dUZhUUY1dDh5alNmaGhNNU5CRm5DUkJxZ3o5RDVXdjdVZU1IXzdWQjJrcjNEU3hEeG13aGFId1czMTNnWXc0RFZ2?oc=5) | JDJournal.com |
 | 2026-12-24 | [Sidley Adds 2 Weil Partners, Bringing Litigation Hires to 12](https://news.google.com/rss/articles/CBMiiAFBVV95cUxORThmSlF3Tmx0dlBUSFVGWXNGSHNCbERucXpMRHNiUzF6WjdiWmtRcmt0aUxPTkxLc3RKdHBHSE05OExQWmRNMThMYlIxcE5XWEFSYnFhZzlkOTJDTllWWXVCTzVqdldBOWhVeExsQTF2M001V1A1cmtmT3pKRzIzYkd1elhBNnNf?oc=5) | JDJournal.com |
-| 2026-12-23 | [Latham, Ropes & Gray advise on Trane Technologies’ $6.75bn BAC deal](https://news.google.com/rss/articles/CBMirAFBVV95cUxONDZJVXZLaUVKTXlSYlE4MXBvNk5RbF9LV1ZaajZjbjlSc3k2OXBpM2Q2bWRSMjhzMmxtblkzZ0doaW1iVDE5UDZYZHBYaVZDQmNZOGVuMEk4RUFWdVgwV0lpQWphNTM5anBEakxwYnU1ZGppaGxuM00yRDZNUkJWTDlBc2tneXNzTTBxZXBqV3A0LU9MSU0wR0VjT0hwT3kybXpTZ2FCZzZLd3Zp?oc=5) | The Global Legal Post |
 
 ## 📰 Latest news (last 7 days)
 
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-12-29 | [California SB 54 EPR Program Plan Approved](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMU02VnQ1b0d4c19yTUJIdnllV2FnZnppbmx0eVVUN1lnRnZLUFR2NXYwc2tOSWJTdWROOUx3SWNqZkc3aDY4Q193R3hKcTR4N3llVjNIa0hRdy03V1lxaEhKWjlWblIta2QtR3hzelU0WFV1RGhOdU95cThwT2RNaGRZbjM2Sm1iWnJScmNwbmV0eXVELW5fWFFydEVicnpOZFJDWEp6a3o5V2M?oc=5) | Ropes & Gray |
+| 2026-12-27 | [SEC Provides Additional Pay Ratio Interpretive Guidance](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWnl1Z3NYTzkwZzdVY0JUODZsQ1ZPUS1CcUlLZjJBMmFiaHVoYUd2Y2ZxdFNOOEZJQzhtUng2VU1qemhYaFE2bDJJcnVETVlUNzhkNWFwSmFJN0ZPejcyd1J2NUt5VHZ4c1JkaUxSUENhU1luY0RlU1NOU1JsTFVaTENlRUNxaElYNXp4MmFFbU1TVE5vSGJ3SjFLR1pwdTZIUi1vOWlqRE5qOVBGeHd5bTR2SUVaV2lPdnotalNfM3JoUjg?oc=5) | Legal 500 |
 | 2026-12-24 | [Coronavirus Status Of Courts & Executive Agencies](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOanZyY2lRa2htZ0M2YnJtcUNvZW1URFcxamt4a0xvcndBbHZwZ09Rbld2NzItSUlsd3hIZEY0THpZX05hZFh0Z19sbHY2bnVHaklUV2h4WWM5SUVJeU8tdVdPLWpxS29XQkIxNVFDS1B1VVptSXhod2NMSi1DMTI4VEpUcndkYk51eXZRTm5HMko2eFRJVWN5NWdJMFc0VFlIMVBjYk9ZRDJ3NzZuSm9VaWVqVHBxSWloTEJZSlNndHU?oc=5) | Legal 500 |
 | 2026-12-24 | [Inotiv court raises Ropes & Gray's final fees and expenses to $2.8 million; only Precisium's case is still open](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wSVVJYjRkMDd3WktVM3NNX3BlV2loR0xONV93WFJ5LWVRZTkwc29qZDE1ZFlvTVFFZWNjU0IxTDFRWmFmTlphTlZ2akJrS2lMalJUcFBSRC1XMFBpa25XZHFIOA?oc=5) | ElevenFlo |
 | 2026-12-24 | [Philip J. Smith Obituary Dec 24, 2026](https://news.google.com/rss/articles/CBMibEFVX3lxTE4xM08tbFczUXNuU3lQbTZVM3B2MkZIZkN5MTJXckIxeW9yVkIzOFpnbzJfbm0zVlNVRHZZQmMwWFNmdktZZHZvYk51OWlVdWI3Ty1vdmJmamJVa2d5LV8yekRjTGtqZlJYbjR4LQ?oc=5) | O'Donnell Cremations, Funerals, Celebrations |
 | 2026-12-24 | [Charlesbank Hires David Hutchins From Ropes & Gray as GC](https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWwzbGxORThZb1VuMHMzdGpwVEk3Y1pTVWowRlNpNkpUQW9FdkEzbnRySWYxT1dLUGdlT012dWNmSGVPQWd2ZkRVenAwSjVrRnZ5MXNZRFdwbExqem9pRllfVHhOcDlaQnNRRXFkbVdUeEdmY0tKVzFIYldpNjF2dTEtZVFYS2s?oc=5) | JDJournal.com |
-| 2026-12-23 | [Latham, Ropes & Gray advise on Trane Technologies’ $6.75bn BAC deal](https://news.google.com/rss/articles/CBMirAFBVV95cUxONDZJVXZLaUVKTXlSYlE4MXBvNk5RbF9LV1ZaajZjbjlSc3k2OXBpM2Q2bWRSMjhzMmxtblkzZ0doaW1iVDE5UDZYZHBYaVZDQmNZOGVuMEk4RUFWdVgwV0lpQWphNTM5anBEakxwYnU1ZGppaGxuM00yRDZNUkJWTDlBc2tneXNzTTBxZXBqV3A0LU9MSU0wR0VjT0hwT3kybXpTZ2FCZzZLd3Zp?oc=5) | The Global Legal Post |
 | 2026-12-23 | [Ropes & Gray, Greenberg Traurig Alums Up For Mass. Bench](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2ptWXZfa0ROOXh1ZnlmVy1hV3F1OE51Wkx6REtsci1oZVJ6U0ZKc1dkVTV2aFkzUV9Ob3JLdEZLVXpseUxaQmpqTExiRXFuRVZwZlp2V0stWXZVREZTSUotMmNFNXhWaWxjQXZmUUt0VDl3bDlhUmhQTnlqT2dDdHRyOEhiaHRmNWpRWU1nWDU4VDdJZURB0gFWQVVfeXFMT1RTTjd3S0VBb1hXbjFMTmFlaVRUck44LXJBdzA5TG1CTXdNWEFKWHhZMUwwUTZQSExtQVF2c0c3d1NXcTRmbGxzeUV6MzJwSHpvaHhtNHc?oc=5) | Law360 |
 | 2026-12-23 | [Alessandro Capogrosso on Reporting Requirements](https://news.google.com/rss/articles/CBMigwFBVV95cUxNeDBCUHJwQkR5ek51Zi1pSWNNc096c0FtMjgzOXJFaURBYmxTR0Y5cF9idnNsNm9veU5fWTJYQnVtMHY2ckxGYkJqMjFwb0RSY1MzRlJ4M3NUbWFvSVVIclZ4bjJtNlVLSUpQbFJvZkxfZ3lzaUNvMVlHUkNVTWdiOTFiYw?oc=5) | JD Supra |
-| 2026-12-22 | [FTC's Merger Remedies Study (Video)](https://news.google.com/rss/articles/CBMisAFBVV95cUxOeThWVmE1Uy01dzZ1RnN5TjBycnVGaWJ5WWRoN1hRcUF1Qy1FSENnNkcyWklEWjNzOG9WamlqMy1zNmx4T0trWnBCbGZZenhfaFlvYUtJMnEwU2d4elVnSThDNjNOS3RYVExSaUQtTHh3Wml6M0J6OWtuRWlNYUhtX2hLVEF3enF0cllRU1JqaVhwcXJ0aUUwZ2lkMWcybDFxWmczTTZ6cEVoQTVmNW5kWQ?oc=5) | Legal 500 |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

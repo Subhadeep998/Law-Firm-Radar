@@ -8,12 +8,12 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-29.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-30.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-29 | [Top Lateral Moves of 2026 in a Year of Unprecedented Migration](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaV9Fam53T0U0OTVFSzRJZVpFbEw2YWc0b1R5U2dJR0lZejg0T0tzM2VybnJiaENwYnJIYjFSZTF5YWNXNEtpTWxsWm5zNE1KTG5KUU1zd1RMQnR6bUZJQmFvU1ZCbUdVWVc3bmhmUnp2QldWUTJiSmo4ei16YXNmekQ1azdtZEl3THFVRjUxdTd0a1BaUmIxdDkwTXFKbUxPWmlqSHNlU2ZqQ2RHS2p3VGNPV04?oc=5) | Bloomberg Law News |
 | 2026-12-28 | [Sullivan & Cromwell Salary 2026: Associate Pay, $155,000 Bonuses and $7.57m Partner Profits](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RY2VUWTlmTDVhQUp3ODEya3JJMlcxbzBRVTBqWWdDNkxuR0RFZm5nRDRyRjRvMlVWMlNWVF9oMjkycUM3dS0tS3JLc0R5dE5PNnZJSGcxMTdCNmJaMGc?oc=5) | Legal Desire |
-| 2026-12-27 | [Weil partners vote to formally wind down Wall Street firm as Sidley in talks to mop up 200 staff](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEdqSWRZS0ZqTlNCMC1WTWljblA4djl4ajhyVkFqckpvUHFLcWhiamdrN3VTS1E0ZGNzcWVmRmJDVXg1YS02U2xJUFZBYjVWU2ZXUHJxN2l2NzZ6S2p3NzFoUU45YjhwVjFySUZUMVFWQXFfd2x5aWtPNHFzbm5vUXE1SF9ncjdIbGc1VnhmRFMtb2FuRXNlZERWbGU1MGVBVC1JWFoxS181dnc?oc=5) | The Law Society Gazette |
 | 2026-12-24 | [Germany Changes Merger Filing Thresholds](https://news.google.com/rss/articles/CBMimAFBVV95cUxPU09rcnpOdEpsTElHVUJTQ1JIaEdqYmRtNnVQLUpwUkZwUXZiZ2ZDR3NKWi10TTd4Y1JZSllFbi1HSkpnOTlGT0t2MjVCUlRnVXBma3FGUlYtdDJkYXFuT0Q1ZmMzOWZhU3RVZ2Yta2xCVU5MTGtDTEhuelh3Tk91ZlM3NTVRYVhqV0cyc2VTSVhUNHpZbFRUaQ?oc=5) | Sullivan & Cromwell LLP |
 | 2026-12-23 | [Kirkland & Ellis Salary 2026: Associate Pay, Bonuses, London NQ and Partner Profits](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ta0FmS0MyUmxUX0Z3WWthMk82SnpRbkpURU5lQ3FJeGc3MGJCZGo5STQ0eW9iTTFfN3RLamcxTFd3VllaTlRpYktYeTFZWk1fdGg2ckJhLWpZUQ?oc=5) | Legal Desire |
 | 2026-12-22 | [Latham & Watkins Salary 2026: Associate Pay, Bonuses, London NQ and Partner Profits](https://news.google.com/rss/articles/CBMiWkFVX3lxTE40dC1ZbzZ0Z2xFN2tYbzRUMmZGTk9UTU0yblU4QVpyT3RXY0xmUFV0dUpsNVFDaW8tc2k3STNyRFZOcml3SnZ3Q2JtMnBFdXlZc2ZySmpyRGpVQQ?oc=5) | Legal Desire |
@@ -25,15 +25,13 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-29 | [Top Lateral Moves of 2026 in a Year of Unprecedented Migration](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaV9Fam53T0U0OTVFSzRJZVpFbEw2YWc0b1R5U2dJR0lZejg0T0tzM2VybnJiaENwYnJIYjFSZTF5YWNXNEtpTWxsWm5zNE1KTG5KUU1zd1RMQnR6bUZJQmFvU1ZCbUdVWVc3bmhmUnp2QldWUTJiSmo4ei16YXNmekQ1azdtZEl3THFVRjUxdTd0a1BaUmIxdDkwTXFKbUxPWmlqSHNlU2ZqQ2RHS2p3VGNPV04?oc=5) | Bloomberg Law News |
+| 2026-12-29 | [Weil partners vote to formally wind down Wall Street firm as Sidley in talks to mop up 200 staff](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEdqSWRZS0ZqTlNCMC1WTWljblA4djl4ajhyVkFqckpvUHFLcWhiamdrN3VTS1E0ZGNzcWVmRmJDVXg1YS02U2xJUFZBYjVWU2ZXUHJxN2l2NzZ6S2p3NzFoUU45YjhwVjFySUZUMVFWQXFfd2x5aWtPNHFzbm5vUXE1SF9ncjdIbGc1VnhmRFMtb2FuRXNlZERWbGU1MGVBVC1JWFoxS181dnc?oc=5) | The Law Society Gazette |
 | 2026-12-29 | [Copyright infringement email scam copies 7 law firms: could yours be next?](https://news.google.com/rss/articles/CBMifEFVX3lxTE5tVVc1a05yWFIzdW5HdndMRExGS3p3ZE1iRW5CRkxZZE0yMFZfZHNkZXRtRkNWZkx0MG1wWDg3cW5LZW5IZ1ljSkt0cW5TaFBVa3d0Vy1WSXhEUGR4STktU0NUbVNTcGxfYmdGQWFaZl9EOEd2ekhqMEItWWc?oc=5) | Solicitor News |
 | 2026-12-28 | [Sullivan & Cromwell Salary 2026: Associate Pay, $155,000 Bonuses and $7.57m Partner Profits](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RY2VUWTlmTDVhQUp3ODEya3JJMlcxbzBRVTBqWWdDNkxuR0RFZm5nRDRyRjRvMlVWMlNWVF9oMjkycUM3dS0tS3JLc0R5dE5PNnZJSGcxMTdCNmJaMGc?oc=5) | Legal Desire |
 | 2026-12-27 | [White & Case Salary: $235,000 to $455,000 From 2027, Plus 2026 Bonuses](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hMnczT3NwZElGYzZWTnRNb00ydE9MM2I3WmRqTXhra1JvUlJsUHJlbTJXd2VnTVZSc1d3ZTk0eUZjMmVjQ2dDR3UzNU5USF9PVFE1Yg?oc=5) | Legal Desire |
-| 2026-12-27 | [Weil partners vote to formally wind down Wall Street firm as Sidley in talks to mop up 200 staff](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEdqSWRZS0ZqTlNCMC1WTWljblA4djl4ajhyVkFqckpvUHFLcWhiamdrN3VTS1E0ZGNzcWVmRmJDVXg1YS02U2xJUFZBYjVWU2ZXUHJxN2l2NzZ6S2p3NzFoUU45YjhwVjFySUZUMVFWQXFfd2x5aWtPNHFzbm5vUXE1SF9ncjdIbGc1VnhmRFMtb2FuRXNlZERWbGU1MGVBVC1JWFoxS181dnc?oc=5) | The Law Society Gazette |
-| 2026-12-25 | [Uzbekistan to transfer 10 state-owned companies annually to Franklin Templeton](https://news.google.com/rss/articles/CBMiX0FVX3lxTE91TENTZTc3ZmJRNXNJbVF3eWJsLWVmeXdlVFhHbFRteDFGbVpFdmtVRU95d1ZwSEE1WVRrMHRwSjFDaWVObGVtajJaRXo5eGxwM2VManVUZGItOXFLcnZV?oc=5) | Trend News Agency |
 | 2026-12-25 | [We will expand our economy to $460bn – President](https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2NiaWVlNWs0VktJaTFnQVJZQ3ZlRk5JSDJxZk53aDh3Y1c3NnJPbTd6aWtRVXhkMldKbWdrbjBOdW9kYTQzZlRnWWt2RkU1QkpmeXFra0FUQUFLWDcwbkFrLWVSUXJONFNadkJUQzVfMW9WVjRHaGhoeDlQUkVOLXhsajl4X3NPSm5LR2pjR1ExQWd1YzN3?oc=5) | Qalampir.uz |
 | 2026-12-24 | [Germany Changes Merger Filing Thresholds](https://news.google.com/rss/articles/CBMimAFBVV95cUxPU09rcnpOdEpsTElHVUJTQ1JIaEdqYmRtNnVQLUpwUkZwUXZiZ2ZDR3NKWi10TTd4Y1JZSllFbi1HSkpnOTlGT0t2MjVCUlRnVXBma3FGUlYtdDJkYXFuT0Q1ZmMzOWZhU3RVZ2Yta2xCVU5MTGtDTEhuelh3Tk91ZlM3NTVRYVhqV0cyc2VTSVhUNHpZbFRUaQ?oc=5) | Sullivan & Cromwell LLP |
-| 2026-12-24 | [SafeSpace Global Corporation (SSGC) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GOUVQQi12Y3B5SHRIS3hUUFNTVkw5V3JNX1VBM25vTF8wV0JCVFJyUUlTcjhkaUx4cXZod3NfYlV6RGswRUlUWHNUUXpGd2FiZ2c?oc=5) | Yahoo! Finance Canada |
-| 2026-12-23 | [Kirkland & Ellis Salary 2026: Associate Pay, Bonuses, London NQ and Partner Profits](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ta0FmS0MyUmxUX0Z3WWthMk82SnpRbkpURU5lQ3FJeGc3MGJCZGo5STQ0eW9iTTFfN3RLamcxTFd3VllaTlRpYktYeTFZWk1fdGg2ckJhLWpZUQ?oc=5) | Legal Desire |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
