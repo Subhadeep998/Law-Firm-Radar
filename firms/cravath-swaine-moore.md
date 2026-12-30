@@ -12,6 +12,7 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-30 | [Paul Weiss Salary 2027: $235,000 to $455,000, $155,000 Bonuses and London NQ Pay](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HVFRad21meHRXV2Y0WUtvTWRzSVdrSjlpNHZ6amlHdzFCazRpQ21kQ0dfNFVkR2pKMF9MNWlBckNNaDdvZUJkWkxlc1ZVVzRzV1hZWQ?oc=5) | Legal Desire |
 | 2026-12-29 | [Top Lateral Moves of 2026 in a Year of Unprecedented Migration](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaV9Fam53T0U0OTVFSzRJZVpFbEw2YWc0b1R5U2dJR0lZejg0T0tzM2VybnJiaENwYnJIYjFSZTF5YWNXNEtpTWxsWm5zNE1KTG5KUU1zd1RMQnR6bUZJQmFvU1ZCbUdVWVc3bmhmUnp2QldWUTJiSmo4ei16YXNmekQ1azdtZEl3THFVRjUxdTd0a1BaUmIxdDkwTXFKbUxPWmlqSHNlU2ZqQ2RHS2p3VGNPV04?oc=5) | Bloomberg Law News |
 | 2026-12-28 | [Sullivan & Cromwell Salary 2026: Associate Pay, $155,000 Bonuses and $7.57m Partner Profits](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RY2VUWTlmTDVhQUp3ODEya3JJMlcxbzBRVTBqWWdDNkxuR0RFZm5nRDRyRjRvMlVWMlNWVF9oMjkycUM3dS0tS3JLc0R5dE5PNnZJSGcxMTdCNmJaMGc?oc=5) | Legal Desire |
 | 2026-12-28 | [Milbank Salary 2026: $235,000 to $455,000 Scale, Bonuses and Partner Pay](https://news.google.com/rss/articles/CBMiUEFVX3lxTE96QU9JTmI2cjRhYlBlTUthdkdGcXVnU1J3NTlta3B3bHQtRlFTN1B0NGxuRDdrTG1oOVE4UDNEZGNjdklVRHNkejY3cDdjOFRS?oc=5) | Legal Desire |
@@ -19,12 +20,12 @@
 | 2026-12-20 | [Skadden Salary 2026: Associate Pay, Bonuses and $7.01m Partner Profits](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aaEtycm1ycFBzaE42eFJ4SnFVeEdvUl9DOWc3WDgzVjJ5UmtaSkpvY2xqWHJaYzIzOHdhRUZIZFFYOXU2dUlJUFFXZmVRTWVC?oc=5) | Legal Desire |
 | 2026-12-19 | [Wachtell Lipton Salary 2026: Associate Pay, Bonuses and $12.15m Partner Profits](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KZXhaZGJzZWs2YVFJNElxWEhISGJHRHM3bVRPbjRSeFZfckc4YXVHb2k5Zk9YUnVVU0c2MUpuMVc3XzFmMEtlZlBYS2xjaFJabzRFWVJid2ZRS1E?oc=5) | Legal Desire |
 | 2026-12-17 | [David Boies Net Worth](https://news.google.com/rss/articles/CBMijAFBVV95cUxNcGxtTVE3MWdReU5fRzA4NWN3Mml0WG5UUlByQWhvYktKREU5VlppWlBvZ19RYkV5TGhaWmpjTXU5X05hcTg1VTFwQ1R3Um9GX0tXTDFmWkpjbTNrZzRpQjZNUjBOdF90S0E5ZDk4WEJRQWxYNHM4VnJKRXdHTk5pM2JmZUhnbUVpdmpadg?oc=5) | Celebrity Net Worth |
-| 2026-12-14 | [Goldman Sachs Set for Record $133.8M M&A Fee in Sanofi Deal](https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ0tuTE9ZS3N2cjROYWZ2ZWZFNmJGcWtmcFVqblI1MTUzYndxdVJKRkJvLWtvOUttS0toejJmSVFFVGFjWXVLZkRGYy1ISVRkOWVvNmtmRjNMNm1CVm9VdldNMVBHMjgycVphbV9oLW9ramNLZzNZRHFXM3J0SHJSWVRLeXRraThvS05uZXJVbExWTGk4NllDbWZSeldSVGpmZjNmUGRnanhRUEtlLTJGdFc3NE1IS0lqX2djMHUxTzk1R2RWNXdfbUF3UmI?oc=5) | Eurasia Business News |
 
 ## 📰 Latest news (last 7 days)
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-30 | [Paul Weiss Salary 2027: $235,000 to $455,000, $155,000 Bonuses and London NQ Pay](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HVFRad21meHRXV2Y0WUtvTWRzSVdrSjlpNHZ6amlHdzFCazRpQ21kQ0dfNFVkR2pKMF9MNWlBckNNaDdvZUJkWkxlc1ZVVzRzV1hZWQ?oc=5) | Legal Desire |
 | 2026-12-29 | [Top Lateral Moves of 2026 in a Year of Unprecedented Migration](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRzhQa05hWkFZWll1dVNQVThmb2h3RU52NThMTzBxc1FwOHYwd0xiNmlwdG5LN1lDNXRnUE50a0VtZkpFc3J3QUQ4bDFaak1ZT2NHUkdEQzdBU2FKemwyVTF2dzNsbWItQllLcUI0S0tXTGpkM1hsTWFlbDBrN0VMQlJkc1dBZk1zeE9ZNnF4QkluWjZPRFB6WU5vMmJrblNxWExTZzNOSWs0T1ZF?oc=5) | Bloomberg Law News |
 | 2026-12-28 | [Sullivan & Cromwell Salary 2026: Associate Pay, $155,000 Bonuses and $7.57m Partner Profits](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RY2VUWTlmTDVhQUp3ODEya3JJMlcxbzBRVTBqWWdDNkxuR0RFZm5nRDRyRjRvMlVWMlNWVF9oMjkycUM3dS0tS3JLc0R5dE5PNnZJSGcxMTdCNmJaMGc?oc=5) | Legal Desire |
 | 2026-12-28 | [Milbank Salary 2026: $235,000 to $455,000 Scale, Bonuses and Partner Pay](https://news.google.com/rss/articles/CBMiUEFVX3lxTE96QU9JTmI2cjRhYlBlTUthdkdGcXVnU1J3NTlta3B3bHQtRlFTN1B0NGxuRDdrTG1oOVE4UDNEZGNjdklVRHNkejY3cDdjOFRS?oc=5) | Legal Desire |

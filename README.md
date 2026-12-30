@@ -30,14 +30,14 @@
 |:--|:--|:--|
 | 2026-12-30 | [**Kirkland & Ellis**](firms/kirkland-ellis.md) | [FN’s biggest legal scoops in 2026](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWXJCeXFleDdybWJ1X3lEdzE0cU8zU1EtQ0FvQkc3Sm5rSWd2a0xtcTN6TloxZmJoWUdheHNsaHVkX1RyV2lUdmlWcG5NZDY5VG9lUHZFVDJBSXJZNm8xZHhNZzhwblltbHdSUEtSMEZhUDYxbUUtWk9pRVBlaVNMc1VlWjZMbjdjSnlyYVh1MA?oc=5) |
 | 2026-12-30 | [**Latham & Watkins**](firms/latham-watkins.md) | [FN’s biggest legal scoops in 2026](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWXJCeXFleDdybWJ1X3lEdzE0cU8zU1EtQ0FvQkc3Sm5rSWd2a0xtcTN6TloxZmJoWUdheHNsaHVkX1RyV2lUdmlWcG5NZDY5VG9lUHZFVDJBSXJZNm8xZHhNZzhwblltbHdSUEtSMEZhUDYxbUUtWk9pRVBlaVNMc1VlWjZMbjdjSnlyYVh1MA?oc=5) |
+| 2026-12-30 | [**Cravath, Swaine & Moore**](firms/cravath-swaine-moore.md) | [Paul Weiss Salary 2027: $235,000 to $455,000, $155,000 Bonuses and London NQ Pay](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HVFRad21meHRXV2Y0WUtvTWRzSVdrSjlpNHZ6amlHdzFCazRpQ21kQ0dfNFVkR2pKMF9MNWlBckNNaDdvZUJkWkxlc1ZVVzRzV1hZWQ?oc=5) |
+| 2026-12-30 | [**White & Case**](firms/white-case.md) | [ROAR brings neuroscience design, spatial rhythm and chicago heritage to law office](https://news.google.com/rss/articles/CBMijwFBVV95cUxPbVIydjJQb1YtWmROYWM4ZjRqMVh3ZVRONG1CX1ZqeG9TdmVQM0I1OWZzRURZck5iM0pkNlNlcXNPVWdheU9ONVJoU3NTcDFYczgwZUVIU0c3VmUzWW9zM1JPaU0xS3JSOVJMVFBreWQxTktiNjl1LUppOXplUWhWNHB5SlBhcUVKcDZqVS1Paw?oc=5) |
+| 2026-12-30 | [**Ropes & Gray**](firms/ropes-gray.md) | [Global Salon: Securitization Finds New Frontiers](https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDlFZDRBekFVNzUxUXVreUx0OGZ6TVdxbFhqX2hjUjVpaEgtanBBRlJDZDJES1FPWmZISUtDUkJqekFZcU42clZ0ekY0MExKZ0JRbW5kajl5bXRZeFRpTllhcVEtdGhfS2g0Z1RvNmR5OURrMTZ4WFRVeUl4MkNlVHMyZUtvcWZ0a2QwWEJsS09TaWZoWVFWZ3c5LTNORjhfamc?oc=5) |
+| 2026-12-30 | [**Clifford Chance**](firms/clifford-chance.md) | [FN’s biggest legal scoops in 2026](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWXJCeXFleDdybWJ1X3lEdzE0cU8zU1EtQ0FvQkc3Sm5rSWd2a0xtcTN6TloxZmJoWUdheHNsaHVkX1RyV2lUdmlWcG5NZDY5VG9lUHZFVDJBSXJZNm8xZHhNZzhwblltbHdSUEtSMEZhUDYxbUUtWk9pRVBlaVNMc1VlWjZMbjdjSnlyYVh1MA?oc=5) |
+| 2026-12-30 | [**Freshfields**](firms/freshfields.md) | [The PMAC Arbitration Rules: A New Chapter in European and International Patent Dispute Resolution](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYUliMDJnMG1IZ3FRYUQzNXNidnNDc3hkNkZXeVRvOFExN0NRTkF3aEw5LS1QanRCWlhQU19GY0NSNlI3WmZzdkZLMk5jbXdTdjZ4aXUtTmtPbTlxcUE2eGxKSEVIb0ZqV2g4RVVsX0NuQ3d5TXM1MjRxdXpDZXlWZXZuOFIyZmhkUHJDRThuSFk2dXV1VXZ0emExd19mTlhVNHIwSDV6bkxaWkRYS0dpd0xZYlNIRkZ4cmo3VmpwVTNXOUFDSl9ZS1VYeWZYWjFFVHJLSy1DYzBnUkY4N2FuY1dDdkZ6UQ?oc=5) |
+| 2026-12-30 | [**Ashurst**](firms/ashurst.md) | [Beurs van Berlage in Amsterdam, Netherlands](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOXhENVhRRFpOeGgzRmY1d3pJdm5CMUdjNm5JNmZoLVV4VU1fMzJfSVhfR0s0VWdPSVB4YUdldWJ2RzBuamtHTExQT2VMSWZBVUxpNXRHTkUtZzJCVnA1R3puWFFSUUJwNUVlc2xVaVUyQWpERW92LTZSRFAwTzJSdGp2aw?oc=5) |
 | 2026-12-30 | [**Simmons & Simmons**](firms/simmons-simmons.md) | [FN’s biggest legal scoops in 2026](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWXJCeXFleDdybWJ1X3lEdzE0cU8zU1EtQ0FvQkc3Sm5rSWd2a0xtcTN6TloxZmJoWUdheHNsaHVkX1RyV2lUdmlWcG5NZDY5VG9lUHZFVDJBSXJZNm8xZHhNZzhwblltbHdSUEtSMEZhUDYxbUUtWk9pRVBlaVNMc1VlWjZMbjdjSnlyYVh1MA?oc=5) |
-| 2026-12-29 | [**Skadden**](firms/skadden.md) | [Four Northeastern Law Students Awarded Prestigious Skadden Fellowship](https://news.google.com/rss/articles/CBMioAFBVV95cUxNSkdRdzQ4enZGOVVNVmRpTlR5aUZNakpVUDdxT0hrV29HQ2RCczYxSTQ0ZUFfVmlISE9MdWc1NzZtTkdJN082Q2UtZVcwZDZZaF9rNWl4VVZZbjQ3STBGV0VtVXI3WVAySTVoT01yQlZjbE4tTktCYlg3X29fQUN4aldnOGNuWVhnbk0zQ3pkemJ2M3BXMkN4VVhCUmxWMndI?oc=5) |
-| 2026-12-29 | [**Cravath, Swaine & Moore**](firms/cravath-swaine-moore.md) | [Top Lateral Moves of 2026 in a Year of Unprecedented Migration](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRzhQa05hWkFZWll1dVNQVThmb2h3RU52NThMTzBxc1FwOHYwd0xiNmlwdG5LN1lDNXRnUE50a0VtZkpFc3J3QUQ4bDFaak1ZT2NHUkdEQzdBU2FKemwyVTF2dzNsbWItQllLcUI0S0tXTGpkM1hsTWFlbDBrN0VMQlJkc1dBZk1zeE9ZNnF4QkluWjZPRFB6WU5vMmJrblNxWExTZzNOSWs0T1ZF?oc=5) |
-| 2026-12-29 | [**Sullivan & Cromwell**](firms/sullivan-cromwell.md) | [Top Lateral Moves of 2026 in a Year of Unprecedented Migration](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaV9Fam53T0U0OTVFSzRJZVpFbEw2YWc0b1R5U2dJR0lZejg0T0tzM2VybnJiaENwYnJIYjFSZTF5YWNXNEtpTWxsWm5zNE1KTG5KUU1zd1RMQnR6bUZJQmFvU1ZCbUdVWVc3bmhmUnp2QldWUTJiSmo4ei16YXNmekQ1azdtZEl3THFVRjUxdTd0a1BaUmIxdDkwTXFKbUxPWmlqSHNlU2ZqQ2RHS2p3VGNPV04?oc=5) |
-| 2026-12-29 | [**Gibson, Dunn & Crutcher**](firms/gibson-dunn-crutcher.md) | [Top Lateral Moves of 2026 in a Year of Unprecedented Migration](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaV9Fam53T0U0OTVFSzRJZVpFbEw2YWc0b1R5U2dJR0lZejg0T0tzM2VybnJiaENwYnJIYjFSZTF5YWNXNEtpTWxsWm5zNE1KTG5KUU1zd1RMQnR6bUZJQmFvU1ZCbUdVWVc3bmhmUnp2QldWUTJiSmo4ei16YXNmekQ1azdtZEl3THFVRjUxdTd0a1BaUmIxdDkwTXFKbUxPWmlqSHNlU2ZqQ2RHS2p3VGNPV04?oc=5) |
-| 2026-12-29 | [**Sidley Austin**](firms/sidley-austin.md) | [Sidley Sees 'Secret Sauce' Qualities in Weil Laterals](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdFQtakt4S3ZqZFZrSWMyckNHaGFBWFZkUjhsT0FsT0hGb3ZMaVY1X1V4ZmRRcVZYd05uUWVhc3lTc01sQ3hBZ2paMDh3Mmk5aXZvR3Z3TFFuRFZjT2EtUzBIZzRVMDE2akJYdGhId0pFQ0JFUExBVWd1NF9CNkZjLWlBb28yeUdSaUljRUw1UmhhSERZM0ZrbHV6cWxwWnM?oc=5) |
-| 2026-12-29 | [**White & Case**](firms/white-case.md) | [White & Case advises WhiteFiber on US$300 million term loan credit facility for North Carolina data center](https://news.google.com/rss/articles/CBMivAFBVV95cUxOLWcwSm1PQWlNOXp2amJiMmZxWFQtSnBoanNVZUxFY3hDdU9FWHhCZ1MwbGZsaWxuN3NxaEMxck40ZWFYTnJGTTZWc3I3SlZodkRGZzFXYVlROWplT1VONnpqM29GR0Q1ZGhwRlNNUTROMjc0eUhHaElEUzVqT2Q2ZURNQjBqemNBZ21HN3hJYzkzeS1kejBaUHZydklpbkczR1ZBaHJjQnpvS3BPTUtxaHBfNklHSEd1SmFvMg?oc=5) |
-| 2026-12-29 | [**Ropes & Gray**](firms/ropes-gray.md) | [California SB 54 EPR Program Plan Approved](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMU02VnQ1b0d4c19yTUJIdnllV2FnZnppbmx0eVVUN1lnRnZLUFR2NXYwc2tOSWJTdWROOUx3SWNqZkc3aDY4Q193R3hKcTR4N3llVjNIa0hRdy03V1lxaEhKWjlWblIta2QtR3hzelU0WFV1RGhOdU95cThwT2RNaGRZbjM2Sm1iWnJScmNwbmV0eXVELW5fWFFydEVicnpOZFJDWEp6a3o5V2M?oc=5) |
+| 2026-12-30 | [**Cyril Amarchand Mangaldas**](firms/cyril-amarchand-mangaldas.md) | [Shardul Amarchand Mangaldas Advises Steadview Capital on Atomberg IPO \| SCC Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxPc196UGtPTTBoU0x1eGF4dHpBM2JpUWNDRGtrUy14aGRaam5uQ3lwTW9DQ3FVQUo1cEtJV0hfeVA2OFlPODdCUDM0elZkV1liQkFybUNOTU5UNDJqUmlWRUR5QmlWTi1VTThjbmhlMkJVRXo4RTV4eG4zZndHNUNnLUdHa1A3cjZHdm9fWFRHbzA3TEpxUG5QSVc2NUs1MGdHLU1TRmNuRDN5UlZzZXJEQ0JHR08?oc=5) |
 
 <p align="right"><a href="NEWS.md"><b>Full daily digest →</b></a></p>
 
@@ -63,28 +63,28 @@
 | [**Kirkland & Ellis**](https://www.kirkland.com) | Corporate, private equity | [Open →](firms/kirkland-ellis.md) | 10 |
 | [**Latham & Watkins**](https://www.lw.com) | Corporate, litigation | [Open →](firms/latham-watkins.md) | 10 |
 | [**Skadden**](https://www.skadden.com) | M&A, securities | [Open →](firms/skadden.md) | 10 |
-| [**Cravath, Swaine & Moore**](https://www.cravath.com) | Corporate law, litigation | [Open →](firms/cravath-swaine-moore.md) | 8 |
+| [**Cravath, Swaine & Moore**](https://www.cravath.com) | Corporate law, litigation | [Open →](firms/cravath-swaine-moore.md) | 9 |
 | [**Sullivan & Cromwell**](https://www.sullcrom.com) | Corporate, financial regulation | [Open →](firms/sullivan-cromwell.md) | 7 |
-| [**Gibson, Dunn & Crutcher**](https://www.gibsondunn.com) | Litigation, corporate law | [Open →](firms/gibson-dunn-crutcher.md) | 10 |
+| [**Gibson, Dunn & Crutcher**](https://www.gibsondunn.com) | Litigation, corporate law | [Open →](firms/gibson-dunn-crutcher.md) | 9 |
 | [**Sidley Austin**](https://www.sidley.com) | Healthcare, regulatory, corporate | [Open →](firms/sidley-austin.md) | 10 |
 | [**White & Case**](https://www.whitecase.com) | International transactions | [Open →](firms/white-case.md) | 10 |
 | [**Ropes & Gray**](https://www.ropesgray.com) | Life sciences, private equity | [Open →](firms/ropes-gray.md) | 8 |
-| [**Cooley**](https://www.cooley.com) | Technology, venture capital | [Open →](firms/cooley.md) | 10 |
+| [**Cooley**](https://www.cooley.com) | Technology, venture capital | [Open →](firms/cooley.md) | 9 |
 
 ### 🇬🇧 UK · Law Firms
 
 | Firm | Focus | Profile | Headlines this week |
 |:--|:--|:--|--:|
-| [**Clifford Chance**](https://www.cliffordchance.com) | Global corporate law | [Open →](firms/clifford-chance.md) | 9 |
-| [**Linklaters**](https://www.linklaters.com) | Banking, corporate law | [Open →](firms/linklaters.md) | 8 |
-| [**Freshfields**](https://www.freshfields.com) | M&A, disputes | [Open →](firms/freshfields.md) | 9 |
+| [**Clifford Chance**](https://www.cliffordchance.com) | Global corporate law | [Open →](firms/clifford-chance.md) | 10 |
+| [**Linklaters**](https://www.linklaters.com) | Banking, corporate law | [Open →](firms/linklaters.md) | 5 |
+| [**Freshfields**](https://www.freshfields.com) | M&A, disputes | [Open →](firms/freshfields.md) | 8 |
 | [**A&O Shearman**](https://www.aoshearman.com) | Finance, corporate law | [Open →](firms/a-o-shearman.md) | 10 |
-| [**Slaughter and May**](https://www.slaughterandmay.com) | Corporate, competition law | [Open →](firms/slaughter-and-may.md) | 9 |
+| [**Slaughter and May**](https://www.slaughterandmay.com) | Corporate, competition law | [Open →](firms/slaughter-and-may.md) | 10 |
 | [**Ashurst**](https://www.ashurst.com) | Corporate, infrastructure | [Open →](firms/ashurst.md) | 10 |
 | [**CMS**](https://cms.law) | Commercial, technology law | [Open →](firms/cms.md) | — |
 | [**Simmons & Simmons**](https://www.simmons-simmons.com) | Life sciences, financial services | [Open →](firms/simmons-simmons.md) | 10 |
 | [**Bird & Bird**](https://www.twobirds.com) | IP, technology law | [Open →](firms/bird-bird.md) | 7 |
-| [**Pinsent Masons**](https://www.pinsentmasons.com) | Technology, infrastructure law | [Open →](firms/pinsent-masons.md) | 6 |
+| [**Pinsent Masons**](https://www.pinsentmasons.com) | Technology, infrastructure law | [Open →](firms/pinsent-masons.md) | 4 |
 
 ### 🇮🇳 India · Law Firms
 
@@ -92,14 +92,14 @@
 |:--|:--|:--|--:|
 | [**Cyril Amarchand Mangaldas**](https://www.cyrilshroff.com) | Corporate, regulatory law | [Open →](firms/cyril-amarchand-mangaldas.md) | 10 |
 | [**Shardul Amarchand Mangaldas & Co.**](https://www.amsshardul.com) | Corporate, disputes | [Open →](firms/shardul-amarchand-mangaldas-co.md) | 10 |
-| [**AZB & Partners**](https://www.azbpartners.com) | M&A, competition, regulatory | [Open →](firms/azb-partners.md) | 10 |
+| [**AZB & Partners**](https://www.azbpartners.com) | M&A, competition, regulatory | [Open →](firms/azb-partners.md) | 9 |
 | [**Khaitan & Co**](https://www.khaitanco.com) | Corporate, commercial law | [Open →](firms/khaitan-co.md) | 10 |
-| [**Trilegal**](https://trilegal.com) | Corporate, technology law | [Open →](firms/trilegal.md) | 7 |
+| [**Trilegal**](https://trilegal.com) | Corporate, technology law | [Open →](firms/trilegal.md) | 4 |
 | [**JSA Advocates & Solicitors**](https://www.jsalaw.com) | Corporate, regulatory law | [Open →](firms/jsa-advocates-solicitors.md) | — |
 | [**Luthra and Luthra Law Offices India**](https://www.luthra.com) | Corporate, dispute resolution | [Open →](firms/luthra-and-luthra-law-offices-india.md) | 6 |
 | [**IndusLaw**](https://induslaw.com) | Corporate, venture capital | [Open →](firms/induslaw.md) | 5 |
 | [**Anand and Anand**](https://www.anandandanand.com) | Intellectual property law | [Open →](firms/anand-and-anand.md) | 10 |
-| [**S&R Associates**](https://www.snrlaw.in) | M&A, capital markets | [Open →](firms/s-r-associates.md) | 10 |
+| [**S&R Associates**](https://www.snrlaw.in) | M&A, capital markets | [Open →](firms/s-r-associates.md) | 9 |
 
 ---
 
