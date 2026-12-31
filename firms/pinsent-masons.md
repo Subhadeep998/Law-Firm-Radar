@@ -30,7 +30,6 @@
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-12-29 | [Pinsent Masons advises Shore Capital on BK Holding Group plc’s IPO](https://news.google.com/rss/articles/CBMiugFBVV95cUxQS3hweVp3eVJBXzVtWWU4ZEdMREJRamFWT3BVX3NwY0Y2MWRhYVB3LVBFOGExTmdGd1dmSFFhOUxocFVYMFJTR3dmSWFzQmFUUWl6YnhCSHJiQzRwMmJwQkZlYTN0c0pGYS03cGwyR2ZvSkN3eS01RTd1VHFHY1FtbGJXenY2QzlXNmEtVjdWa1VwclFKbEUxLTVreHdHMGV0TUxUcXR3WHNOSTFtUUVPbUQxbUNuMjlzZGc?oc=5) | Pinsent Masons |
-| 2026-12-24 | [Mills & Reeve Expands Leeds Team With Nine New Hires](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UX0VXSFp4ZTIxVV9xbjdqRTA4RjFqN3ZrdHkxSlh2ajlBZFpDQVE3TTh1X3VHX2xQUTZSWWZRamYyOF85UDAyTjJVQjJybFhDcFJxVlM0bHl6NWNISWd2TVV3?oc=5) | Solicitor News |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

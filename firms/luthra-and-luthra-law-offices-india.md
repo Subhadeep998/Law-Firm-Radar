@@ -23,11 +23,7 @@
 
 ## 📰 Latest news (last 7 days)
 
-| Date | Headline | Source |
-|:--|:--|:--|
-| 2026-12-24 | [India Infrastructure Forum \| September 09, 2026 \| ITC Maurya, New Delhi](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOW9CVDZyelkxdGRCb2pBck40NlZCVkdNdS1wY3RSZUF6eXlpc2RTOHZ0NmYtOUdKeE41Q251YlBILTBiUXcweHVxM1RiNU9Vb0FPY2xHZnhIYkJxekp5SFFNWFNjR3k3cFAxbzlGZFNJb2I0blJlZ1huY09qVWs5cUpReGFhMThMeld4aEJHLXFjYXZ0ZVN1NW52Y3AyQi1JNG50aEVMdVF5ZTlSX3RfLWdSUHo?oc=5) | Indian Infrastructure Magazine |
-| 2026-12-24 | [Muslim Daughters Maintenance Till Marriage, Calcutta HC Doubles Interim Support](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTWRBMzBRdGw5OUNVeG1BSEdaZTBYbHlWVVFKZ2sySWl6eEJoaG53VWNHQlpmQ1hXMEJXb1hLN1VHWG15cjRTcDg4c1poVVBvYVVpOTBmcFl3VkRSSWdvZjZ5WFF2X29QUEZIUGVpX0N0eHVrbEVjbWJmTU5udDMtRlRxV0l0LVZR?oc=5) | LawChakra |
-| 2026-12-24 | [Calcutta HC Acquits Wife, Says Go And Die Remark In Quarrel Is Not Abetment Of Suicide](https://news.google.com/rss/articles/CBMigwFBVV95cUxPWnFIdHBqakpGR0Mybng1T3Nwb09la0Q3bVp4YzdPQngtcGhicmYzRkRBdEdzNTVTcjRDdU5pS1hKb3FONkhHUkZmSDROMXVhLW5YSE1kT3Q3TkROOEc1U0JqcWdHY1Z3QUFhWmFRdHFReDhWQlRONEZackl4TmZlYjJYSQ?oc=5) | LawChakra |
+_No major coverage this week — or the feed populates on the next daily run._
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
