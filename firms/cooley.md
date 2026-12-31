@@ -12,7 +12,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-30.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-31.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -31,6 +31,7 @@
 |:--|:--|:--|
 | 2026-12-29 | [Market Modernization: The Life of a Share](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSnJ3dVVmb0FwRzJEZkFENVpTTk1ZaXNOcTlvNmgzUUpBaW45WXpkSDRITHVuYnNWNmFDc0swMk5FRDAwOUUySl8yeEgwTkRzenNzZ1RPS2tqdHJ0Q2wyN2tzVEF4YkFiYnRxdkFWdmRuVTVvRlZpU0FKb3VQWWJvcEFfX1p4eUMwUjdr?oc=5) | JD Supra |
 | 2026-12-29 | [NVIDIA Board Prepares to Oust CEO Jensen Huang Over Affairs](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YckNTSEhTX1lUTEVTZGlqMVRfYi1VUFRmb2xEcUVodWkwX3hYYTlLN0k5dnZkdkZRaThOLXMzU1piNXJtbGdjSXZSYy10TnpIakZSd2dab2hyNUh4LXk0UjU2S2x2NTQ?oc=5) | TechJuice |
+| 2026-12-28 | [USPTO Extends Certain Deadlines In Response To COVID-19 Pandemic](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa1NtUW5TZjNYYWdIQ0FDUDdtcnhudWFVQ1Y5SWNVNFJnS1Bkcl9VUGxGcVRXX0dzaDBqemtYdWJYY0duOTM3OWhTcWRTT3p4NXgwb0tpS3k3M2Fnc1BtcmpaWHJvc3ZybHo5MTFwaUNvRDB1Q3ctZDg2ME9TTlJWQkstTzhrSlE3eV8zY1JNRHBRWnM3eWh2cmZJTjlWNnlqM3JoLTNLQ0QyazhwaE9iSWs3dXAtX2tweGV6YTBFNmZRSGM1TDNGWGdYWEZrcTlWS0FHaQ?oc=5) | Legal 500 |
 | 2026-12-28 | [DC US Attorney Publishes Report on Debanking](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWEU0RUtMVmE4ekc5eU05UFFCUEF4TGQxcXlScVNHUnpmWXVJVXo1cVRTN3J0djVOa2hWUGFLLXBFTXRLc3hQdEFNSURjRzlCdUctNTVlWUFJYU1SbW82UW8wbE9ibUk2cldOOG01OGlaQnVxWWxKejNzVTJLYVU1VTdtcw?oc=5) | JD Supra |
 | 2026-12-28 | [CFPB’s Size and Spending Shrank in FY 2026](https://news.google.com/rss/articles/CBMihwFBVV95cUxPYXh0VXROX0VhYnduUm9Db0dsRmRlQzByWVBRVFhtZWZwMlBYWTN3blhXSENuVlg0VFhydXBnM00wQ0ZBRHFTUzAzSjlVQVJmRjdDOVpILVNLRWMzRFpfMUhYZzFfRFZvMDhnVzFBUVVLU1UzR09ueVlRUjNWWUpjbzNxSXc4TEk?oc=5) | JD Supra |
 | 2026-12-28 | [Brian Johnson Wins Senate Approval to Lead CFPB](https://news.google.com/rss/articles/CBMihwFBVV95cUxQYTU2UTV2UjhQRzFQeGkybHR0eC1wMHVqNGNua3B4OTEtOV9SN290SkhfMXhiRkp3UHlLR0gzNWdtbk55MXlobTBmNWdGZWxyVko2NjlSZjNoY2hOUUVJQjk3VXotVEN2SkgtVjNubnlQanluWTJfRHVacGREVUJ6YXhiNE8xTUk?oc=5) | JD Supra |

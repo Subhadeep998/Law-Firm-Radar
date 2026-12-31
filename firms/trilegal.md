@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-30.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-31.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -28,7 +28,6 @@
 | 2026-12-29 | [NLU Delhi, mentblue launch Certificate Course on Contract and Commercial Drafting](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdGxBbjhUcEdNS3RQcnBIcnpyQV80bmp0aVZVWmpqcHByZi01REJMX2xXVU1DMXVUZEgzTWlFTUhxdnE2VVNLbW5xZllVeGQtZkh6TFZINjhKYXpiNlVBS3dyZzhGREprZmFlWkRqaFYwUE5QZVBVRFNnY2s1VlNGMHpVUUlHRHdRa1B6TlBkTVhfSkhyN05qWl9hN09mbl9QRloxY1NvMHN0YU4tUE91aThLMUxITVR1OVhreThrRTYzTmR2Q1dMTtIB1gFBVV95cUxNNC1hWGljdEx2RlJWQVNNb2NWTXktQjQxSDJHMjV2SWt6MVR1THM5NnJ6Y3NIb0RsNERVd2ZXRFphcDROd1lWNUdVQTZDSzRzRnJlZlVKTzQ4V09VU2lrMU9CaWRHNVFJSDhuNHY4SEQtMTVfU1NuZFl4RWhLQXpCLXdjTjRCOEl2TGY5OVdBc0piS1U0c2llakVESy1YbV9yM05NcVdmaUNhQnQyRjBLX0tHRDhsVlpXVXVLQjUwNUJQaEJHeVNDczVFVjhRSFlDU0V6N1V3?oc=5) | Bar and Bench |
 | 2026-12-28 | [Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help?](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02dnczQ081Zi1vOUJoVXdFZVRzTGRQWm9JNzRLc29lZG80amRBSlhhSkNKSDM5VmlmbnVKVGstaUE2M1drWm50NlViSmJlcVJZS0xlMm4wU21faE0?oc=5) | BBC |
 | 2026-12-28 | [Indians invested overseas, NRIs sent money home: How new rules changed cross-border flows](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSmZSNGQwREEtZHQ4ZWE0NGduSEg2OHRraHdmd3U3NmdlaDlqcVMwZVpkb2FGeHNadTd5QjdmWWF6eGx1NnFTVDRpd1pwMW9XRldiV1dsZDhEaDJDZko5X0dyTEFYWUh2MC05b0VFWlF2LVFWNXVZZWVTdnpaRWtNeXo4QjU5bm5mRXRiN2w4dEZjekpScGg4d3ZZMWl3NW10ZHJNbzVnR3lWOE9qRElPR294czhYNzQ1QWZ1emRKS2JZOUVGV2lLZ3ZZaFdQMUJ2TXJmajVWM09lNlFtTGhoQ3puVFB3ZzBkdjUw0gHwAUFVX3lxTFBRQ2haMnR0QkdYZTA3a1RPRlhlTmptZGNVS3ppVmlsUHNjQm55QVF0VWxkMkZoVUI3dXE2eDBDWHM4YnhVdTJFekdUWHZZV01Rb3FYT2JmSEJXdWlGZ3FPNzAwamFSc3RhQTNZVHJjZnVaNm1JMkd6TEIzUElOTnBzdHFNblhiSFF4Y2o2XzRQNjd3OEoxOWpvMUNmUWRMS3hCZlgyeXlBWkYwaUxNaUpaUEdZTXNqRE1BUHNDMWhzZ0JKR3ZSQmR2RlpzWXJnZVI2b0ZBV3hPczhIOXBQTVV2TGt3T2NUWlZsLW9LMkxrSw?oc=5) | The Economic Times |
-| 2026-12-28 | [Broadband Telecom says ex-CEO Brahmbhatt has not complied with asset-disclosure orders](https://news.google.com/rss/articles/CBMicEFVX3lxTFBWZXYyRGRSOVNJejFaOUhKMFd6NXZUbFlKQl91WHBUZ2tPalg5RDhzYm9peGZOVDRuczlQa1hRZ3BFQWRIbzgxSEd4THFXZlliaU4xblhwUWRZX3dLeDdET054TFBGcktTb2pfMVY3cXY?oc=5) | ElevenFlo |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
