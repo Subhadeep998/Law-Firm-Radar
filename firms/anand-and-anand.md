@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-31.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-01.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -31,7 +31,6 @@
 | 2026-12-28 | [SAM hires general counsel as corporate partner in New Delhi](https://news.google.com/rss/articles/CBMib0FVX3lxTFBoazBJMmVvbHA3OHFDaFUwS2F4V0IwRWdxV3V5QmJjbVZXZW14RXJUN3NhM0RJeDhyU2J6ektCSVZreDJFZ2Q2WDA4Yy05ckhPUGk5UzUtVjJkeFRUc19UMXIxamhXelhEcTUyMVB2NA?oc=5) | Law.asia |
 | 2026-12-28 | [JSA advises lead managers on Chandan Steel’s proposed IPO](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vZmZ6NDF3Nm43ZWRIVWR3MXEycEJjdGZWZDNlY0tkZXExd0F2OFdGRGt3UkhDLXhTSlFBaWlaNTBtOEhpbXBlSm44azRyODdPUTNQS2drNkl6Y1RQa2NV?oc=5) | Law.asia |
 | 2026-12-28 | [Delhi HC limits personality rights injunctions in deepfakes](https://news.google.com/rss/articles/CBMicEFVX3lxTE1Cc0w3YTB1Y3B1Zkp6M0llSVFPUm9EQUREbTJZa2VxS25IaHVhVkJnWDNWbVpfVjRsMVRENzFYTWF5RXVXcEFsZ08xOEd4d0o1TmxsamZ0TjdfRHJnQ2t0clptc25sUUd3NDRUbEQyM3Y?oc=5) | Law.asia |
-| 2026-12-24 | [Bulk Scotch duty dispute tests India-UK trade agreementScotch on the rocks](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaRnhEcDkzcEhtUW1pc0EwTUJqTWRVYW5PQlNPTGUyNlcyRkMwaDVlWjNOYTdIdEJ1ZkhlVzhfdjZ6V09xV3E3Z2xEbDY4Zw?oc=5) | Law.asia |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

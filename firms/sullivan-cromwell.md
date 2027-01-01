@@ -8,18 +8,18 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-31.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-01.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-12-30 | [Report: DOJ Settled Live Nation Case on Trump's Orders After Oval Office Meeting With Rapino](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNE13NEF2MzhQZXNwU2pvM2ItUnNVNHh4b0lrWU43YmVKdTVxNFhNVFRYMi1aVTRHRHBSRXIxRUlXa3ktd05IMTZfcjEtNXJMWnB2ZEJENmtHMGw0Sko5RWFrMVdhYTNHVkpkU0pZaVJEaHdLWVVZZFdJTEN1OG9Ray1ZM0t1ZzgxYWdCVUV5eVJtTlVBank0Y1UzWW9zU1NkX0pIRE5JYWYwVXNVdnJPakRJc0E2OVAtNU9nN0ZPZld4ZnAw?oc=5) | TicketNews |
 | 2026-12-29 | [Top Lateral Moves of 2026 in a Year of Unprecedented Migration](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaV9Fam53T0U0OTVFSzRJZVpFbEw2YWc0b1R5U2dJR0lZejg0T0tzM2VybnJiaENwYnJIYjFSZTF5YWNXNEtpTWxsWm5zNE1KTG5KUU1zd1RMQnR6bUZJQmFvU1ZCbUdVWVc3bmhmUnp2QldWUTJiSmo4ei16YXNmekQ1azdtZEl3THFVRjUxdTd0a1BaUmIxdDkwTXFKbUxPWmlqSHNlU2ZqQ2RHS2p3VGNPV04?oc=5) | Bloomberg Law News |
+| 2026-12-29 | [Surpassing Growth Rates in California Markets: Law Firms Are Heading to Texas](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdUJITWNWVmhXNVJxSEFMbzd1WTE1V0hFNHR6YnpJRzV0T24yWTdQaWlaUG1wVEd3WHNiZVhlQ2YxLXgzNVAxWGlxN0tITmxEOXZHbnhOc3VFSmJyNmZXa3J4cWNCcUJ1eVpnVzRIWURrTThFQWZ3WDBDc1dJMEhTX1dHMUNwc0NPZFFvcVlpdzZqNklMNFY0OW1qQVdSb2VST1VKZ3FJSFBFVEJYT3dXcVN2cUtITV9Sd3JsUw?oc=5) | Law.com |
 | 2026-12-29 | [Weil partners vote to formally wind down Wall Street firm as Sidley in talks to mop up 200 staff](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEdqSWRZS0ZqTlNCMC1WTWljblA4djl4ajhyVkFqckpvUHFLcWhiamdrN3VTS1E0ZGNzcWVmRmJDVXg1YS02U2xJUFZBYjVWU2ZXUHJxN2l2NzZ6S2p3NzFoUU45YjhwVjFySUZUMVFWQXFfd2x5aWtPNHFzbm5vUXE1SF9ncjdIbGc1VnhmRFMtb2FuRXNlZERWbGU1MGVBVC1JWFoxS181dnc?oc=5) | The Law Society Gazette |
 | 2026-12-28 | [Kirkland & Ellis Salary 2026: Associate Pay, Bonuses, London NQ and Partner Profits](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ta0FmS0MyUmxUX0Z3WWthMk82SnpRbkpURU5lQ3FJeGc3MGJCZGo5STQ0eW9iTTFfN3RLamcxTFd3VllaTlRpYktYeTFZWk1fdGg2ckJhLWpZUQ?oc=5) | Legal Desire |
 | 2026-12-27 | [White & Case Salary: $235,000 to $455,000 From 2027, Plus 2026 Bonuses](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hMnczT3NwZElGYzZWTnRNb00ydE9MM2I3WmRqTXhra1JvUlJsUHJlbTJXd2VnTVZSc1d3ZTk0eUZjMmVjQ2dDR3UzNU5USF9PVFE1Yg?oc=5) | Legal Desire |
 | 2026-12-25 | [Sullivan & Cromwell Salary 2026: Associate Pay, $155,000 Bonuses and $7.57m Partner Profits](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RY2VUWTlmTDVhQUp3ODEya3JJMlcxbzBRVTBqWWdDNkxuR0RFZm5nRDRyRjRvMlVWMlNWVF9oMjkycUM3dS0tS3JLc0R5dE5PNnZJSGcxMTdCNmJaMGc?oc=5) | Legal Desire |
 | 2026-12-24 | [Germany Changes Merger Filing Thresholds](https://news.google.com/rss/articles/CBMimAFBVV95cUxPU09rcnpOdEpsTElHVUJTQ1JIaEdqYmRtNnVQLUpwUkZwUXZiZ2ZDR3NKWi10TTd4Y1JZSllFbi1HSkpnOTlGT0t2MjVCUlRnVXBma3FGUlYtdDJkYXFuT0Q1ZmMzOWZhU3RVZ2Yta2xCVU5MTGtDTEhuelh3Tk91ZlM3NTVRYVhqV0cyc2VTSVhUNHpZbFRUaQ?oc=5) | Sullivan & Cromwell LLP |
-| 2026-12-22 | [Latham & Watkins Salary 2026: Associate Pay, Bonuses, London NQ and Partner Profits](https://news.google.com/rss/articles/CBMiWkFVX3lxTE40dC1ZbzZ0Z2xFN2tYbzRUMmZGTk9UTU0yblU4QVpyT3RXY0xmUFV0dUpsNVFDaW8tc2k3STNyRFZOcml3SnZ3Q2JtMnBFdXlZc2ZySmpyRGpVQQ?oc=5) | Legal Desire |
 
 ## 📰 Latest news (last 7 days)
 
@@ -31,8 +31,8 @@
 | 2026-12-29 | [OCC Confirms SoFi Paxos Stablecoin Filings December 14 Before GENIUS Act](https://news.google.com/rss/articles/CBMisgFBVV95cUxPckVZRUFJUzM4a0FwdWU0bExiNXBRakV3S09NQkk4X19LVXNsWWRtSjRfQW03MFVDMWI1a3AxV1VHcW82SVJsSUxZOXRCTDVXSHh4ZUhuSFFrNElMZVBEaDRpUkdtNGwwNEZua2JNeXBHSkdQSy1IY09udmhHTjZiRHVmUTBtalRTZ1liZDN1QXpLTm9mNm5aNGJmMmY3bFEwTHFsVzFFY0Z0ZjVIODBQMEhB?oc=5) | OneBullEx |
 | 2026-12-28 | [Kirkland & Ellis Salary 2026: Associate Pay, Bonuses, London NQ and Partner Profits](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ta0FmS0MyUmxUX0Z3WWthMk82SnpRbkpURU5lQ3FJeGc3MGJCZGo5STQ0eW9iTTFfN3RLamcxTFd3VllaTlRpYktYeTFZWk1fdGg2ckJhLWpZUQ?oc=5) | Legal Desire |
 | 2026-12-27 | [White & Case Salary: $235,000 to $455,000 From 2027, Plus 2026 Bonuses](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hMnczT3NwZElGYzZWTnRNb00ydE9MM2I3WmRqTXhra1JvUlJsUHJlbTJXd2VnTVZSc1d3ZTk0eUZjMmVjQ2dDR3UzNU5USF9PVFE1Yg?oc=5) | Legal Desire |
-| 2026-12-25 | [Sullivan & Cromwell Salary 2026: Associate Pay, $155,000 Bonuses and $7.57m Partner Profits](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RY2VUWTlmTDVhQUp3ODEya3JJMlcxbzBRVTBqWWdDNkxuR0RFZm5nRDRyRjRvMlVWMlNWVF9oMjkycUM3dS0tS3JLc0R5dE5PNnZJSGcxMTdCNmJaMGc?oc=5) | Legal Desire |
-| 2026-12-24 | [Germany Changes Merger Filing Thresholds](https://news.google.com/rss/articles/CBMimAFBVV95cUxPU09rcnpOdEpsTElHVUJTQ1JIaEdqYmRtNnVQLUpwUkZwUXZiZ2ZDR3NKWi10TTd4Y1JZSllFbi1HSkpnOTlGT0t2MjVCUlRnVXBma3FGUlYtdDJkYXFuT0Q1ZmMzOWZhU3RVZ2Yta2xCVU5MTGtDTEhuelh3Tk91ZlM3NTVRYVhqV0cyc2VTSVhUNHpZbFRUaQ?oc=5) | Sullivan & Cromwell LLP |
+| 2026-12-25 | [We will expand our economy to $460bn – President](https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2NiaWVlNWs0VktJaTFnQVJZQ3ZlRk5JSDJxZk53aDh3Y1c3NnJPbTd6aWtRVXhkMldKbWdrbjBOdW9kYTQzZlRnWWt2RkU1QkpmeXFra0FUQUFLWDcwbkFrLWVSUXJONFNadkJUQzVfMW9WVjRHaGhoeDlQUkVOLXhsajl4X3NPSm5LR2pjR1ExQWd1YzN3?oc=5) | Qalampir.uz |
+| 2026-12-25 | [World Bank offers Uzbekistan 10-year cooperation programs worth $10 billion](https://news.google.com/rss/articles/CBMitAFBVV95cUxQYVJPS0Fla01ER1I2T2tNLXBkVllpSHV0U2ZYdWI2a1FsVGR3UkN2U0pPMlJrbk9vV2pWc2RZLWdpMUZhR3hWS3F1M3dSN3U3RUlQUFB1RHlENHdXUXZ2bmdzWV9nYmlJd25NRkhXTHJSczFnWlZ4NmpjNFc5bXlaWEh5UnNGWHdLbzVmTS1EOFkwdlRJV2tZeXlrRWtkSWVOdlFXeTFycjhVMHg2Y2VYR2lYNGo?oc=5) | Kun.uz |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

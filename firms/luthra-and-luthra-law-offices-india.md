@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-31.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-01.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -18,8 +18,8 @@
 | 2026-12-22 | [KNM & Partners Advises Piramal Finance On Rs.205 Crore Loan To Logical Builders](https://news.google.com/rss/articles/CBMirAFBVV95cUxNNXlKUXByMk1VYmNPRWlYTWszM3FhQkphUnMydllrNU5vZGN5QWNlNlAyZVBqbHFZTE93NTNXcC0tQmVCX2tMZS1aWmxiMGxSZDRZa3lyZEltNnRJYVBoNjFYLWdfUm9FSTh1ZUt0SXJDRl9Bb3FQV3VHdXNpSDlrSkRFSHFFLUs4SVd0U2JiVmVoYVlvZG9TY1RDM0o5MkJuSDZhdERPS01uRFFM?oc=5) | LawChakra |
 | 2026-12-21 | [Luthra advises HUDCO on sanctioning ₹5,000 crore to Adani Urban Developers for Dharavi Redevelopment Project](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT2owWWx1Z3Y3THA1MUdXbjJaWnpySTlhaEpJUEVhRUpVcEJ2ZEhhY1JUX3k0Vm96QndJRHlfNHhsV3JobFVKd1JrZTJVcXVXMXBPZ1BfeGZCZm5URzVpdWlHRVlvS1BnNTlScS1CaHFoRklRUWNvSFl3OHlCX1BUdFRnU0UtanF3VlF3QXJGTWMyVnBuNlFWQVRnMTFKNXhuX05QaGJLVDFpMDRwYmZFZklMZkRyUWlEQm9hX19KTk5mMFFVTVBldW1TVUR2Nm5iVzBRWFVxMFd4azZmYlNGVnczNGYxVm9VSnpn0gH4AUFVX3lxTFBPcG9Lb3p2TjZlekN2QlUzTEhzTVAwWlVaM2l3NF95X0pwZFMzLWdkc0E4Y0hCZmlldTlHamZ6b0U1c2p1QURmSjVaVzVQNktHUXhJaUx3YzZWYTROWFhVX0xZc25hVmR4TVRDNkxVakZNQWEtVWIwaGRaRE5aSnNpNkZYN01jNGxyNE5UNUZIc2Rva3cxZHZVMmlibHlkRF84UDFaQVNsUlRmeE9YNzRRU09TS3FoY3FDSWhsOFV1aVJaeWd3WnNiVkl4UW1ncDJ6ckJ6Zm13cW9vZnNreXJ0WkVyTU1kYVJXQUQ3WkRZdW9FSU5pSEhh?oc=5) | Bar and Bench |
 | 2026-12-16 | [Luthra advises consortium of lenders on ₹1,891 crore financing for hybrid renewable energy project in Karnataka](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQX0xIb3REOW05R283VUpHZzhQT0tDNURHbnFiSWlpcUVGX3dSaGZJUHhfMGpWZ0xUS3FwV25CV1VIUTFxWVVCbTJTVUVfNDVkSnh3ZDVaYi00QWdtQ0JHVEQ3UTQzcVl0NFgwRkc0MDRFRWJtMmFRM01MNS1IWDhLdlJ1WDdXc3ZvZTkxZHBiWU1WM1VMTXdVUGIwN2lfQzdSNE5lWXpmVGg0MnpWQVhLVU1NYzZXZ2hfSU9nTUpRMW4yU2JmM1NpanBvSU5JRTZFYklCVV9KUE05eWY1MjBHQU9PQzdnZW9ONUtJNFNINNIB_AFBVV95cUxOM0FoZ0NDMFRLRVhSUlFmaVRSSGlISy1wTWx4NXlCZUxzSTVick4xUnZ5V2tocEtrb2FwS3kwWG5iSktlQU52TzdIOUxtdThYNGo0RlhkcXdIcWtjTm5fQ3VxVWlxQ2M3SjcyYUg3YmNsaGpxNHJTakxqVlNlYndicDY5ZUZCVUdkYS02ZE1FYmgzc1BCMk5JNFJUOU13aGZvTDMwaC0wdWJtX3BBNm5BYzlEWmlVQXFqbU42U1h6VGxwYmZueUVOQmNOR0tISUtucGdodXJpZjhmYUo2bkdnRWQzcXpSWEw4VEE0TlNMVFVnTW9hQlg0VkhCaW0?oc=5) | Bar and Bench |
+| 2026-12-15 | [Alpha Legal Consultants Advises SentraForge AI on Rs.22,634 Crore Sovereign AI Data Centre Project in Odisha](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYl9MLV9GQ2owWU8yamUxMm8zQXJsNFI4ZHpRQVZYQUZWNlJibnJzc0w2MHNmZHV2OFg5RzhKdTU2SGl2SXVheXE5QUJPMHFFYWJ5ME1BU09IR2tZTHA5cDJMVXRneW1vTUdvcEpBVnBqOFhLTEJfeVV4MDNtZUlxM2FYRm9zRWw0MmJhaUlOcktCYUgxMl9zelVkZEg4bmJYR1FqeVEzZVg?oc=5) | LawChakra |
 | 2026-12-10 | [Bombay Law Chambers Ropes In Gajanand Kirodiwal As Partner To Strengthen Disputes Practice In Delhi](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVE5zY0drdzZXem1lNUVVcmljQ0xMSmRvWk9yWGI5QjFKcFhobkdlT0U1ZHlnSlVNNE8xMUZYWjNRZG03SG1JM3FReWZtRzk5d2VWYU1VajRCVWZhWUduQ0swZ3RxaDlid18yUnNoZFJEanprYXcydzE4WjBQZkE1anNVNEt1QzVvYWdtTGxjbW9KbG51NWhTWUZXcU1Ca0Vk?oc=5) | LawChakra |
-| 2026-12-05 | [Höganäs buys India's IMP to add ultra-pure iron and local base](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQmI1UThZb19wQkZDN3dPSmxSTjZSSEJJaDVybkF6MER4NU4yLV9oOGxkdTB6RmJYRUFSTkI2OWRqclBnb3Q4a1lrVnRSMmNKSmFBbGZuVm13U2tMYnlvcjFlSlhGRlc2U1RraVlTQndJNGpKTEticERaRUtUbGhpTEFrWDRSZ2VHNkg3eF9ZVkdzY2Q1WGMySXlEcFM?oc=5) | Dealroom |
 
 ## 📰 Latest news (last 7 days)
 

@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2026-12-31.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-01.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,16 +25,16 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2027-01-01 | [EDGAR Filing Documents for 0001213900-26-134591](https://news.google.com/rss/articles/CBMimwFBVV95cUxPckdWMjFBZ0U5YWRtVDZGdnh4ejlnUzFSMDZ3ZDVVS1NHVVRZQ1ZFb1ppLVd5TUQyN19Rd1pUQTVSSFRoYnJtOVhmZEMtUEFqb21mRm1xZ1hBbXpubllHc0JUUmlBSGpfam5hMi1ORnMtdXFyajREbHR4YW1oNXBaMTE3MS1pVTFtM2J3UWZxZzV5czQ2Q3JaYVBCMA?oc=5) | SEC.gov |
 | 2026-12-31 | [Latham & Watkins Tops Fashion Law Firm Index 2026 With 10 Deals](https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNlR0QnM5YmMydFY1dTFkN0VIazByb1JhQnBBUG1FcFFIUEd1bXJhWTdDdC1oY2hPLWRHTlJPWFlQSlhhUDgyekxwYWF4M2VwWjBkVjh6LXl4VlJPVlFsYlRyVHNSRHUtTzVQdWhvS1JrR19vbEE?oc=5) | Legal Desire |
 | 2026-12-31 | [Kirkland data breach: how did an outsider get into its files?](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yWmRCWHJTSW5RU25WUC1ld00tRGVNZnU3REtVbWJTNk1pY2F3LXNISDdzbjdicWRkSVhrcjlrZUFjUEhYUFlxODVvbVQ3N3pscUZwWG13V2RpZHB5ZlE?oc=5) | Solicitor News |
+| 2026-12-30 | [Stories of the year: the lateral moves that shook the market in 2026](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzlOdGd3ZkRrQzl5THBkc2VPa0hZNThiV0RRbjFyMHJlTWIydXJmREZVX3BIcGZFTktfVzh3NnAyWk5Jc0NZbUVYcVpuRjVXUkNsS0RIZU84SmVmX2NlaFdKXzdxamN1dWt5ckJWMFdHVEktSEhvMFdVbHhHWnV5R19sODdfb2hvWTZtUVZCdGNtSFpWZVVXTVdjVGx6VUJ5VFRhV1dEVWxVTnJSaTdV?oc=5) | Legal Business |
 | 2026-12-30 | [FN’s biggest legal scoops in 2026](https://news.google.com/rss/articles/CBMigAFBVV95cUxPR0FIQjU2d1ZXSWE5dEpvSEpyM2NnYzFkeEVKcFNaRWhzaWthOVUtQ0pYT0Q5R1RtRjJWX05nX0dmWUVqNG92UFBWWkFJUTUzNFpRQ0ZvVzZmWWhlaTEyMVBxTkZHdExZaF9pR0dleW5uWlBTNlhlLUViNkJoVDIxeQ?oc=5) | Financial News London |
-| 2026-12-30 | [Trading Places: Paul Hastings picks off Cahill partner duo as STB hiring spree continues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUDFRYnI5bkw2ZUlYQjdaOEtVNzVGSjVJSUtRS2hSOUhwc1FsbmpvWFRDWkZfY3FCdUpZanRWdUw0ZHB1MGl3SFUtaFBmQ1VPeHZkZS1XMWRXUWVadkZIVkdhOHZqaFRtLV9RZk01SEpGczFwVGhYYi1jbFVuNTEyelhBYmN4X3NVUFdUQzFaVkx0ZEJxM01lMmh2dGtyeGZJeDBHWi1jVUZfbnlyYkx0eDFjUUh0cGVEVzA4bGJILW1vOXZZRzJWRGUyQVBreUxJcDBnTVdxSDVSZw?oc=5) | Legal Business |
+| 2026-12-30 | [Johnson Pope Promotes Healthcare and M&A Attorney Adam D. Kravatz to Partner](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLWc2aU43azJhZVBjQVlnS1pEa0ZLdXJyZTN3QkN2WXNOdzM3eFlmYjFqMU95M3lVSkFJbE9iaGlnQnR3enJuZ3Ytc0tZNGJLUkxFaVRuQXlwUmR1V2RTSnBhZWJCb2paSVV4TEJ4c3NIMGtOMGt1d1ZhX0dVMHJPbDFkSks3ZzdvbGNkQUZaVVBGekdERVppaHZaNnhXWDBOMjMxa3FsVm5qTExaSzZHQy1MTEF5RlZ3b0FkMkp4ZU1qamRCRnVyZGFmaF9vMDQ1QTdlUGQ1c3RxYkZOWlZReVZ6Q1JvZGRNX3hv?oc=5) | The Globe and Mail |
 | 2026-12-30 | [Non-Billable’s most read stories of 2026](https://news.google.com/rss/articles/CBMibEFVX3lxTE5fS3NMRGhCSXQ0eTRVamx0VTNObm1uODM0X1JZTXYtaUpZR0FxR0g3UFROVE9pM3dQYnBwa1BZdjM5LU4zN3Y0MlhRTUowNGxubGJZeEx2OTZOU21pekxxSjdNX3ZxZXdKdnN2TQ?oc=5) | Non-Billable |
 | 2026-12-30 | [SVP-led lenders to take over KKR’s Marelli](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0pKaHpla0N3UTdZbmE4QUxpcG94WXZiVENwREd1OV83Xzg2bTB5aUVrUWV1QlZkLWt6eGwyUkJoQzNvUWkxMXFpcEF0NktUQ3J2NFpRelN2SWhfNlBfakszZ2ZVNE1CTW9SZjVUODlHcW1zWjNrVkNPM0V5aF9hY0hjNTYwM0EwaW5BRC16R2w?oc=5) | Alternatives Watch |
-| 2026-12-30 | [Johnson Pope Promotes Healthcare and M&A Attorney Adam D. Kravatz to Partner](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNFdqbUtyUVJ4dHdyYl9MM3hTSEJGcjBqN2N3X25qVUtWLTFsaU1JTmpURUdVN1NIVVNwNUMwd3RFem1OeXd1T0dkcF9GemhjNkxCUVVjY2pCR1hwODFCTjhGOEp1d1BKdTNCUVlDaDZxVTZvWS1GT2plSGtOTkloRF83bkNOcTNMbDBwV1M2bjNuckpEbVJoTWFiRHc0ZEVDUnc?oc=5) | Digital Journal |
+| 2026-12-30 | [Trading Places: Paul Hastings picks off Cahill partner duo as STB hiring spree continues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUDFRYnI5bkw2ZUlYQjdaOEtVNzVGSjVJSUtRS2hSOUhwc1FsbmpvWFRDWkZfY3FCdUpZanRWdUw0ZHB1MGl3SFUtaFBmQ1VPeHZkZS1XMWRXUWVadkZIVkdhOHZqaFRtLV9RZk01SEpGczFwVGhYYi1jbFVuNTEyelhBYmN4X3NVUFdUQzFaVkx0ZEJxM01lMmh2dGtyeGZJeDBHWi1jVUZfbnlyYkx0eDFjUUh0cGVEVzA4bGJILW1vOXZZRzJWRGUyQVBreUxJcDBnTVdxSDVSZw?oc=5) | Legal Business |
 | 2026-12-29 | [Where's Weil? Boston lawyers landed these new jobs after firm's collapse](https://news.google.com/rss/articles/CBMijAFBVV95cUxNMWNUN29PS0t5MVJLUE9VekpRX2lpSzZoX1JXN1lvTWFoTkxXT25EdDJvbWw2Mjh4MDJWbnN3Q3YwRTBtRFRpbXluTDhEN2RWUWVGUTVMelB3eTdGaVpqTkJPemtzaGZWWWZ3ZXlNMG1ZYVV3VWo2WkttNW9ZNlVZTXdKZnBFUnVWSU1TVw?oc=5) | The Business Journals |
-| 2026-12-29 | [Top Lateral Moves of 2026 in a Year of Unprecedented Migration](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaV9Fam53T0U0OTVFSzRJZVpFbEw2YWc0b1R5U2dJR0lZejg0T0tzM2VybnJiaENwYnJIYjFSZTF5YWNXNEtpTWxsWm5zNE1KTG5KUU1zd1RMQnR6bUZJQmFvU1ZCbUdVWVc3bmhmUnp2QldWUTJiSmo4ei16YXNmekQ1azdtZEl3THFVRjUxdTd0a1BaUmIxdDkwTXFKbUxPWmlqSHNlU2ZqQ2RHS2p3VGNPV04?oc=5) | Bloomberg Law News |
-| 2026-12-29 | [Weil partners vote to formally wind down Wall Street firm as Sidley in talks to mop up 200 staff](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEdqSWRZS0ZqTlNCMC1WTWljblA4djl4ajhyVkFqckpvUHFLcWhiamdrN3VTS1E0ZGNzcWVmRmJDVXg1YS02U2xJUFZBYjVWU2ZXUHJxN2l2NzZ6S2p3NzFoUU45YjhwVjFySUZUMVFWQXFfd2x5aWtPNHFzbm5vUXE1SF9ncjdIbGc1VnhmRFMtb2FuRXNlZERWbGU1MGVBVC1JWFoxS181dnc?oc=5) | The Law Society Gazette |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

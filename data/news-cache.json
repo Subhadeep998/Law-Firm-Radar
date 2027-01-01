@@ -2,6 +2,12 @@
  "kirkland-ellis": {
   "latest": [
    {
+    "title": "EDGAR Filing Documents for 0001213900-26-134591",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPckdWMjFBZ0U5YWRtVDZGdnh4ejlnUzFSMDZ3ZDVVS1NHVVRZQ1ZFb1ppLVd5TUQyN19Rd1pUQTVSSFRoYnJtOVhmZEMtUEFqb21mRm1xZ1hBbXpubllHc0JUUmlBSGpfam5hMi1ORnMtdXFyajREbHR4YW1oNXBaMTE3MS1pVTFtM2J3UWZxZzV5czQ2Q3JaYVBCMA?oc=5",
+    "source": "SEC.gov",
+    "date": "2027-01-01"
+   },
+   {
     "title": "Latham & Watkins Tops Fashion Law Firm Index 2026 With 10 Deals",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNlR0QnM5YmMydFY1dTFkN0VIazByb1JhQnBBUG1FcFFIUEd1bXJhWTdDdC1oY2hPLWRHTlJPWFlQSlhhUDgyekxwYWF4M2VwWjBkVjh6LXl4VlJPVlFsYlRyVHNSRHUtTzVQdWhvS1JrR19vbEE?oc=5",
     "source": "Legal Desire",
@@ -14,15 +20,21 @@
     "date": "2026-12-31"
    },
    {
+    "title": "Stories of the year: the lateral moves that shook the market in 2026",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzlOdGd3ZkRrQzl5THBkc2VPa0hZNThiV0RRbjFyMHJlTWIydXJmREZVX3BIcGZFTktfVzh3NnAyWk5Jc0NZbUVYcVpuRjVXUkNsS0RIZU84SmVmX2NlaFdKXzdxamN1dWt5ckJWMFdHVEktSEhvMFdVbHhHWnV5R19sODdfb2hvWTZtUVZCdGNtSFpWZVVXTVdjVGx6VUJ5VFRhV1dEVWxVTnJSaTdV?oc=5",
+    "source": "Legal Business",
+    "date": "2026-12-30"
+   },
+   {
     "title": "FN’s biggest legal scoops in 2026",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR0FIQjU2d1ZXSWE5dEpvSEpyM2NnYzFkeEVKcFNaRWhzaWthOVUtQ0pYT0Q5R1RtRjJWX05nX0dmWUVqNG92UFBWWkFJUTUzNFpRQ0ZvVzZmWWhlaTEyMVBxTkZHdExZaF9pR0dleW5uWlBTNlhlLUViNkJoVDIxeQ?oc=5",
     "source": "Financial News London",
     "date": "2026-12-30"
    },
    {
-    "title": "Trading Places: Paul Hastings picks off Cahill partner duo as STB hiring spree continues",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUDFRYnI5bkw2ZUlYQjdaOEtVNzVGSjVJSUtRS2hSOUhwc1FsbmpvWFRDWkZfY3FCdUpZanRWdUw0ZHB1MGl3SFUtaFBmQ1VPeHZkZS1XMWRXUWVadkZIVkdhOHZqaFRtLV9RZk01SEpGczFwVGhYYi1jbFVuNTEyelhBYmN4X3NVUFdUQzFaVkx0ZEJxM01lMmh2dGtyeGZJeDBHWi1jVUZfbnlyYkx0eDFjUUh0cGVEVzA4bGJILW1vOXZZRzJWRGUyQVBreUxJcDBnTVdxSDVSZw?oc=5",
-    "source": "Legal Business",
+    "title": "Johnson Pope Promotes Healthcare and M&A Attorney Adam D. Kravatz to Partner",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLWc2aU43azJhZVBjQVlnS1pEa0ZLdXJyZTN3QkN2WXNOdzM3eFlmYjFqMU95M3lVSkFJbE9iaGlnQnR3enJuZ3Ytc0tZNGJLUkxFaVRuQXlwUmR1V2RTSnBhZWJCb2paSVV4TEJ4c3NIMGtOMGt1d1ZhX0dVMHJPbDFkSks3ZzdvbGNkQUZaVVBGekdERVppaHZaNnhXWDBOMjMxa3FsVm5qTExaSzZHQy1MTEF5RlZ3b0FkMkp4ZU1qamRCRnVyZGFmaF9vMDQ1QTdlUGQ1c3RxYkZOWlZReVZ6Q1JvZGRNX3hv?oc=5",
+    "source": "The Globe and Mail",
     "date": "2026-12-30"
    },
    {
@@ -38,27 +50,15 @@
     "date": "2026-12-30"
    },
    {
-    "title": "Johnson Pope Promotes Healthcare and M&A Attorney Adam D. Kravatz to Partner",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNFdqbUtyUVJ4dHdyYl9MM3hTSEJGcjBqN2N3X25qVUtWLTFsaU1JTmpURUdVN1NIVVNwNUMwd3RFem1OeXd1T0dkcF9GemhjNkxCUVVjY2pCR1hwODFCTjhGOEp1d1BKdTNCUVlDaDZxVTZvWS1GT2plSGtOTkloRF83bkNOcTNMbDBwV1M2bjNuckpEbVJoTWFiRHc0ZEVDUnc?oc=5",
-    "source": "Digital Journal",
+    "title": "Trading Places: Paul Hastings picks off Cahill partner duo as STB hiring spree continues",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUDFRYnI5bkw2ZUlYQjdaOEtVNzVGSjVJSUtRS2hSOUhwc1FsbmpvWFRDWkZfY3FCdUpZanRWdUw0ZHB1MGl3SFUtaFBmQ1VPeHZkZS1XMWRXUWVadkZIVkdhOHZqaFRtLV9RZk01SEpGczFwVGhYYi1jbFVuNTEyelhBYmN4X3NVUFdUQzFaVkx0ZEJxM01lMmh2dGtyeGZJeDBHWi1jVUZfbnlyYkx0eDFjUUh0cGVEVzA4bGJILW1vOXZZRzJWRGUyQVBreUxJcDBnTVdxSDVSZw?oc=5",
+    "source": "Legal Business",
     "date": "2026-12-30"
    },
    {
     "title": "Where's Weil? Boston lawyers landed these new jobs after firm's collapse",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMWNUN29PS0t5MVJLUE9VekpRX2lpSzZoX1JXN1lvTWFoTkxXT25EdDJvbWw2Mjh4MDJWbnN3Q3YwRTBtRFRpbXluTDhEN2RWUWVGUTVMelB3eTdGaVpqTkJPemtzaGZWWWZ3ZXlNMG1ZYVV3VWo2WkttNW9ZNlVZTXdKZnBFUnVWSU1TVw?oc=5",
     "source": "The Business Journals",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "Top Lateral Moves of 2026 in a Year of Unprecedented Migration",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaV9Fam53T0U0OTVFSzRJZVpFbEw2YWc0b1R5U2dJR0lZejg0T0tzM2VybnJiaENwYnJIYjFSZTF5YWNXNEtpTWxsWm5zNE1KTG5KUU1zd1RMQnR6bUZJQmFvU1ZCbUdVWVc3bmhmUnp2QldWUTJiSmo4ei16YXNmekQ1azdtZEl3THFVRjUxdTd0a1BaUmIxdDkwTXFKbUxPWmlqSHNlU2ZqQ2RHS2p3VGNPV04?oc=5",
-    "source": "Bloomberg Law News",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "Weil partners vote to formally wind down Wall Street firm as Sidley in talks to mop up 200 staff",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEdqSWRZS0ZqTlNCMC1WTWljblA4djl4ajhyVkFqckpvUHFLcWhiamdrN3VTS1E0ZGNzcWVmRmJDVXg1YS02U2xJUFZBYjVWU2ZXUHJxN2l2NzZ6S2p3NzFoUU45YjhwVjFySUZUMVFWQXFfd2x5aWtPNHFzbm5vUXE1SF9ncjdIbGc1VnhmRFMtb2FuRXNlZERWbGU1MGVBVC1JWFoxS181dnc?oc=5",
-    "source": "The Law Society Gazette",
     "date": "2026-12-29"
    }
   ],
@@ -112,21 +112,39 @@
     "date": "2026-12-17"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "latham-watkins": {
   "latest": [
    {
-    "title": "FN’s biggest legal scoops in 2026",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWXJCeXFleDdybWJ1X3lEdzE0cU8zU1EtQ0FvQkc3Sm5rSWd2a0xtcTN6TloxZmJoWUdheHNsaHVkX1RyV2lUdmlWcG5NZDY5VG9lUHZFVDJBSXJZNm8xZHhNZzhwblltbHdSUEtSMEZhUDYxbUUtWk9pRVBlaVNMc1VlWjZMbjdjSnlyYVh1MA?oc=5",
-    "source": "Financial News London",
-    "date": "2026-12-30"
+    "title": "Latham & Watkins Tops Fashion Law Firm Index 2026 With 10 Deals",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNlR0QnM5YmMydFY1dTFkN0VIazByb1JhQnBBUG1FcFFIUEd1bXJhWTdDdC1oY2hPLWRHTlJPWFlQSlhhUDgyekxwYWF4M2VwWjBkVjh6LXl4VlJPVlFsYlRyVHNSRHUtTzVQdWhvS1JrR19vbEE?oc=5",
+    "source": "Legal Desire",
+    "date": "2026-12-31"
    },
    {
-    "title": "MPT Completes $866MM Bank Credit Facility Refinancing with J.P. Morgan",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLUh0dVJmMnNxY2RhSEpVQVl4TmVVMWdMcWIzWTZsT3ZMQUUtMzk3X252aVU0ckhXdlplYlhYMUptbzVreVlhUk1XVmh2VjBWNmdWVjI4Q3RuekdpRm5ONklZMUctWndTMG40SDVPZW41eEhMRk1kUzdpU0RIblFQM3d3Q0ZZeGN5anFQaE5CMl9xb0FsS29SajFncG0?oc=5",
-    "source": "ABF Journal",
-    "date": "2026-12-30"
+    "title": "Watkins Advises Sound Point Capital Management on US$225 Million Receivables Sale Facility for Conduent",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdTZaMWlRckNsRkRFN1l2SDhqdWVnM1JxUWwydTJpM2lqZWNhYlVDWVpxVUMwczZEV3FtbDVQNzZmbm5US3FqbG8xX3dfTkE0MVlyUFFDRHk1amNaZWtYZFBQdEZyWHY3NERzRU5RQl8yRXlPejR1Qjg3bmk5RTBUNHk5eXdoR0ZVYjVOZHhoekplcjNxS2hFVDdpSGs2N2lRdEVYT1M1cWNMUFgweFE5OFJaYXRFcEc2b0FwUW1xSjN6MkR1ekFVdXBB?oc=5",
+    "source": "Latham & Watkins LLP",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Watkins Advises Oaktree Capital Management on Financing of Up to US$280 Million for Stark Focus Group",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMl9UNGNHSjdMTFlOdmhuaGltV1BCVTMxQ0hQZDIzSnUycDliZERTMVRheUlmanhKbVAyalRjdWl0aTBqdTFTdk5TVkxKUWJDZ1NxeUJGSmRsbzRoX21jZE5NRXBFeE5xdzJuLUl0N05TYVF1WDR1Q0hvaWdSUlZ4RjRQckFBVWtfVjljbS1mWS1qUXZOS3NOeGx6MGVXNnNxQkNQUi1ucXB2alBEeFN2R1FvYkZzZWwtSnoyMXc1X05JbzdaRFNR?oc=5",
+    "source": "Latham & Watkins LLP",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Watkins Advises Oaktree Capital Management on US$330 Million Strategic Financing for Sharon AI",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUV3SzQwWktrN2sxX0tHOUtXbXZOZmE2RkFoY0F1MHpiQkVkV3ZqUTRXUkJxZTVSTmhjNjFycHFPSnk5b18zYzc2OGZYNkhoMlJWUU9LVUlXb1VNUnluRk5IQkFZYWJRYTZMaGRzRVdGMVpmWlF0U0VRbXNYcWFTR1hfeFlsZkc5RlBNMXN1MGhWOG1qbG1EcEpYbnpmdkMyOXFtTnhPYmxqSkJ2WERMWWFxV3hGZWpzSTVmOUpB?oc=5",
+    "source": "Latham & Watkins LLP",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Latham & Watkins Advises Entrust in Acquisition of PlainID to Build the Enterprise Trust Layer for Agentic AI",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLXJKVXVCV2czYk9FSjl4ZjRCLVN3SjVzR2NFdktqU2c5cFQwbmVLS3ZwZDhXbC1LWC1kREg3SjdHOF9FSndSMnpXMGxUS1RMSk5PSzBydzZ3Z3RHbEJnNGt1YVpqMEc3dW5jV3dScW9YRUt6ckRfckpQa0VsMVNPTHdOenphWms2dERfWElUaDZrbHQ2cHd3Z1FYbGN6WFNGQkdPQzgwUEpMUXpiNkVwTTZ4RmE3NWZfbUJFOTBFSVdXd2Q0UjB4VmNERXE?oc=5",
+    "source": "Legal Desire",
+    "date": "2026-12-31"
    },
    {
     "title": "Latham & Watkins Advises Commerce.com, Inc. on US$380 Million Acquisition by Haveli Investments",
@@ -147,37 +165,49 @@
     "date": "2026-12-29"
    },
    {
-    "title": "Latham Expands Energy & Infrastructure Transactional Practice in Houston",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUWVvdXF5OFZOQVdGQ0NEdlFPejY3bnVhal9tbXE0RVh2bGM5dkpaNnFsaHpSc3JNek5xclk2RUhJZlJFaGhheTZQckN4Ni1QcnlkVnM3M0ZZNGQtMEdyOVZ2QmZrTFlQOGdzR1JWVUdPZ2tkaGNqVFBJenJaejlfOWNfc01QX19jZm9mczZfY3hER3hLZmI3SDhrRjlQeEE?oc=5",
-    "source": "ABF Journal",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "SCIH enters into an agreement to acquire Reddy Ice",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWHI0cXhDSy1aQTJzbVFzOUIyX1JzZGtULWtzSlEzRjAyblFHYmR1NkZvSEVUbHhmVm1rVld5Q2ZCaFVGdlRkUWw5bS1JNERsa2ZobkpHeG5lMDhGLXJMZHJlWG9PcWlFel9XUWdfUHVJaF9EUldkUW9Qc25GLW1rWG5DVHFmb2FfaERwWlQtN2tMazN3YTZoc2t3UlZ5dw?oc=5",
-    "source": "NUFFOODS Spectrum",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "Latham Advises on Green and Blue Refinancing for Aguas Pacifico Water Pipeline",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ1lMUWZMcUI5cjZuSDQ5bnc2RDNtWnlncmRIemdhT0lqMEdZZWZPYzVkZHU1Y0lZMFFYQUxkbW1IdVpZUWlDMWl6UUh2NEpkQTBxNmxnSTl2bzFybWo2M3hpcGxXdlFNbFRJbFpQNWFkdmppM1lTTDlybXR5NlpVY0w2V0JITXI5TDl5bXYzVHBBNVBFVmhrRzJMeEhsZnRVcUhGYngtZnNKNFhZM0lwVE1iSQ?oc=5",
-    "source": "Latham & Watkins LLP",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "Medical Properties Trust Completes $866 Million Refinancing",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPME5lZVc2UUl5ZmRnd2Y5V2R0TjR5VEZ6U3lGUURCcVIxelZHRkJDTHlsNTd5UkFlQTdLYjloLXEzZmV5RDNYclVhSHNTTmt2ZEtVNE1BR0IwQy1ob1RpM1Vtdzl0QVF2TFpKRmF5RkFKUS12MFd3WlNoODZsdTVZYXMzWTFicGFGc2VoalhpRTB3Q0x3M2lNaG9n?oc=5",
-    "source": "Gotrade",
-    "date": "2026-12-29"
-   },
-   {
     "title": "La MaMa Experimental Theatre Club hosts premiere of Allegra & the Cello, in Movements",
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53UlhhS2dNSnNKMFR0V1lfZWRhakZWSkVPNEphVGtwRW9PdFdnbGZ0cGx5US1ncERneXAta3k5eVIzTjVxSFlCNWZQZ0JWcC1ZVzVWV1pTNXBjbi1qX0M2ZzItNlo0VzZ1eTl2SnhabC1QQ25wZ210Tw?oc=5",
     "source": "Caribbean Life News",
     "date": "2026-12-29"
+   },
+   {
+    "title": "Cogent Communications hires Evercore, adds $50K/mo financing directors",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSENvbkJSRURXbEhsdjcxc1JwR05DVk12VEVQYUhpSWNKbWFyMUZBazJsa1R0anBsQWl6Vzlmblh4SXVFcEVDOU45cjZnYlY3VzlyZ2p3enlyTVlqY09wM0ROcGtOXzg5UVVHRXBjUTFNVi03aHE1T242ZUIxUGdtSDZOLUZqVnpyTFdoSzI3U2FtUQ?oc=5",
+    "source": "MLQ.ai",
+    "date": "2026-12-29"
    }
   ],
   "plans": [
+   {
+    "title": "Latham & Watkins Advises Sound Point Capital Management on US$225 Million Receivables Sale Facility for Conduent",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeGtxSFQ3b1hvQWZsYS1KcVVEbjV0bmFzWnh2M29oUHRSN0cwaTZ0RmlpZ0s0TnBOd05BaElpcHZqT3VSNHdqOEg4cVlVSDVvUHBOUXZiWGhjT3NLUEpma1g2cjdSSXZIU1N3SThJVTg2SzBhaUlVd0ctb2JRblIySm1WVVVBV0ZOdEhZRUljUEFYR0FKVW5uVUU1ZUhnekZ2S09VNjJrNEkyWFVkSTBUbkJEaWtMMXJSWkpmS0Fjc0FRdG1LVzNWcTNSeDhwanM?oc=5",
+    "source": "Legal Desire",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Latham & Watkins Advises Entrust in Acquisition of PlainID to Build the Enterprise Trust Layer for Agentic AI",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLXJKVXVCV2czYk9FSjl4ZjRCLVN3SjVzR2NFdktqU2c5cFQwbmVLS3ZwZDhXbC1LWC1kREg3SjdHOF9FSndSMnpXMGxUS1RMSk5PSzBydzZ3Z3RHbEJnNGt1YVpqMEc3dW5jV3dScW9YRUt6ckRfckpQa0VsMVNPTHdOenphWms2dERfWElUaDZrbHQ2cHd3Z1FYbGN6WFNGQkdPQzgwUEpMUXpiNkVwTTZ4RmE3NWZfbUJFOTBFSVdXd2Q0UjB4VmNERXE?oc=5",
+    "source": "Legal Desire",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Watkins Advises Oaktree Capital Management on Financing of Up to US$280 Million for Stark Focus Group",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMl9UNGNHSjdMTFlOdmhuaGltV1BCVTMxQ0hQZDIzSnUycDliZERTMVRheUlmanhKbVAyalRjdWl0aTBqdTFTdk5TVkxKUWJDZ1NxeUJGSmRsbzRoX21jZE5NRXBFeE5xdzJuLUl0N05TYVF1WDR1Q0hvaWdSUlZ4RjRQckFBVWtfVjljbS1mWS1qUXZOS3NOeGx6MGVXNnNxQkNQUi1ucXB2alBEeFN2R1FvYkZzZWwtSnoyMXc1X05JbzdaRFNR?oc=5",
+    "source": "Latham & Watkins LLP",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Watkins Advises Oaktree Capital Management on US$330 Million Strategic Financing for Sharon AI",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUV3SzQwWktrN2sxX0tHOUtXbXZOZmE2RkFoY0F1MHpiQkVkV3ZqUTRXUkJxZTVSTmhjNjFycHFPSnk5b18zYzc2OGZYNkhoMlJWUU9LVUlXb1VNUnluRk5IQkFZYWJRYTZMaGRzRVdGMVpmWlF0U0VRbXNYcWFTR1hfeFlsZkc5RlBNMXN1MGhWOG1qbG1EcEpYbnpmdkMyOXFtTnhPYmxqSkJ2WERMWWFxV3hGZWpzSTVmOUpB?oc=5",
+    "source": "Latham & Watkins LLP",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Latham & Watkins Tops Fashion Law Firm Index 2026 With 10 Deals",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNlR0QnM5YmMydFY1dTFkN0VIazByb1JhQnBBUG1FcFFIUEd1bXJhWTdDdC1oY2hPLWRHTlJPWFlQSlhhUDgyekxwYWF4M2VwWjBkVjh6LXl4VlJPVlFsYlRyVHNSRHUtTzVQdWhvS1JrR19vbEE?oc=5",
+    "source": "Legal Desire",
+    "date": "2026-12-31"
+   },
    {
     "title": "Latham & Watkins Advises Commerce.com, Inc. on US$380 Million Acquisition by Haveli Investments",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSURNVHBrMENGYUxvZ1BwTTRvUzh4enBTa2UyRnNzSUtkV3hhdkpfREtqc1FqRW5KcFYtaXl6My1WSXdMVlhpeU9fbzNrbDYzTnh2ckZFRERuaG42Y1FVb0J6Tm80NklWOUlLYm92QnR3SmgtMjc0TzFGbjVzamxXSGNYMXpFQXBqdTBQSlhMQ0JVRFNvYzZiSjlndkJoNlZfU3ZPZTU0OVUxYjBROTA4Wmw3WXRQdw?oc=5",
@@ -195,46 +225,16 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ1lMUWZMcUI5cjZuSDQ5bnc2RDNtWnlncmRIemdhT0lqMEdZZWZPYzVkZHU1Y0lZMFFYQUxkbW1IdVpZUWlDMWl6UUh2NEpkQTBxNmxnSTl2bzFybWo2M3hpcGxXdlFNbFRJbFpQNWFkdmppM1lTTDlybXR5NlpVY0w2V0JITXI5TDl5bXYzVHBBNVBFVmhrRzJMeEhsZnRVcUhGYngtZnNKNFhZM0lwVE1iSQ?oc=5",
     "source": "Latham & Watkins LLP",
     "date": "2026-12-29"
-   },
-   {
-    "title": "Latham Expands Energy & Infrastructure Transactional Practice in Houston",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUWVvdXF5OFZOQVdGQ0NEdlFPejY3bnVhal9tbXE0RVh2bGM5dkpaNnFsaHpSc3JNek5xclk2RUhJZlJFaGhheTZQckN4Ni1QcnlkVnM3M0ZZNGQtMEdyOVZ2QmZrTFlQOGdzR1JWVUdPZ2tkaGNqVFBJenJaejlfOWNfc01QX19jZm9mczZfY3hER3hLZmI3SDhrRjlQeEE?oc=5",
-    "source": "ABF Journal",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "Latham & Watkins Advises Apollo in Acquisition of Strategic Minority Interest in Silicon Ranch",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGdzWElTVU9xUXFRcHhQS0dKNHlFc1lDT1NodTB2emlscy1JX3VYWTYyXy1UMUlHMGItdE9QU1FsSlk3MWY3MlR5QTloVDVIa3ZRMThUMjRWS2EtVlZWeGtjVTlscUZPVmt5dzVfb2FmYTJWN091eG1yNzF6RFZxY1pPell5NkpicGRpTTFXaEhrQklGYzhaZlp1ZXlydzVzcXB5bHZSeUdwTHNKek90RWhyRHJtd3ZI?oc=5",
-    "source": "Legal Desire",
-    "date": "2026-12-28"
-   },
-   {
-    "title": "Latham & Watkins Advises ArcLight and the North Carolina Investment Authority on Acquisition of a 65% Interest in a US$3.4 Billion Hydroelectric Portfolio",
-    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQb05zVW5XN20zX1piaGxyVHhJel9DWlBad3JYR2ktYU9sYUhRZ3FLSV9oWnVzcmN5anBtYl92TVlqdjNna2x4TzBXWDhETGVBSFhISjU2bGU2V042d3oyRThNZ185LWw3MXFvajFQRTlVbE9SbVVpUV9idV9oa2U5Y2hmU21MZy1UUGdMeGlzamNQSWQ2TllZbXJHUTBRTHEtQWdCS1ZaR2tmYlFIelhCNERnYUh0aTBDaGJUVWRlb1UwQ3RvSVhMUkJUQ1g3UHYwQV9KRE0xQ3k5amwtN01fY2tWSE1JZmZER0VBWEN4WVVwTDNLRkYwMUFiUkh1amhEUFdETnl3?oc=5",
-    "source": "Legal Desire",
-    "date": "2026-12-28"
-   },
-   {
-    "title": "Latham Advises on Apex Clean Energy Debt and Tax Equity Transactions",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV01MNjdrWG8tSU9hMmtWSFFZUTlYblhWYzZCYy1IVVlVUlZ2QmhVYUF1WkVPVUJOR2VtbzRidGt2RDJQQXIxSlZVVi1WVTJ3V2ZETUFDX1k5R1NySktJT2gxeXZ0cjVqWEZhREo4OE56Y29HUUZZRWc0a1EtSS1ZTndSMDFtN3FycUlHdFhqYWptMEx1QVFwcmpkZW5tcGhFZkpOdXJB?oc=5",
-    "source": "Latham & Watkins LLP",
-    "date": "2026-12-28"
-   },
-   {
-    "title": "Latham Advises Hibiscus Petroleum Berhad on Strategic Investment and MYR 1.5 Billion Brunei Joint Venture",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYzZEMzdDQWl6N1E1ZHRCSE82em5ucGNGNm9iU1FrcW1MTFVwRVdjbDk4NlFQcWo3dTNVQW16V01COE5xQUVPWVhlWVpGQmpxN1FkNDBJdXZEaE1FOXRwY3J1N25QODBaWGJXNGtLT2JuYWIyc2NSMWswNmV4cVJwZk4zaHd4UHdQOVBXUWxKYWgyM3ZiREVYV05qa19VaUxlNXh3a0RDWnJpYW5UaW1iTG1seE81WGZjOW1Ja2c0RHUwdTFGUGdLT2JR?oc=5",
-    "source": "Legal Desire",
-    "date": "2026-12-28"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "skadden": {
   "latest": [
    {
-    "title": "SB 951: New disclosure requirements for AI-driven layoffs",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUJ4S3I5T0Q2RHctR2F3bnhQUnhpRzdUX2RaRGgxREgxdGlVUHdfazc4WGFPTFBGRTZKYVhOUlhBT2gtaUlCeG1XWGwzQXlKWW91ZWp3LTU0c2hfN2JWTV9kZEVHTVVKYnExYXE0Z1ZLWE1pbGQwSUZBVEk2aUNYcjZ5d0w1SEhmYWFvajRLaUd5Y3poTUhKWVlKVVBaYVRMX3c?oc=5",
-    "source": "Daily Journal",
+    "title": "📣 Several High-Paying Sales & Marketing Roles in Palo Alto",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYnQwWWwxZ3hiRk5lT0EyZElaaEozeVU2S3JHRGFVOEltTlNpTGVlNklFdkg1SnhtbGtJbERPU09weEZlZ0hfaFRMSmNhRVhPOHd1NDcwek1ZQVpWQmd6Ym5aeHBTVENUSmc4aF9IWlFaZVRGOWEzYllLRnA1WE9PLXRITXBHamRoMVNFM3NzX3RVc3h4anhSSWpxVEtINXVJbG52NklSWkZNUmF0cFZqOGJ3bWh1dEJmS2hVNWRoRzRsc0ZkNng3SA?oc=5",
+    "source": "NewsBreak: Local News & Alerts",
     "date": "2026-12-30"
    },
    {
@@ -245,8 +245,8 @@
    },
    {
     "title": "India’s Highest Rs 6,000-crore Arbitration Battle: Fairness of Singapore Tribunal Under Scrutiny",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcDBMLU9KM0QxS1AwUEtDcDkxVDZUaXliSmI5dXZjanllZUNMdDJqNlBZdnEyOTFTdzlNUGhkbE1FYTR3UHJ1YWg1Vm9MaUlJNUhZb3FRdkg0VlNoS3d0Tk5EZXBTc1pBYUlVdkduazduZHZ1bjBkcFB5aFpuUnFxb2tpcl9yRHd2czJLM21pSWp6VFJjX256LTJnd2VxeE85YWVXczFnTkh0eU44MTF4SG5FMjhQX1RGQkdoeE0xQkxIM2xZTXUxcXo5ZkJtXzJYXzc0T0tKanhiUXotWGfSAeMBQVVfeXFMTlJTc0tEZTJjZHlOa051UjlfX2txUXMySENwazB3ZFBBbzZrbzdqS0cyLVJXU180Mi1wU2V5YnhqQ3c2bmJuVUUxN09xY1FIc1RsMGZMWkRWMkxPSE4yd1BKWUlrV2ZPNHdoa2hCeFZYWnIxLVl6RDkyU1lTY3FxRWxGZHNrY2J3b2pzbjgtNjZqTVROZlB5Y0pEMUFTU1dNSDlUWmQ1a2Z2N2ZLM0xWTTZSZWNqZm1DeWJfelFyZmtRNTM3dlgydnpPSG9OR2sxRGRYWWZvTTdhS0JwY1cxdWNKaVU?oc=5",
-    "source": "The Asian Age",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU0NiQUN4ekU2WWRWRDB0TENqaS1PeXY0blc4Z3RSMklncG1SeTIzSXJhRkpQbFV2c3k2R28xSlU0T2tKU182WjNQMmhpSE5rUHAzUEJaX1FWMEFnWHp3Z0JjVkdjYmdRaXZJcHNlM3BtTVV2ZFExcDNQMjNWX0tZVkRVTF9yMVg5WlBiOXR0elo4emxPVkV0MkJ0aENyRjBnNDVCajc2VDNPZG9KQW4teVc3MlU2Y0x1OW82ckMtcVlsY3U4R0o3MjdWZVhaaGRzaGNSMnJaWG05d9IB3wFBVV95cUxNLVJ4ellCWHd5OVJuWE0xanZuQVN0eWxUME9OczJuVDFWams4TU5zbVpITFRzY2JSNHg5V1dpTUU0ZmdjUmFKZ1c0aXVEWnZJeS1adHhEa0o5Y2JFYW9CNnRCOHlwa29FU21zTnp6aE0wWk5ad2pPUFZCYWhKbWtXeG16ZXZyUWc0aERDNFo5WTBHckJDZHdZUzBUQVJieTZQTktVS3FEaTNVd0FHdmxZRkJEN2wyMTBsN0FDalI1OUNpajFJazVyeGRNZVpsbkJqVHFhaEQxaXR6Smc4MENJ?oc=5",
+    "source": "Deccan Chronicle",
     "date": "2026-12-29"
    },
    {
@@ -256,15 +256,15 @@
     "date": "2026-12-29"
    },
    {
-    "title": "BRIEFING ROOM Private equity value creation",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWGhMSlZkY2w1N1hLQ1dUdXVaZkxDWTlnRDFrM1dkb3ZzRE5ERmlFcGx3RFRGNVkxSW5BcV93eXVNM3VlWDAzNU9WVV8xc0pMTFlZWms2eGFHajl4V3JKdmF6Sm1vczdtcGpSd3hBZW5HUFNRanBabVJXaFgzLUFQQnBMQks?oc=5",
-    "source": "Financier Worldwide",
+    "title": "Commerce Launches Section 232 Investigation Into Battery Imports",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SS3l0ZU10Y1pNVkhUZGRGN01fX3VidVZ3Z1VsU1BOQV9DdW5hQ2ZBQS0zTy1wZV82a1JwaEtPWkFhSnhyNjBsVmJrbnN1Zjdya1RSSVdNQmNEaUhhSndxVnRHTmthZkN1cDk1LXZubzJqMHBERF90RWRjdko?oc=5",
+    "source": "JD Supra",
     "date": "2026-12-28"
    },
    {
-    "title": "‘Reverse Acquihires’ Must Be Reported Under the HSR Act, According to FTC and DOJ",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRmVVREdZQ1BJWkw1X3M3bzdFdGtNLXFKaWZqWFFGTThuRGprZzlPSFlLZkJySHVwcDNYSndGWFNzQVNhY0lrdGZ4OWg1bTZCZ2VKY0pvV283ZFVLclk4dWdmWGVocmM5N052a2FyaXRFSHFwcE9mRTlSTGY2SWNKckgwQmQ?oc=5",
-    "source": "JD Supra",
+    "title": "BRIEFING ROOM Private equity value creation",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWGhMSlZkY2w1N1hLQ1dUdXVaZkxDWTlnRDFrM1dkb3ZzRE5ERmlFcGx3RFRGNVkxSW5BcV93eXVNM3VlWDAzNU9WVV8xc0pMTFlZWms2eGFHajl4V3JKdmF6Sm1vczdtcGpSd3hBZW5HUFNRanBabVJXaFgzLUFQQnBMQks?oc=5",
+    "source": "Financier Worldwide",
     "date": "2026-12-28"
    },
    {
@@ -274,31 +274,13 @@
     "date": "2026-12-28"
    },
    {
-    "title": "Commerce Launches Section 232 Investigation Into Battery Imports",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSEVJTEdMVzB5VWVNMklrR3BJcWtSTlNlNGtXZmJPZmVBU2JsaUF2RFRPdVlDeUdpTTZDc2k5OFBYSFZVUnYxaXV2YTI4azdGZnNYXzVrdFByNzZvcTFrcGJ4NjFsN0RySkdMUjNYNnVvZ0dReERIazhsR3QxWVNhVFlqZEh5VFBLVnJKc3RjYXlnRU9WcnZoRG9NRGtudw?oc=5",
-    "source": "Skadden, Arps, Slate, Meagher & Flom",
-    "date": "2026-12-25"
-   },
-   {
-    "title": "Underdog and OG.com Sue to Block California Gambling Laws",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sYjlwdkE2UV96Q0Y1c2FJNkkzampDVXlzM0RLYjZxRkQ2OHVNUGVESkZycW9sZDFvMXh1WFlsUXl6a2c0QkRwTUsxSkxCNEFIRVFhY0steHdCa1hNNUxtNXBzSjhYS1VsRGc3X0NpeGU?oc=5",
-    "source": "DeFi Rate",
-    "date": "2026-12-24"
+    "title": "$20M VSL Pharmaceuticals probiotic class action settlement",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcjM2QlJZUzk0M3lCemI0N3hxT3dreUZ1YTVHR3d4ZHFQQXR5bXIxeVBWTHVrNU15ZDVKLVVwZ1hVaC1BZ050WkI4UVY5YWNyN0NueVFobzhsV2VLeGRxbHUxLWtKTXVpZVE1dllseGtqV2hDdGJIYndiMERSd1kyX0pGVHpQUEQwenVSNmN6S2FRd1RxMllKMV8wLXE1aG8yMmNadTMxVWJZUFNZTlJjZjZqNU5QZDF0N1F2MzZsd2FUV0E?oc=5",
+    "source": "Top Class Actions",
+    "date": "2026-12-28"
    }
   ],
   "plans": [
-   {
-    "title": "SB 951: New disclosure requirements for AI-driven layoffs",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUJ4S3I5T0Q2RHctR2F3bnhQUnhpRzdUX2RaRGgxREgxdGlVUHdfazc4WGFPTFBGRTZKYVhOUlhBT2gtaUlCeG1XWGwzQXlKWW91ZWp3LTU0c2hfN2JWTV9kZEVHTVVKYnExYXE0Z1ZLWE1pbGQwSUZBVEk2aUNYcjZ5d0w1SEhmYWFvajRLaUd5Y3poTUhKWVlKVVBaYVRMX3c?oc=5",
-    "source": "Daily Journal",
-    "date": "2026-12-30"
-   },
-   {
-    "title": "‘Reverse Acquihires’ Must Be Reported Under the HSR Act, According to FTC and DOJ",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRmVVREdZQ1BJWkw1X3M3bzdFdGtNLXFKaWZqWFFGTThuRGprZzlPSFlLZkJySHVwcDNYSndGWFNzQVNhY0lrdGZ4OWg1bTZCZ2VKY0pvV283ZFVLclk4dWdmWGVocmM5N052a2FyaXRFSHFwcE9mRTlSTGY2SWNKckgwQmQ?oc=5",
-    "source": "JD Supra",
-    "date": "2026-12-28"
-   },
    {
     "title": "Commerce Launches Section 232 Investigation Into Battery Imports",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSEVJTEdMVzB5VWVNMklrR3BJcWtSTlNlNGtXZmJPZmVBU2JsaUF2RFRPdVlDeUdpTTZDc2k5OFBYSFZVUnYxaXV2YTI4azdGZnNYXzVrdFByNzZvcTFrcGJ4NjFsN0RySkdMUjNYNnVvZ0dReERIazhsR3QxWVNhVFlqZEh5VFBLVnJKc3RjYXlnRU9WcnZoRG9NRGtudw?oc=5",
@@ -330,16 +312,34 @@
     "date": "2026-12-21"
    },
    {
-    "title": "Skadden Adds 3 Partners To Asia PE Practice",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObTlMT0trOG5kZ19YNE1NbUxSYUw5ZDFsMlozamJGUUZoSTRfSGotclRXM05IQUdWdmVJdjFqYlFlYkRiWGQ5cWVvaF93NmNCaWR4QTBybm5USEhwZUY4ZUJyQVJmek5ZOEYyak53eFJfR29tSG1LNWdaQ3I0S1ZBVjdCenZpQ2h5RnQwclZOaE91QXfSAV5BVV95cUxQOUNDV2FXdFBKT1p3aVZqLThlUUVDTmpKMzR0QUx0Z1NIRmRYbWFRclJMWTlUMXBRUFc1R3Fyek1hbHRyTWt5UHhIeHFPMTJvWFJvNC1IMHJfbHNVaF9R?oc=5",
-    "source": "Law360",
-    "date": "2026-12-21"
+    "title": "Skadden Salary 2026: Associate Pay, Bonuses and $7.01m Partner Profits",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aaEtycm1ycFBzaE42eFJ4SnFVeEdvUl9DOWc3WDgzVjJ5UmtaSkpvY2xqWHJaYzIzOHdhRUZIZFFYOXU2dUlJUFFXZmVRTWVC?oc=5",
+    "source": "Legal Desire",
+    "date": "2026-12-20"
+   },
+   {
+    "title": "Wilson Sonsini, Cooley, Skadden advise on Character.ai asset sale and Disney IP deal",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOd1pOaEdZR2FBQ2FrRzZmbmwtS2V2dkdXYTdmaDUta2h3M245TkZTY1NRQVB3M2trY2lGUUtfZmhtSS1GTVdnQVlCRW1HZ0JpS2tNb2k2WV83dEZHLTZ0RHYzQm1fX1czNHRDNkRDbzdBRjFlMFdzNTYzYjNvbDFfV2NaVGl4Y0thWUNqVTVDMVRZMm0zTjVZTWhaYmF2WnZHaWc0S3RiODN3UmVTaFZLLS1XWnpMNzF3bV9xNms4TEE0cHNIUU1RUk5LSlV4Ny11YVBWb21vckJRa0hlMWhPMnNxNE5BTTJzLWfSAe8BQVVfeXFMTkxxMHdQeW93bmpJTXFNbWZPeXVveUNuMkdINXRyQm5VY0ZXSXFPaUhyNHk1VmdUZ2tKVTh3aUtSYXdFT2xRY0NILU0zT2JQSUMyeHFTai1OSHBmaGhxWHNTTzZvdDNxTk1nOGFRVUpjaG5zM19ZRTBtdEZqQ1Vhd3gyNnV2dExOcGxOa3B0cnZmMFdodlJYUUNxelhhWE1ReWhYYXBWaE9OSDFETDZnY0QyRlZuN3h3cHBiYklWYkJOVEJ2ZXBFalZ4M0RMVUQyMUk2eEpaOUlPUTZhVlhrUTB2MjlNQXh4ZXE5VVJqUjA?oc=5",
+    "source": "ETLegalWorld",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "NYU Law launches program to study how AI is changing legal practice",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ3FqOU1QU0xKcmVqeW9EdVJ5aHNCMUowdTNwcm5fUU11WnNsN2N5Q2djMnNlUzU0QWhSck5jTW9IOE9raHEzLVdOVFJYMTRrdHBDU2dlTDVBMXlYcmF4UmVtVnZqY3dKZExsb1BCNG1oY3dPOWVxMUtJTW9hSkZHRjlwSlUybGhqVGdhRmZmQXlaakxl?oc=5",
+    "source": "NYU School of Law",
+    "date": "2026-12-18"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "cravath-swaine-moore": {
   "latest": [
+   {
+    "title": "Cleary Gottlieb Salary 2027: $235,000 to $455,000 Scale, $155,000 Bonuses and London NQ Pay",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vOHgxc0FJV1ZaX0xVTmsySGUzTG9hUWMwTUJ4VWV1WkNnVnU1ZUtrS1VoS1ZxZG1XQ0xfdjRXZ3MxSFRNenp2VEJEVmcwMGU5N3UyYlpBeUl1UTg?oc=5",
+    "source": "Legal Desire",
+    "date": "2027-01-01"
+   },
    {
     "title": "Gibson Dunn Salary 2027: $235,000 to $455,000 Scale, $155,000 Bonuses and London NQ Pay",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92VUM1ZDVwZUZMTklVRDVCOWtrdWZBdHdzSG1UYXJGSGZ0OXczak1veVR6bUxWejM4dGJtckFtdTQtYUVBSTV4QmFwS1hudk1RNEZ0STdB?oc=5",
@@ -383,36 +383,30 @@
     "date": "2026-12-27"
    },
    {
-    "title": "Sullivan & Cromwell Salary 2026: Associate Pay, $155,000 Bonuses and $7.57m Partner Profits",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RY2VUWTlmTDVhQUp3ODEya3JJMlcxbzBRVTBqWWdDNkxuR0RFZm5nRDRyRjRvMlVWMlNWVF9oMjkycUM3dS0tS3JLc0R5dE5PNnZJSGcxMTdCNmJaMGc?oc=5",
-    "source": "Legal Desire",
-    "date": "2026-12-25"
+    "title": "Nigerian Billionaire Adebayo Ogunlesi still searching for the Harvard assistant who accepted his late application nearly 50 years ago",
+    "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNckE1Y2hwdlFxX05MeF81ejJMWVFIR245UU5vbUE0QjdPM3l4M0pEQ1FLVEJxTV96NzVDVVpMNTNXeWpXN0oxN2NQbTJxdkNTMUhBb0plMnFpdjcwaU53NjVLMmlYRnk3R0N5RWpkVG9iTmxGRmo3b3lFWVZvdjdNcHBtTVdQMzQtM2o0c2lEWkk0MmVPY1lFVHJ6SVFueS1HWUNPMWxSS3RsY1B1NTA4ZThZMlF6WGhwa1luWmkxTURkREcwNUF4bFVKWXd4Vmd4RlBBcGJPSGl3QVR2QUtvdnU4cE1qUkUtTzF5NWVIaW83SWRsTm10N1ItWVJWU1oyQko0eHpBUEdxdDZsOERGc2phYUJKLUtuR1F2MjRrSmVkaHpEZFHSAasCQVVfeXFMT0VVWmpWNUlIVWlzZVpzM1ZnUFl0N0JUZzkxdHpLMWEwd3kxdmd2Q0s4NGYzNGFtMHZNRkhRTDdqZGl2NnpMdmYxWEs1Q1hDdTNPMVBsVF9tWWt1b1RBTWJMUjdBZU9DYWpKa19LMzV2U1pNNHNDcF9MdXNyNlYxSnBiV0dQbGp6cmJ3Tkc2dEJVR2NoLURXS08zcjhLc0hhczZ0ZmVXSE9EUkF3b0thMnNHNWs1TkRmTXU1dE5pVzRmX1JISmxCWmxDZ09tMC1scm1fOGVmZkVZeTc4VmhZYzBHMEFwVFRSdGg2N2NEZDZYRWlmaV9wZ0l6b0gwU0FHai1lVXB3VXF5NDM3Q1diQU5tdDA2eVFCMWcwRnJ3N0pqMFdBX3hSREJaY1U?oc=5",
+    "source": "Education Times",
+    "date": "2026-12-26"
    },
    {
     "title": "Billionaire behind $12.5 billion BlackRock deal has hunted 50 years for the Harvard worker who helped him",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzhWalZfLU9yYkIwSkZQU0Y0cVRhYkNKajFqWmN1cTdoOW5qRHZGbE43NnVady1DSXlvWmluSGlkbUhwVXYzRjlnaTNZU19YYUdWRWZtc08tQWh2WkxjZkQzcU0zTk9BMmRuVlZicVZuRWF0WFIzYmtITUpQZmdoc3h6aXA0dVI2eHlWczVzaXg2Zw?oc=5",
     "source": "Fortune",
     "date": "2026-12-25"
-   },
-   {
-    "title": "Biglaw Firm Matches Market Raises And Bonuses, But Associates Aren't Feeling The Holiday Cheer",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ01FaG16R2xSLWNhR1Y0Wm1WMWlDeXhGaDJBSzZSM2xjcmdxNFhnOXFZVkNhcldfZF80ME1ZMXg2MjBfcEQxWWg0SENYY1ZOOHJxT2FrNTN2d1ZERkF5bXM1QlZyS2FjVWZSWEYxSTlXdUhDeDJNUExLWnBLNHdaSXdvSzNwUXNITEZrVS1MejUxMzA2Q3Z1RG9RVDAzV1FzNnU0djMtOVhhcTJCSVItRXJSVDhyb0VQZTFDZlB6RG45ajg?oc=5",
-    "source": "Above the Law",
-    "date": "2026-12-24"
    }
   ],
   "plans": [
+   {
+    "title": "Cleary Gottlieb Salary 2027: $235,000 to $455,000 Scale, $155,000 Bonuses and London NQ Pay",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vOHgxc0FJV1ZaX0xVTmsySGUzTG9hUWMwTUJ4VWV1WkNnVnU1ZUtrS1VoS1ZxZG1XQ0xfdjRXZ3MxSFRNenp2VEJEVmcwMGU5N3UyYlpBeUl1UTg?oc=5",
+    "source": "Legal Desire",
+    "date": "2027-01-01"
+   },
    {
     "title": "Gibson Dunn Salary 2027: $235,000 to $455,000 Scale, $155,000 Bonuses and London NQ Pay",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92VUM1ZDVwZUZMTklVRDVCOWtrdWZBdHdzSG1UYXJGSGZ0OXczak1veVR6bUxWejM4dGJtckFtdTQtYUVBSTV4QmFwS1hudk1RNEZ0STdB?oc=5",
     "source": "Legal Desire",
     "date": "2026-12-31"
-   },
-   {
-    "title": "Paul Weiss Salary 2027: $235,000 to $455,000, $155,000 Bonuses and London NQ Pay",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HVFRad21meHRXV2Y0WUtvTWRzSVdrSjlpNHZ6amlHdzFCazRpQ21kQ0dfNFVkR2pKMF9MNWlBckNNaDdvZUJkWkxlc1ZVVzRzV1hZWQ?oc=5",
-    "source": "Legal Desire",
-    "date": "2026-12-30"
    },
    {
     "title": "Top Lateral Moves of 2026 in a Year of Unprecedented Migration",
@@ -441,7 +435,7 @@
    {
     "title": "Boutique Law Firm Bonuses Hit $275,000 as Cravath Outgunned",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORW9YQWxSbE5lUV9mVjRGaTk4T08ta29FR1ZNTENpUTBJM1RsQWptUUg2YXN1T2J0SGdWWFhOVlhGbzlEcXV5VDJHaV83SDd1T1dLeXBwM0o0SGZZUXBsZzhXNk5GSUhqQlFfd0FFY05qMi11Z2ctRnhLejd6X3ZFWU5qVHVVdGdPamc?oc=5",
-    "source": "LawFuel.com",
+    "source": "LawFuel",
     "date": "2026-12-20"
    },
    {
@@ -451,7 +445,7 @@
     "date": "2026-12-20"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "sullivan-cromwell": {
   "latest": [
@@ -492,16 +486,16 @@
     "date": "2026-12-27"
    },
    {
-    "title": "Sullivan & Cromwell Salary 2026: Associate Pay, $155,000 Bonuses and $7.57m Partner Profits",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RY2VUWTlmTDVhQUp3ODEya3JJMlcxbzBRVTBqWWdDNkxuR0RFZm5nRDRyRjRvMlVWMlNWVF9oMjkycUM3dS0tS3JLc0R5dE5PNnZJSGcxMTdCNmJaMGc?oc=5",
-    "source": "Legal Desire",
+    "title": "We will expand our economy to $460bn – President",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2NiaWVlNWs0VktJaTFnQVJZQ3ZlRk5JSDJxZk53aDh3Y1c3NnJPbTd6aWtRVXhkMldKbWdrbjBOdW9kYTQzZlRnWWt2RkU1QkpmeXFra0FUQUFLWDcwbkFrLWVSUXJONFNadkJUQzVfMW9WVjRHaGhoeDlQUkVOLXhsajl4X3NPSm5LR2pjR1ExQWd1YzN3?oc=5",
+    "source": "Qalampir.uz",
     "date": "2026-12-25"
    },
    {
-    "title": "Germany Changes Merger Filing Thresholds",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU09rcnpOdEpsTElHVUJTQ1JIaEdqYmRtNnVQLUpwUkZwUXZiZ2ZDR3NKWi10TTd4Y1JZSllFbi1HSkpnOTlGT0t2MjVCUlRnVXBma3FGUlYtdDJkYXFuT0Q1ZmMzOWZhU3RVZ2Yta2xCVU5MTGtDTEhuelh3Tk91ZlM3NTVRYVhqV0cyc2VTSVhUNHpZbFRUaQ?oc=5",
-    "source": "Sullivan & Cromwell LLP",
-    "date": "2026-12-24"
+    "title": "World Bank offers Uzbekistan 10-year cooperation programs worth $10 billion",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYVJPS0Fla01ER1I2T2tNLXBkVllpSHV0U2ZYdWI2a1FsVGR3UkN2U0pPMlJrbk9vV2pWc2RZLWdpMUZhR3hWS3F1M3dSN3U3RUlQUFB1RHlENHdXUXZ2bmdzWV9nYmlJd25NRkhXTHJSczFnWlZ4NmpjNFc5bXlaWEh5UnNGWHdLbzVmTS1EOFkwdlRJV2tZeXlrRWtkSWVOdlFXeTFycjhVMHg2Y2VYR2lYNGo?oc=5",
+    "source": "Kun.uz",
+    "date": "2026-12-25"
    }
   ],
   "plans": [
@@ -515,6 +509,12 @@
     "title": "Top Lateral Moves of 2026 in a Year of Unprecedented Migration",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaV9Fam53T0U0OTVFSzRJZVpFbEw2YWc0b1R5U2dJR0lZejg0T0tzM2VybnJiaENwYnJIYjFSZTF5YWNXNEtpTWxsWm5zNE1KTG5KUU1zd1RMQnR6bUZJQmFvU1ZCbUdVWVc3bmhmUnp2QldWUTJiSmo4ei16YXNmekQ1azdtZEl3THFVRjUxdTd0a1BaUmIxdDkwTXFKbUxPWmlqSHNlU2ZqQ2RHS2p3VGNPV04?oc=5",
     "source": "Bloomberg Law News",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "Surpassing Growth Rates in California Markets: Law Firms Are Heading to Texas",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdUJITWNWVmhXNVJxSEFMbzd1WTE1V0hFNHR6YnpJRzV0T24yWTdQaWlaUG1wVEd3WHNiZVhlQ2YxLXgzNVAxWGlxN0tITmxEOXZHbnhOc3VFSmJyNmZXa3J4cWNCcUJ1eVpnVzRIWURrTThFQWZ3WDBDc1dJMEhTX1dHMUNwc0NPZFFvcVlpdzZqNklMNFY0OW1qQVdSb2VST1VKZ3FJSFBFVEJYT3dXcVN2cUtITV9Sd3JsUw?oc=5",
+    "source": "Law.com",
     "date": "2026-12-29"
    },
    {
@@ -546,15 +546,9 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU09rcnpOdEpsTElHVUJTQ1JIaEdqYmRtNnVQLUpwUkZwUXZiZ2ZDR3NKWi10TTd4Y1JZSllFbi1HSkpnOTlGT0t2MjVCUlRnVXBma3FGUlYtdDJkYXFuT0Q1ZmMzOWZhU3RVZ2Yta2xCVU5MTGtDTEhuelh3Tk91ZlM3NTVRYVhqV0cyc2VTSVhUNHpZbFRUaQ?oc=5",
     "source": "Sullivan & Cromwell LLP",
     "date": "2026-12-24"
-   },
-   {
-    "title": "Latham & Watkins Salary 2026: Associate Pay, Bonuses, London NQ and Partner Profits",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40dC1ZbzZ0Z2xFN2tYbzRUMmZGTk9UTU0yblU4QVpyT3RXY0xmUFV0dUpsNVFDaW8tc2k3STNyRFZOcml3SnZ3Q2JtMnBFdXlZc2ZySmpyRGpVQQ?oc=5",
-    "source": "Legal Desire",
-    "date": "2026-12-22"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "gibson-dunn-crutcher": {
   "latest": [
@@ -571,9 +565,21 @@
     "date": "2026-12-30"
    },
    {
+    "title": "Santa Monica Leverages Callais Decision to Challenge CA Voting Rights",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQnItODEzQkNnTmR0SWZmbWdnS3JmY0MxNmFidmpqU0puS3J5OTlKMEtjVENwb2ptWkFRR09meE9TNFZRbWQ3MllSSUVTNkJqdDJPalhKazhHTG1KcVZ2d0V2TnZRaExQcU95amFkOXRMSUZUU1Nhc3BQNllDbERyNXA4QnNHNHhjMm9PSDJGSlBzVUpsdUluVnBZRVJzYndZeVd1RGVBai1IU1pIblVYUm5R?oc=5",
+    "source": "Santa Monica Daily Press",
+    "date": "2026-12-30"
+   },
+   {
     "title": "Top Lateral Moves of 2026 in a Year of Unprecedented Migration",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaV9Fam53T0U0OTVFSzRJZVpFbEw2YWc0b1R5U2dJR0lZejg0T0tzM2VybnJiaENwYnJIYjFSZTF5YWNXNEtpTWxsWm5zNE1KTG5KUU1zd1RMQnR6bUZJQmFvU1ZCbUdVWVc3bmhmUnp2QldWUTJiSmo4ei16YXNmekQ1azdtZEl3THFVRjUxdTd0a1BaUmIxdDkwTXFKbUxPWmlqSHNlU2ZqQ2RHS2p3VGNPV04?oc=5",
     "source": "Bloomberg Law News",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "Gov.-elect Phil Weiser names state’s first-ever chief housing officer, plus picks for CDOT, DHS, insurance roles",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTk9YWGdFR0RITWpaT1FwakRUTzVuRzJ4cHFXUDBhd3IxTzJub2tpMnY1ZlhDNVA1cTZrd0Ryb3QyeVpFUHhiQWVOSDFPUEhOS05tdGN4Tkg5YW50S0xvQW1OMC1rNXB3WnZEdUZBWm0xVDZacExETExyamYxTzVsZG8yVUJOYXk3NzRGVmRMUWVTYlhS?oc=5",
+    "source": "Greeley Tribune",
     "date": "2026-12-29"
    },
    {
@@ -589,21 +595,9 @@
     "date": "2026-12-28"
    },
    {
-    "title": "OCC Opens Case-By-Case Review Of $1.3B Stablecoin Expense Buffer Before January 18",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQlFJWnBYaEdseGRDZGt5ekRDZUV2YW05bkJkckFENDE4TXdYRzIwd1h5WS1UWGd4LUFyVEdiTkdMWDRXeVZHNzFHNm41UWFNekJ4bU92NnVGM3JZTHZjaG5YX19QczJ2c3lUNVgwQjI4cVBiT1o1dHV6M3REYTVkdnFVdVRMVmpWMHl6bGRsdEhTTEIxWVJ3YWtLMTZReFVqYTJIbHo2bnRVWGJ4c2dtYVRYYU1LcUhseGJEWmd3?oc=5",
-    "source": "OneBullEx",
-    "date": "2026-12-28"
-   },
-   {
     "title": "David John Debold Obituary (2026) - Clawson, MI - Gramer Funeral Home - Clawson",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRlZvV2ZHdmRjWmV0Q2RETWRTWFpsZkpxLW1hZ2FOZDF5Tm1jcEpBRnFqYWsxdkIwSGVIU3RCNlpFOVZQaDVUTDc0Zk1nOWExRVZTcV9TQ085SVBOeVZ6ZE10Y1FoblZtRzJOM1A3cWlueGlaM3JEZ3dLQWUtUkoyZg?oc=5",
     "source": "Legacy | Obituary",
-    "date": "2026-12-27"
-   },
-   {
-    "title": "OCC Finalizes Stablecoin Rulebook With $1.3 Billion Expense Backstop Effective January 18, 2027",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMHo0b0xwY3BVY19yTFFVUVhWSktyOTZFVnNzOFE3M21jcVV5MUM4RWtMeXp6dDNkNU5JTjRhMnkwWWtHMURGTkp5c2FxeXAxQ1EwYTJKRG50YlNWaXFINkRLZTlvMTNwZkFmajVUOGRySF84MV9vNXFvMHZ1cklNTzBpLUNVSHAtbU8ydkVsS0Nta0ZRSnZ3MzVleTh6MTdUU2dhVzhxcWZSb3pSeGpxTldHaXpFdU9PQ3ZWZWtXcHRMMF91Qkx1RVpYYjg2QQ?oc=5",
-    "source": "OneBullEx",
     "date": "2026-12-27"
    }
   ],
@@ -627,6 +621,12 @@
     "date": "2026-12-29"
    },
    {
+    "title": "Weil partners vote to formally wind down Wall Street firm as Sidley in talks to mop up 200 staff",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEdqSWRZS0ZqTlNCMC1WTWljblA4djl4ajhyVkFqckpvUHFLcWhiamdrN3VTS1E0ZGNzcWVmRmJDVXg1YS02U2xJUFZBYjVWU2ZXUHJxN2l2NzZ6S2p3NzFoUU45YjhwVjFySUZUMVFWQXFfd2x5aWtPNHFzbm5vUXE1SF9ncjdIbGc1VnhmRFMtb2FuRXNlZERWbGU1MGVBVC1JWFoxS181dnc?oc=5",
+    "source": "The Law Society Gazette",
+    "date": "2026-12-29"
+   },
+   {
     "title": "Weil trainees rescued as Gibson Dunn prepares to hire dozens of lawyers",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSnNMQ2xnQ19LY2kxSHhOT2lrQWk1Y0p3RWlXSlVpRUNIX2FrRF93UG5yRHBvVEVCNmZJUDhSV3lpQXpadGtqSEZ3S2ExS1hRc21FRFQ3cEd2LTVMTm52Wlg2ekdXZGwyc1hTc01LZ0FvUVczS0ZXUkljSTNucF8xRmxxQnhGeTFxSHZRTFhtek8tTlpWS0Y2dmNSUlQzVzFKWllFaGtVSFJPQmExcEdJODBwenBja2xxUWY2Rmhn?oc=5",
     "source": "The Law Society Gazette",
@@ -645,22 +645,22 @@
     "date": "2026-12-24"
    },
    {
-    "title": "Jenner Adds Ex-Gibson Dunn Atty For Financial Crime Work",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON05nMnVWXzBpR2wtZWxpWFBqU3BsNUZFQkp5VDN4MEVxd2tocjJoMXl6VjNKMi1tblVTV21xVFhCQndHVkRqVkxlMVpVWDc0Vm9adkMxazEzU2RZYmhpcTQ1b2JtdGdHcGpBUDVnamNSNTZRYzNIMnZqUGUwam1FS0lSVW1sY2JYX3l2UlYtUFYxSGpXYXM2bWI1WlZKQ3E5QXBsNdIBXkFVX3lxTE1qRmoxMjJZWGlaQ2F4N3ZZZDRGWVJlN2MyUUJfdldnUUZ2Y3ZVOFF2dFo0NVhaVVVpeUV3bTJjT0lmUnhYWjcwMVlTS0JvYURuSS1uVnBiSVI0RGJlQWc?oc=5",
-    "source": "Law360",
-    "date": "2026-12-22"
-   },
-   {
     "title": "Gibson Dunn promotes 46 to partner in second consecutive record round",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSFNvaTl0a3FFSXlodHZiTHFqYWtxV0pxbWhYdEZJNUlkenB3UzVYZ21INkM4eHlJcklLYWhrOEZqOGY1SVQ2MzJKc3hpQVRQOUdjQ2NjbkhvTDRhN212OXdxYTN6UFBpR0s0UTFkRkNtaTB0bGtyam5ibF8tSkFrWHRHSDhfYmNTeFNaRTJfWDl0dmZzNF9fNFdQdXBFOHNEQ3lkNGQ4UUE5b2RYTUZCcWctVUtXR3c?oc=5",
     "source": "The Global Legal Post",
     "date": "2026-12-21"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "sidley-austin": {
   "latest": [
+   {
+    "title": "Blackstone and Halliburton Said to Invest $1 Billion in VoltaGrid",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc1d6eDYybGlkYmUxZUh2YXhHRTEwLU5PTk1LSzd2RXk4amVwbUZyV1NpOGJqdjVQajcyYzVJMVdUNXZPdWlMSXFKLVYwNVFPakdHN1Z5aXdVVHR5VFdUM2NHc3RQVGx6Y1lvcDNiSWZZVHIwMkFvVTNTY3VrRzUzNm53ZWh4cFM0NjByQTFKazRMQXVPcjRMWjBnTQ?oc=5",
+    "source": "EnergyNow.com",
+    "date": "2026-12-31"
+   },
    {
     "title": "|VIDEO| Close Out 2026 and Enter '27 Watching Critical Closing Moments in a Trio of High-Profile Trials",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWHo1TzN3MDRlT1VNOXVnMmNMM3VmQkNoc094MmROXzQxVVJoei1LRVBLRkZxMHhWLVdlRUQ3NWZqRWtsVzZXWmY3UGFLbjFRcEczRUNIU3ZkajVQdVpPRkY5MUExUk9DazRxa08tMTFjR0NDRWNFbk1kVDNfVzFEazk5MEEzUzlUcDZrY3FScDJfME1JTEhPcl9od0J0Y0s0SkJ4MUQ0Q0F5cndQX3J1bERpMlVIOUlKTjFuRTNB0gHOAUFVX3lxTE5KZ0RDVHdYVnlHaXJhZllwaWpYckowbEZ3Qkx5QVd4YnczQkZqTFN2Z0wxcGIwWExYM0p6NXlaUnhpdkptX1hzWjRMTUhUVjVSMVNkZjRVLURuRDd4eEg4SVY1QnVLb2lNZDFVMnlXc2NyTWRSRlM5VEl3ZGVmRjFqS2RwenpJRmVEVFZfUkozQnplWTdISG5nOXQ3TWZQSE41OWpYa0tHckhJZldrTC1rSE55UmR5SEpoSnZaOS1lV2ZrcGhJQUYwYnZReVVB?oc=5",
@@ -692,28 +692,22 @@
     "date": "2026-12-28"
    },
    {
-    "title": "American Council of Engineering Cos. Lobbies on HR 1 Tax Credits",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83WWF1R3ZKU2k2UmRPLWQ5dTNyMzBhRDNxR1p2Qjhsb2lrSndaSElWZ01vTG1jczNUVC1fUVFEcXNudVo0Y3BhbjRhcFZOcjJpU2NwV2hBdWlLWWxuUDZXM2VHWG9POXdJcmxSbGFwXzNJdnBZM3hZRVRBOFY?oc=5",
-    "source": "Legis1",
-    "date": "2026-12-28"
-   },
-   {
-    "title": "Mainland Chinese firms seeking US IPO falls to multi-year low amid uncertainty",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU0p4akxkSjF6ZWdzSDdFaW84WHM0Q1hnZTN5WEJrM1h4cmU1N25nTHYyWGl6eTlpZ2QzaEEyNVNYekpkVk1zMkFTR1J5Ui1hUnpGY194OE9DNkNRbm1rQWs2c29za2FoNmFEaHVYdkhabzFreTc1dXdkbldqbGxSaWZoSEtfTVA5dzU0OWJ1OEpPa1hRMEdhMWNqaEZmN1lQamQ2eFJlajMtR002U3ZGVEJvN0RKSEcwaTRRZDJTYWg2ZkItRjF0bVg4aHRsNVYyV29UR2pB0gHWAUFVX3lxTE1PTWt0dmRGQmFIdXZWdXdxbFRfbnZkQ0N5RWJ5dlpxNTdkTmVrSnFCS0ppNzItb1Q0dVNGOGozMjR6VE0tNnZVYm1YdlNoRzhyaGJuY2VlWnBlNnFCbUc3UDJobTh0VmFyaFRzOS1rY2hSWnRfYU9mdTlNMVp2MWttOWlHTTdMLWNmZUo4bUdyQk9zZWotaXNDWUZvUm9qeTFGU2REZE5zdHVWWFVXUFUwTmhuYkIteDE3QjU3VVNTcE5JWGxMTVRXVTJlbHRkdm04eVpRbGc?oc=5",
-    "source": "South China Morning Post",
-    "date": "2026-12-27"
-   },
-   {
     "title": "COMMENTARY: Law firm recruiting's 'worst nightmare': A $5.9 million Proskauer hire gone wrong",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSFRmNUlRWjFXeHFVRk1zM1ZJNlJaaW5CRktuNE95Wk85b0s3MlBIamJfa0k3bnBjSnZ3ZEp4UjRwT01QV18zX3NmcVN1aTlkbEdBYUhLdWtreHZXQXpaeE1EVW96MDJMQmVCblF3T2M1Q1VXQVQtcm9UQmZiOExZbGxPTUFoN1dNZklqUEM5cU16X2FTenZFdVI3d1hMNDk5OGlEUWRuZUxpbW5WTGdsa3ZSRG9xU3ltOG8xOG8zZHFIclAzZldMaA?oc=5",
     "source": "Reuters",
     "date": "2026-12-26"
    },
    {
-    "title": "Sidley Adds 2 Weil Partners, Bringing Litigation Hires to 12",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORThmSlF3Tmx0dlBUSFVGWXNGSHNCbERucXpMRHNiUzF6WjdiWmtRcmt0aUxPTkxLc3RKdHBHSE05OExQWmRNMThMYlIxcE5XWEFSYnFhZzlkOTJDTllWWXVCTzVqdldBOWhVeExsQTF2M001V1A1cmtmT3pKRzIzYkd1elhBNnNf?oc=5",
-    "source": "JDJournal.com",
-    "date": "2026-12-24"
+    "title": "Eiger BioPharmaceuticals, Inc. bankruptcy",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wVjlkVFdsV3drdndpekd6UXlFN3JXaGpBZzMyVFVWNUlmMzFkakpoU2ZseVljR01YNmlQZ2gwWjctbEZ6bGp2Sk54RFgzZHA1bm9COV81MzFBZkYtMTl2RUN3MnctZ1VFSzFSY0Vn?oc=5",
+    "source": "ElevenFlo",
+    "date": "2026-12-26"
+   },
+   {
+    "title": "MaxCyte Completes $157.6 Million Acquisition Of Akron Bio From Arcline Investment Management",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZUNwYmcxdnlxdGlHa01kVkJVcV9uS3ppdEEwTlhXOEhDaVdUc0t3c1d1VDV5bENHb05CS2lpOW5vekJfanEyUmdsVWFiRElEWTd4eGVCaW1LNHNoR0t0WkpJdkNKYWxGZEU1YVpxZl9RdnJ5RWpVamhQQnY3WXdyNEVocElnQ0RuV284YW13NmY5MFRqV1BGcXkyeS0ycFg1X2JjNFR0dkZMS1FTSFZoQw?oc=5",
+    "source": "Pulse 2.0",
+    "date": "2026-12-26"
    }
   ],
   "plans": [
@@ -766,7 +760,7 @@
     "date": "2026-12-22"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "white-case": {
   "latest": [
@@ -774,6 +768,12 @@
     "title": "Chicago Law Firm Office: Each Floor A Chicago Chapter",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4teUJvWkFrV0l1VURLTGpPZFZoNjZOcDZISFdCR0hHdjQ5d05uMDZPTFFveU1KX3NDc3o3R3kwdHZMMFVwZjI0SnRMd2NfSFdDZWFzX3dwdmR3SmdPNDFjWktDbEJENGNwWWJJWlF3?oc=5",
     "source": "freeyork",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Mexico publishes its General Foreign Trade Rules for 2027",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTB5MWRNeS1zdjYyNk1oaEZLZlZ0cmY5M20zLWs3N3J4WjlvWFMzYU04Q05ma2xOaVFRWG84cmZCMzV6c2ZNQU5BVXdZRlkzUkMzNjQtb3FXUWsxOGNDaDNfa3ExeXlBcXhVYzExc0hQYmgxdUYxdXhtZHBZVVM3OHBuQUEzQ3BaM2VtLVRzRGw1VWhLa3lSQQ?oc=5",
+    "source": "White & Case LLP",
     "date": "2026-12-31"
    },
    {
@@ -823,21 +823,9 @@
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ta0FmS0MyUmxUX0Z3WWthMk82SnpRbkpURU5lQ3FJeGc3MGJCZGo5STQ0eW9iTTFfN3RLamcxTFd3VllaTlRpYktYeTFZWk1fdGg2ckJhLWpZUQ?oc=5",
     "source": "Legal Desire",
     "date": "2026-12-28"
-   },
-   {
-    "title": "White & Case Salary: $235,000 to $455,000 From 2027, Plus 2026 Bonuses",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hMnczT3NwZElGYzZWTnRNb00ydE9MM2I3WmRqTXhra1JvUlJsUHJlbTJXd2VnTVZSc1d3ZTk0eUZjMmVjQ2dDR3UzNU5USF9PVFE1Yg?oc=5",
-    "source": "Legal Desire",
-    "date": "2026-12-27"
    }
   ],
   "plans": [
-   {
-    "title": "Chicago Law Firm Office: Each Floor A Chicago Chapter",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4teUJvWkFrV0l1VURLTGpPZFZoNjZOcDZISFdCR0hHdjQ5d05uMDZPTFFveU1KX3NDc3o3R3kwdHZMMFVwZjI0SnRMd2NfSFdDZWFzX3dwdmR3SmdPNDFjWktDbEJENGNwWWJJWlF3?oc=5",
-    "source": "freeyork",
-    "date": "2026-12-31"
-   },
    {
     "title": "White & Case advises on Play’s PLN 600 million sustainability-linked bond issuance",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORFY5bjlleG1fUUJzUjgxM1pReWZSbFR0U01NQ0o1Z19wVUZGZm5QbEJFamliUHl2c0xqZ2ExTUhscVVWaTFkcWhMb09rOHR6TjQ0VzlReHhyd015cGVRMTBqS0RaYXd0Qm1VVzRKU25WUGZnbmF1VDdEbzlpRk0wWk9LVjR2NHIxVmlPMXFTWE9IYi1fcXZ0ay1zcm5Hc1I4U0FMSklPSWNxUVRUVnhUOWYzbHhDbEZxMnJyMS1n?oc=5",
@@ -879,9 +867,15 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNclBwaFh5ME9ROU9zUHVSU2FXeTg3enF4aFZEMzdjMUQ4elRfX2hXWVBUR2dlWXd3enRtMTJxZmVzcGh6ZGlOdFZWWkdSejcydk1adTg3Z2dTdmlUMFNaZGpXZ0Q3N1FpdlY1SXY3dlVfektUZXVDeTdVa3FlcnV5cnI4eHdyYXV1MDBocE5yMjUwdUFYb0dGUlRIY1hQUXR2RTJBQlNn?oc=5",
     "source": "White & Case LLP",
     "date": "2026-12-23"
+   },
+   {
+    "title": "White & Case advises lenders on financing for A$1.4 billion Gabba arena",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaWNVanFyQ3NnVk4yV3NNd0d5YkFTYmttR2JycnVCb1U2aVgySWI5cE5LMk11VXBWdk9XOVJXaEVjdFNmQmZNbEpSaFRQZzE4VGh1OUR3dm1pNC02aUtRTW5nU3pxS2VDanp6NDRKMkphTHZhSDlYdk52VWtQYUd2Z2dyZW56Y21Rc0o5X3dQV0hBZV9WajNpdkoya3ppNVBRdVZpUjhKMzY?oc=5",
+    "source": "White & Case LLP",
+    "date": "2026-12-23"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "ropes-gray": {
   "latest": [
@@ -889,12 +883,6 @@
     "title": "Latham & Watkins Tops Fashion Law Firm Index 2026 With 10 Deals",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNlR0QnM5YmMydFY1dTFkN0VIazByb1JhQnBBUG1FcFFIUEd1bXJhWTdDdC1oY2hPLWRHTlJPWFlQSlhhUDgyekxwYWF4M2VwWjBkVjh6LXl4VlJPVlFsYlRyVHNSRHUtTzVQdWhvS1JrR19vbEE?oc=5",
     "source": "Legal Desire",
-    "date": "2026-12-31"
-   },
-   {
-    "title": "Philip Smith Obituary (1941 - 2026) - Marblehead, MA - Marblehead Weekly News",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSE1CbTZXZEdhNGVxaEw1cUx1VTNiR0c1X24ycW5VR0xoZ21kdlBvX3ZOMG42c0U1N1RVV19XNTVuekt3NEo0ejh3UUZTMlB6ZmhneWlzY1hsUDloUTIyZExBeTRJX0dnaGVQVTNYM3JrbmZoN0JBVXVEUXl5eVg0UnJSZ2dUMVRzVFVKblVnSnE5YUY5QzFhS2RNWWo?oc=5",
-    "source": "Legacy | Obituary",
     "date": "2026-12-31"
    },
    {
@@ -922,22 +910,16 @@
     "date": "2026-12-29"
    },
    {
+    "title": "OBITUARY: Philip J. Smith, 85",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54Ylp0MHVxQnl5Zy04MGVwOHowYm9QcGFacy1lNjlUZUNlMnZLMDFTQU12ZXlYQ0N2UldpQXgzRHBfTER2YnRuUHdhaUQxRm1RS3RPd1hsS3FyTDJBeW5HM3ViSDZWODhhRWl0MEdsN3NjdTJxNTBB?oc=5",
+    "source": "Marblehead Current",
+    "date": "2026-12-29"
+   },
+   {
     "title": "SEC Provides Additional Pay Ratio Interpretive Guidance",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWnl1Z3NYTzkwZzdVY0JUODZsQ1ZPUS1CcUlLZjJBMmFiaHVoYUd2Y2ZxdFNOOEZJQzhtUng2VU1qemhYaFE2bDJJcnVETVlUNzhkNWFwSmFJN0ZPejcyd1J2NUt5VHZ4c1JkaUxSUENhU1luY0RlU1NOU1JsTFVaTENlRUNxaElYNXp4MmFFbU1TVE5vSGJ3SjFLR1pwdTZIUi1vOWlqRE5qOVBGeHd5bTR2SUVaV2lPdnotalNfM3JoUjg?oc=5",
     "source": "Legal 500",
     "date": "2026-12-27"
-   },
-   {
-    "title": "Coronavirus Status Of Courts & Executive Agencies",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOanZyY2lRa2htZ0M2YnJtcUNvZW1URFcxamt4a0xvcndBbHZwZ09Rbld2NzItSUlsd3hIZEY0THpZX05hZFh0Z19sbHY2bnVHaklUV2h4WWM5SUVJeU8tdVdPLWpxS29XQkIxNVFDS1B1VVptSXhod2NMSi1DMTI4VEpUcndkYk51eXZRTm5HMko2eFRJVWN5NWdJMFc0VFlIMVBjYk9ZRDJ3NzZuSm9VaWVqVHBxSWloTEJZSlNndHU?oc=5",
-    "source": "Legal 500",
-    "date": "2026-12-24"
-   },
-   {
-    "title": "Charlesbank Hires David Hutchins From Ropes & Gray as GC",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWwzbGxORThZb1VuMHMzdGpwVEk3Y1pTVWowRlNpNkpUQW9FdkEzbnRySWYxT1dLUGdlT012dWNmSGVPQWd2ZkRVenAwSjVrRnZ5MXNZRFdwbExqem9pRllfVHhOcDlaQnNRRXFkbVdUeEdmY0tKVzFIYldpNjF2dTEtZVFYS2s?oc=5",
-    "source": "JDJournal.com",
-    "date": "2026-12-24"
    }
   ],
   "plans": [
@@ -984,20 +966,26 @@
     "date": "2026-12-24"
    },
    {
-    "title": "Bar Exam Scandal: Arkansas Delays Lawyer License Suspensions",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUlBwaUpINGZ0YUlMUUROZXQ0cFJZVFdfaTBobVpEVVpnbGNuMFJqdzVGYUxTRHhONXVjb3dWX2ZBakZOb2NqbUxRQUJ3bndlVUd3dUZhUUY1dDh5alNmaGhNNU5CRm5DUkJxZ3o5RDVXdjdVZU1IXzdWQjJrcjNEU3hEeG13aGFId1czMTNnWXc0RFZ2?oc=5",
+    "title": "Sidley Adds 2 Weil Partners, Bringing Litigation Hires to 12",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORThmSlF3Tmx0dlBUSFVGWXNGSHNCbERucXpMRHNiUzF6WjdiWmtRcmt0aUxPTkxLc3RKdHBHSE05OExQWmRNMThMYlIxcE5XWEFSYnFhZzlkOTJDTllWWXVCTzVqdldBOWhVeExsQTF2M001V1A1cmtmT3pKRzIzYkd1elhBNnNf?oc=5",
     "source": "JDJournal.com",
     "date": "2026-12-24"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "cooley": {
   "latest": [
    {
-    "title": "SEC Provides Equal Treatment For Victims Of Hurricane Michael",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZEhVekpWWjlsTi0tOHEtdG1LSHFqWUY5UWY2UTFvTERNMVVqTVhIWS0zcFVXSVJnOUI3UUxRU0dDZDZicTFWVmhXUjZmX3JGNFFSQ2lKS0FCUE1Sd2NrSUJSTWk3eDNSMHlSYzZtRFBHSklhWExEMGpnYkUyVHVhUFdHRDROTlgyZk40czBla0FERHlrT3hkdElvdjJFRGpGRUdDSWxVeVhMUDI4V3YwQ2FuOFI2U2RqcU5ZeDhLbUdXZHRuWnI1Z1BOSnNRdWFfeGhRTw?oc=5",
+    "title": "IRS Issues Proposed Regulations Relating to Deferred Compensation",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYWtDcW5wVWx2akdVN2NFaURjVXh2U2xEOVNscFU5U2tUYUJQTC1VeGluRDhCaWRPS0tnSkF1aERoR2Rzclgwa010VU01a3VtSGRndnJSSzB4U3RfSUJEdTZORlJkMWRXajU3UElCS3RYT2hReU1JY2lMTG9LdmFyUmVObGpMN1lJTGxOTmNtQTM5VUVyM3VSS0F6UkJ5cEVpSkdRcUJzUDByRmJYY1JkcDNFNE8yTTJfcHhFSjF3?oc=5",
     "source": "Legal 500",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "NVIDIA Board Prepares to Oust CEO Jensen Huang Over Affairs",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YckNTSEhTX1lUTEVTZGlqMVRfYi1VUFRmb2xEcUVodWkwX3hYYTlLN0k5dnZkdkZRaThOLXMzU1piNXJtbGdjSXZSYy10TnpIakZSd2dab2hyNUh4LXk0UjU2S2x2NTQ?oc=5",
+    "source": "TechJuice",
     "date": "2026-12-30"
    },
    {
@@ -1007,8 +995,14 @@
     "date": "2026-12-29"
    },
    {
-    "title": "A Tiny Nugget From The SEC's New FOIA Rules",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTkEyS1Z1WWEzZFJzMk5ETmVubW1MV1QzU0dxM0ZKQkVEQkpVUDFrWk5qa1hNWXNVRHdlZ2VnWDFwOWxtWWNTNEVxNWk5VWJYOWFqLTI1blVaTjZvZnRtWHUxSklNeW0xeUJXZjlubHdrbVFXR1J3QjU5dFRQMXJuRHVsNDRJRkNnbkN0bkxkdlItR3YteEdiRDRfamxBRnlsWFpYVUkzS1FEendVSm8wcV95c1VVQXpIRFVVRw?oc=5",
+    "title": "Market Modernization: The Life of a Share",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSk1WYzRod01LdmYwWXZuVzZ5aG9zdnRrTkhTLXk2WVVYTEtzZ21fZDFzNW9KY1ZiTjI3M3ZwaGVLYzBJU1dOOHU2WC1kMERKVk5DZHJuOUlXY2dLdGRfTGppWWJkaFpSN1p0NDNaN0JXbzJyaFo3aloyeTU1cTVDcnFjVHdBMFh4YVJV?oc=5",
+    "source": "Lexology",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "USPTO Extends Certain Deadlines In Response To COVID-19 Pandemic",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa1NtUW5TZjNYYWdIQ0FDUDdtcnhudWFVQ1Y5SWNVNFJnS1Bkcl9VUGxGcVRXX0dzaDBqemtYdWJYY0duOTM3OWhTcWRTT3p4NXgwb0tpS3k3M2Fnc1BtcmpaWHJvc3ZybHo5MTFwaUNvRDB1Q3ctZDg2ME9TTlJWQkstTzhrSlE3eV8zY1JNRHBRWnM3eWh2cmZJTjlWNnlqM3JoLTNLQ0QyazhwaE9iSWs3dXAtX2tweGV6YTBFNmZRSGM1TDNGWGdYWEZrcTlWS0FHaQ?oc=5",
     "source": "Legal 500",
     "date": "2026-12-28"
    },
@@ -1022,12 +1016,6 @@
     "title": "CFPB’s Size and Spending Shrank in FY 2026",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYXh0VXROX0VhYnduUm9Db0dsRmRlQzByWVBRVFhtZWZwMlBYWTN3blhXSENuVlg0VFhydXBnM00wQ0ZBRHFTUzAzSjlVQVJmRjdDOVpILVNLRWMzRFpfMUhYZzFfRFZvMDhnVzFBUVVLU1UzR09ueVlRUjNWWUpjbzNxSXc4TEk?oc=5",
     "source": "JD Supra",
-    "date": "2026-12-28"
-   },
-   {
-    "title": "USPTO Extends Certain Deadlines In Response To COVID-19 Pandemic",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa1NtUW5TZjNYYWdIQ0FDUDdtcnhudWFVQ1Y5SWNVNFJnS1Bkcl9VUGxGcVRXX0dzaDBqemtYdWJYY0duOTM3OWhTcWRTT3p4NXgwb0tpS3k3M2Fnc1BtcmpaWHJvc3ZybHo5MTFwaUNvRDB1Q3ctZDg2ME9TTlJWQkstTzhrSlE3eV8zY1JNRHBRWnM3eWh2cmZJTjlWNnlqM3JoLTNLQ0QyazhwaE9iSWs3dXAtX2tweGV6YTBFNmZRSGM1TDNGWGdYWEZrcTlWS0FHaQ?oc=5",
-    "source": "Legal 500",
     "date": "2026-12-28"
    },
    {
@@ -1047,12 +1035,6 @@
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0VTJSM2cyZ18zY3hHLXVTSGxTWWlNazBObF9rTS02VGdUZFJab0JtY1lCbmt3ekFaTGRsdUpYc2tQQUM5WHo3bE5uell6dkYzb2VUVTdUTWdlcU5DODhnZGF4OHZ4ZzlQaGg4TmQxcVdUbzBHY2J1X3U1RmQ?oc=5",
     "source": "JD Supra",
     "date": "2026-12-28"
-   },
-   {
-    "title": "📋 Washington, DC Admin Jobs with Multiple $65K+ Openings",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORmlodXR4aThzTU8yd29hRlhWSS11OEJNTkZhWkFLSENVejNYaUZId2dSTDlia2xmTWRHZjNjdjlhcDRsajl4VmJ4Zk1JNG93ellLUVVlNzhPMlN1dVV1SUlfTEN5RjJ3YUx4TWZVbXBpQzdvZTR3TTVaRVg2SE55VVRaVU9HRFlaRmpUcnUyMHgzam9LNTNTWUV2dVdNMGFDSmdEcmdtei16clZvS2N4bjR2cTNBak9ZYnM2RHNfUnRqMW5xV2c?oc=5",
-    "source": "NewsBreak: Local News & Alerts",
-    "date": "2026-12-27"
    }
   ],
   "plans": [
@@ -1081,10 +1063,10 @@
     "date": "2026-12-19"
    },
    {
-    "title": "CMS INDUSLAW, JSA, Cooley act on Sky Gold and Diamonds ₹1,701 crore QIP",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUhDZkJncExLbGxxc2RkODV2NmZIaVY4X256N1JlODhBSG51VGRvM0FWTmhYbmFHbVVKSW5rUGRGU2p3UVhlZlNQOGI3VXdDS2VEc29sanFOTTBUN1VlNGM3ekdYRnJMSlk0UUJPQldJT25tRS1FdGlhNGdyd1Ffa1JUWEExOXRGdDFQYTZacTlOel96YUh1YnhvYTZKd2ZtSWFaX2l5R1FTcm5WVi1DVm56b3hSTjTSAcQBQVVfeXFMTUpWbURoM3lhbUtrcjBYVTJZZkZRSmppbmdQYU9Bc1JqdnpGY2wxZ0EyeXdtSTBnd3VMODRvV3VUejJrWmZUOFlTZkl0ZVVGbFhjQjNvWllMUmlhUXBsVE5VSGN4cmx1ZGtvenl5NjVYd2VWTVQtdzhPc3BVMF80eFBlWVZnQzJIMG5RdHdESEJBbEtYbWFsNlhoaGtqamRTaG50U3U4cHlSMFg3LXFINnNBM01wSWI4QUJ4Tlh4ZGhuY1RIZA?oc=5",
-    "source": "Bar and Bench",
-    "date": "2026-12-11"
+    "title": "CFPB Consumer Advisory Board Discusses Mortgage Credit Affordability and Accessibility",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUTJ4U1RPd1M4Q3Z5RFRoaFl0YVFxNEItRUNkMjlPZFpYQWE3dDNEcFZBbWpvUlZtbE9VMmIwdENHcWtTSWdDMUlPQnBTZEhaNnUxNXRiNHkzUmhBSzJBRjloWF9aNlUxbUM1SXdwNkhwU2w5cTFJRnBIbkthWXFwRngtQk10YmtPa1d1eTVxc0ZjSEdoWGhGZ0t4TEVDZkNhanBlSF9vNllsRVk5ZXR1WjVIX3pLNTg?oc=5",
+    "source": "Cooley Finsights",
+    "date": "2026-12-16"
    },
    {
     "title": "Cintas/UniFirst Merger Challenge: Antitrust Lessons for Merging Companies",
@@ -1105,7 +1087,7 @@
     "date": "2026-12-11"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "clifford-chance": {
   "latest": [
@@ -1113,6 +1095,12 @@
     "title": "Clifford Chance’s best-paid partner takes home £8m",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUWlmV2ZTSXpnc2FGM1dHWVFjMkN4NnBuMlY5Tmt2SC1FSnNqMURlYmYyZ3dzYi1obURBb3hxTEFxYjNFS0R0Vnk4cEpqZ003bTlKQjZhZzZpckVhQ0dPcDlTVW14VkRta2lJVUVNNnN1WkN4RHJmLXUwMC14bEhGS3lmeW9IeGFGMTVLT3dQMVp4SFIzOXlhVkpFRmVYeWFHcDdnLQ?oc=5",
     "source": "Financial News London",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Clifford Chance Partner Pay: Top Profit Share Hits £8M",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9faU5vY3F2QlktdjJyZk9CYXQ4VTJ0cXdBdnlrNEFMdXlOd1BIVktxMkhvLUltN1cwUWt3OGVNRm82UHNtcFVNZTlxbXpRSUFoeG9qS3hYVmw4VU9ENk1qTDN5ckMwUHRlV1VHTm1QeXl1Znc?oc=5",
+    "source": "JDJournal.com",
     "date": "2026-12-31"
    },
    {
@@ -1156,12 +1144,6 @@
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcXFTX1lUM211Q0JBX0tsMURCM2lETGVydEFWTFowdXZTSXlGNHZxTC13R3k1X2huVkdJUGJuWXVvek1HaVpzQjJmM212UVdsLWRHdmxWa1hFYTNsSEVFaGhmNEl0ZGhObDZGWXFzREhVa2VOVXduX3dzS1RDOGNjOXNELUROMFhVV0RxWFdEbnNSN0ZMdHBEdkpNSDZReVhXWWQzLXZrVXB6UGlkZzNZQkpZMjlpTmtnY2c?oc=5",
     "source": "Clifford Chance",
     "date": "2026-12-25"
-   },
-   {
-    "title": "Germany’s 12th GWB Amendment Enters into Force still in 2026: Key Take Away's for Businesses",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX19WdDBpX1VLYTB6c2xpbHVieEV5ZHFxbUFlSFRIa0tHWnY3VlBFSko4ejdGX0lFbnJWRnozUHc5MWROa1I2S2RoSEtESTBncXBzT19CS2h0SE5mV1NIaURVb0hWRXAzc1pjUVFEenBzcW1EVEFJQXJyRXVfS2U0WTViV3lzUzM0cGc2UGIyVnFTV0hhdWd3dmF4em5QZVdmVWVqam5Ed3hqdFhlNmswaEpULXNYRWI1MEJ5clhIZ0VqREs3NEtnR09JOTNvWWVlZ0wzVm4yUEpGTFVMM2I3NFhzYnc?oc=5",
-    "source": "Clifford Chance",
-    "date": "2026-12-24"
    }
   ],
   "plans": [
@@ -1169,6 +1151,12 @@
     "title": "Clifford Chance’s best-paid partner takes home £8m",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUWlmV2ZTSXpnc2FGM1dHWVFjMkN4NnBuMlY5Tmt2SC1FSnNqMURlYmYyZ3dzYi1obURBb3hxTEFxYjNFS0R0Vnk4cEpqZ003bTlKQjZhZzZpckVhQ0dPcDlTVW14VkRta2lJVUVNNnN1WkN4RHJmLXUwMC14bEhGS3lmeW9IeGFGMTVLT3dQMVp4SFIzOXlhVkpFRmVYeWFHcDdnLQ?oc=5",
     "source": "Financial News London",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Clifford Chance Partner Pay: Top Profit Share Hits £8M",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9faU5vY3F2QlktdjJyZk9CYXQ4VTJ0cXdBdnlrNEFMdXlOd1BIVktxMkhvLUltN1cwUWt3OGVNRm82UHNtcFVNZTlxbXpRSUFoeG9qS3hYVmw4VU9ENk1qTDN5ckMwUHRlV1VHTm1QeXl1Znc?oc=5",
+    "source": "JDJournal.com",
     "date": "2026-12-31"
    },
    {
@@ -1206,29 +1194,29 @@
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVjFiOFI0M0JKaGhSU2V2V3VpRzVOazlyRnVJVkFERkJELUtHR2M3R0lzZGpUUVF1b1BablZuTEhYNmxVenNLLXN1VzhSeXBKMGozUFJKYWtQQTg1a1M0VkNFZy05bHN5cmdhODVOclBKaHBVemFLU3BwLW8xU0pRR2N6d2hKYnpWUzgyY0x2ak1oUkNwZDc3UHlkREZ0VXhrbW1IRUMtSkg5WlF1SzNDdTFJQjA5M1psNkNyOA?oc=5",
     "source": "Clifford Chance",
     "date": "2026-12-22"
-   },
-   {
-    "title": "Clifford Chance advises ICG Strategic Equity as it leads Silver Lake's continuation vehicle for Adabas & Natural",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZEtqcVhqLTB2aFBHTjJSdHVwMDBaaFp2UEZOT2JvOTVabEdZNmZHMDlUQU5RSndCaFZXcHlsRTEtanRFRVpjNTZLX0JzdGJPcS1FSjVZTzdybkk4RDZTeGpYVV9aMlJxcmgyRERGVU8xWEM1TEE2aEZVamxfNTZLTTViZ1kydk9iYXRFa1YwOFhtV0t0Z0YwSDRQcU8td0NhRjduYWducmpSRmt4MWNDdEpwV2dzYTA5LUlhNFU3eWhOSWQwRmpDYVhJQnU3Um8?oc=5",
-    "source": "Legal Desire",
-    "date": "2026-12-22"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "linklaters": {
   "latest": [
+   {
+    "title": "Just One Year After Completing Restructuring, Country Garden Halts All Offshore Debt Principal and Interest Payments, Launches New Round of Negotiations",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ETkNGTjZLejdMSjd0dVYtdVRzU2RHUGRjYmpDR0NRNWtvcDVsX3NqbzhzM3FuWUR2eE1nVHN0WmdjTDhnSUdCSGVEdmlhMVlqYmlxdkVRX0xrNXpMSkIybFJUUkxzelVuZEp3M2FOTnVYdTItR3c?oc=5",
+    "source": "BigGo Finance",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Country Garden Halts Repayment on Over $12 Billion in Offshore Debt as Chinese Property Sector's Cash Crunch Deepens",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HM214ZWM2Tk9GX2IwSEZidDJOY0dPV09nbDVocm03ZHpyTjlyR0dfZ21zeHl3QzBpVWtNTFlGYU5qbUN5ekJLQ2tWR0cyblFwNElSSlZPeWZyQjB2Vnk3N1R5d0JvLXA0amZtNHhqM1d3Y2YxWmc?oc=5",
+    "source": "BigGo Finance",
+    "date": "2026-12-31"
+   },
    {
     "title": "Savi Hebbur to Join ArcelorMittal as Group General Counsel",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTWZQelNMOU03Vjlod3FSMnB0bTNGay1na0NiTjZxNE9BejJzUzNzaHAyUV8xV1dZbHo4eHhHMTNCQnBJUUdHYUkzMmRxSmEyRWxsYTl4dWxEVVVzUHlsTkFVc1U4ZEtfOWsza3pVYVM1VVZjSXJUb2YxNTZlYVhPd3hsdlE?oc=5",
     "source": "https://hrtoday.in/",
     "date": "2026-12-29"
-   },
-   {
-    "title": "Japan’s JBIC establishes USD600m credit line for Petronas",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqNXdnNE5mVVhUam1qV0ZWemFIVThZbUYxaGtxSWZveERDZnp4cXVwRzZPcDU0MEx5UUhic0dfN1V1aWw3NWNVMFJPczFQNm83OHVMQzJR?oc=5",
-    "source": "Law.asia",
-    "date": "2026-12-24"
    }
   ],
   "plans": [
@@ -1269,33 +1257,39 @@
     "date": "2026-12-23"
    },
    {
-    "title": "Linklaters advises Wegmann on the sale of its 50% shareholding in KNDS",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdFBEa29KVlRxRjFxTDJTYVhTUzVYZ0JDcW0xNTBra2tmU0ZDdDJuUDRrX0FFdUxINnladlZ3OEl4aU9FVkEzU0xmVVlzWDVwZFlYbXEyaUtkM1FST0ExMWozbkxhcW56NXRTVDM0UDlqT0tDdHY5QXd2Mml0cDEwNTljcGlGYVgxUFpmQlN1eWU5RVhwZEJyTTV3?oc=5",
-    "source": "Legal Desire",
-    "date": "2026-12-22"
-   },
-   {
     "title": "Linklaters’ Americas and Asia revenues grow three times faster than UK as profits soar",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFBDa0gzTnhlLWl5U0hYdmJJWmJGUUppNURRT0taUlJGVTJ4YXBnLWJqZ2VRYVdpQTVhRXo2dmN6OGY4bWs4VGVzeTEyMEEyTkdZZ3doUi1NU084d0RIZXF2TzY0NHRtVENVUThEdG5lOUxIaWlzRkNlMWFuSjRTWmc5TElLSGVXdVlWY0xBSTdhalZtSXFyemRxY3poU2hjS1FNbjlCYzVENm9DZFNwTmZLV0RvaVI0WnFsd0FQNmtxUUJoWlhr?oc=5",
     "source": "Legal Business",
     "date": "2026-12-22"
+   },
+   {
+    "title": "Khaitan & Co, Trilegal, Linklaters act on InCred Holding ₹1,494 crore IPO",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObmJIcUx2WEVGbWxZLW1vSUJ3WDhIQzU4MDk5cXd1U0x0Sy1iS1BJZlduUVdXSFZ0RlU3b0djM2NBU2FtdldKU1hmcU1rb2c1UUg4NG5mWktYZm4zWU1JU3l3NWYxSDJZU3hzNzFpT0lVT21HZEo1VVRPSmdCZHNCNW1MbEdBUy1VTm02LTRjdGhJMzhvbGRJSEN1WG5wVzVVYmhkWHJnaG9mYTVZa0JIYmZ6Nm8xZWPSAcQBQVVfeXFMTXdZQzlNX09MczhVSmhPQ01tSTJTWnE0WjVjT0Fwb1k0V01jY1R2R1pYWWtYSU9pVWtKcFZ4WFFFYjNPTWh4aThHVnJYZFV4MEdnMzY3X3lVbkVEOGdrdDhidml1NkVETE5OUG5CRU5sWEc5WndEcmFPSTBkcER4T0x3ZUhfVG5MbkpyRHFuay1vN2Y5YkU4TFNJRXNaM0ZvMEdwUFpySlplN1FoUFBYMXVxSTRjOG9IeHhWOTRoeWhEdFdJTg?oc=5",
+    "source": "Bar and Bench",
+    "date": "2026-12-20"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "freshfields": {
   "latest": [
    {
-    "title": "New Year Honours 2027: Which Lawyers Made the List?",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBUTZ0N2Yzc3VBZ0pWaU1ub2hNWW1JNDAtQkc5ZXgyd3FzVndYRmRUeUZZa1h4dkg2Q2JkRFFJQzZ4MWtCeVFfVEJJNkNUeHNDdzVNdDZuZkJ6M0hYSk83eHlPRW5UcHZXdnc?oc=5",
-    "source": "Solicitor News",
+    "title": "Freshfields Partner Among Lawyers Recognised in New Year Honours List",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVFkxSFJRbjJVUjNKc1VhaHRKWE1iX1BvaDRzWFAwODM1bGttTW5TTXpLa0ZNYk9BQzFTUThDei1xU3R4eEwwdEpWajNwR3RWNDVwZV9QNUJ2c19fMXVReXpRdFZBNjQtaTlfM3JDX09HTTNZbHlQdEU5Rm9vNmJQelluN09LR095WHlVcmVQMkI3VUlwMEltTkdBd2YzaDQyZGUzRC1sZzN3ZEE4SVNvc2YyOS1GV2xOLThLbGpYZVNGUQ?oc=5",
+    "source": "Law.com",
     "date": "2026-12-31"
    },
    {
     "title": "Freshfields diversity champion leads lawyer honours",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM2VodVBFbXNZX3o2Mi1sWi1wbmg3dUt5RG04S2RlSENYdU54dXdKS1I5aFdCS08xeDFncmNhVlpxNnhrRUc4MFdLWEgyNTdCcGh5dnhyRVV5cUJvZm1nV1JZS29zRm1TQTR6bXpBczNlX2VyRi1DV1ZpX0hHTi1vci1DRi13eE1KdmRMYTkxTzJmeE1aZnVPVzZGU2cydkNTd2dN?oc=5",
     "source": "The Law Society Gazette",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
+   },
+   {
+    "title": "New Year Honours 2027: Which Lawyers Made the List?",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBUTZ0N2Yzc3VBZ0pWaU1ub2hNWW1JNDAtQkc5ZXgyd3FzVndYRmRUeUZZa1h4dkg2Q2JkRFFJQzZ4MWtCeVFfVEJJNkNUeHNDdzVNdDZuZkJ6M0hYSk83eHlPRW5UcHZXdnc?oc=5",
+    "source": "Solicitor News",
+    "date": "2026-12-31"
    },
    {
     "title": "The PMAC Arbitration Rules: A New Chapter in European and International Patent Dispute Resolution",
@@ -1326,20 +1320,26 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbktiel9lVmR5RFZFMkRzQ2ttdldqVzhaSXdyRDZOeEhxREc1Y0tPTlhLUUJybG40cU1UUWFMOURUVGZNZUZGSTJXRzdIVnFUU0c1ZDF5SXF6Y1JFQ0Rrb3pTMFRMMk9HbHZNeTNTRzlzb2VFRmNLMWVqQjNKZEF0VjFwVjA0ZF9nc09qRE04NjZ5eGVsQnd5QllPZ3FZS1RuTVJEb2pLWVZkSjVubFlBdUt5SHBOb3Bv?oc=5",
     "source": "London Insider",
     "date": "2026-12-27"
-   },
-   {
-    "title": "Charlesbank Hires David Hutchins From Ropes & Gray as GC",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWwzbGxORThZb1VuMHMzdGpwVEk3Y1pTVWowRlNpNkpUQW9FdkEzbnRySWYxT1dLUGdlT012dWNmSGVPQWd2ZkRVenAwSjVrRnZ5MXNZRFdwbExqem9pRllfVHhOcDlaQnNRRXFkbVdUeEdmY0tKVzFIYldpNjF2dTEtZVFYS2s?oc=5",
-    "source": "JDJournal.com",
-    "date": "2026-12-24"
    }
   ],
   "plans": [
    {
+    "title": "Freshfields Partner Among Lawyers Recognised in New Year Honours List",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVFkxSFJRbjJVUjNKc1VhaHRKWE1iX1BvaDRzWFAwODM1bGttTW5TTXpLa0ZNYk9BQzFTUThDei1xU3R4eEwwdEpWajNwR3RWNDVwZV9QNUJ2c19fMXVReXpRdFZBNjQtaTlfM3JDX09HTTNZbHlQdEU5Rm9vNmJQelluN09LR095WHlVcmVQMkI3VUlwMEltTkdBd2YzaDQyZGUzRC1sZzN3ZEE4SVNvc2YyOS1GV2xOLThLbGpYZVNGUQ?oc=5",
+    "source": "Law.com",
+    "date": "2026-12-31"
+   },
+   {
     "title": "Freshfields diversity champion leads lawyer honours",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM2VodVBFbXNZX3o2Mi1sWi1wbmg3dUt5RG04S2RlSENYdU54dXdKS1I5aFdCS08xeDFncmNhVlpxNnhrRUc4MFdLWEgyNTdCcGh5dnhyRVV5cUJvZm1nV1JZS29zRm1TQTR6bXpBczNlX2VyRi1DV1ZpX0hHTi1vci1DRi13eE1KdmRMYTkxTzJmeE1aZnVPVzZGU2cydkNTd2dN?oc=5",
     "source": "The Law Society Gazette",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
+   },
+   {
+    "title": "New Year Honours 2027: Which Lawyers Made the List?",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBUTZ0N2Yzc3VBZ0pWaU1ub2hNWW1JNDAtQkc5ZXgyd3FzVndYRmRUeUZZa1h4dkg2Q2JkRFFJQzZ4MWtCeVFfVEJJNkNUeHNDdzVNdDZuZkJ6M0hYSk83eHlPRW5UcHZXdnc?oc=5",
+    "source": "Solicitor News",
+    "date": "2026-12-31"
    },
    {
     "title": "Cahill Lures Freshfields Finance Partner Before Hogan Merger (1)",
@@ -1351,12 +1351,6 @@
     "title": "Freshfields advises on TUI Cruises’ high yield bond offering",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRW13SUFvdU94MnZkU3hJdndETjN2NXQ5SERkZmFabEg1eEdCQzhzdDJaSnBoWFZMOThaSHNRc05CZ2pEU3JtUEJhcjlfUEVHemNHZWNwT1FOYXVpMi1qYnhaa1NpN2Fyc2FwYmVyRlAzMjFFY2pMaE9YRUNteTlSUFEwN3JCbDdHODYxWUpCUW13RTRrVE9QV0d2dXJ2MTA1b1pLemx2ODgwX0Q4amc5Umd0aTBSX2RaOHlTeGVMSVkxQmdBVnRN?oc=5",
     "source": "Freshfields",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "Freshfields Loses Entire Abu Dhabi Resident Partnership In Fallout From Sovereign Wealth Email Gaffe",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQzFNcTNPVzNPRUFpMW03QVdEUndPRnliUGFOVEVxOG5vZW5MUTZuM1d6TUtyTTIxUWlFTjNzX3pCSnhTTGlPNDdwdDk4RE1RS3RUNXF6OF9qLXVKd19DbThwOGlsaFJQbXBrOTNyTDRvellTTHJKWUFIYXlWVTJRZThCOHlYTWhYV0M4SkVrZExsc2VKUGdIS0FkMm9PNUtLWVV5ZmpMY09ESy1SaFFQT3Zhbm96X0pBeWJLd3E0SFVxZjFVX1B6cA?oc=5",
-    "source": "London Insider",
     "date": "2026-12-22"
    },
    {
@@ -1376,15 +1370,9 @@
     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQN3c4Q2FEMW5ZNXNZQmZJS1JMcXZaUzRlbHdza3ZCRjg0MDB2MG1KX0p4MXI3Q090ZGFaNTNpc1lISE5sZFVUOWVFWVkzazJJUE1yWWtKLW9DRWJkMEJXU1BELTdsak0yb3d0OVZfaDcxUjZXVzVSNUdyUmxTUW1jMUEwdDE5WGx6SlFZbDRwbHg2RjhGTjlTTzNtMzdGVFRlVUtZbE5zWU9JOWRkU25qbTdMeVdtTm13ZmpJOHZnYTItdnBua0lLNjF2R0RFVU53N0ZYUURSYi10alBQRng0UkFtMFdPaTctSVBPaGJla1BmZjZ3OUd3bmd5NDFpcEhmSC1NdXY0RERZM0lXRmRxRXo5cWJCZw?oc=5",
     "source": "Freshfields",
     "date": "2026-12-19"
-   },
-   {
-    "title": "What the nexfibre/Substantial prohibition says about the direction of travel for merger control enforcement in the UK",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV1A2blZYa1BNbFEzUE1HQjJhcHBZekIwbm80UmVEZHp5OG1URTh2eFYyd2hQdi13MUJEM19UakI3anFzSk5tY0h0bXFwZXVLSUF0NUcxUWVBWjhvS0w3d0FsQmZkMFI3dl81QTVxcWdKSmFPaFpEZ2tMdW83UUo5OGVoM0tUNDRXYVByMEpOVFF6eFoxNllqclphQi1feGpuVEdmZldmSlNMc0VTTEJIYWhMTVpabFl4dGhtYTM5clZIZ3d2SDZobUQwcE51U04tQ1Nja1V2UkJCRWFIaGYwMGtVOHdjUQ?oc=5",
-    "source": "Freshfields",
-    "date": "2026-12-18"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "a-o-shearman": {
   "latest": [
@@ -1409,6 +1397,12 @@
    {
     "title": "Financial Stability Board Progress Report On Reforming Major Interest Rate Benchmarks",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWHMzLXFCMnpGYmlTaHN4RFkxa3lCZDhaUnRnRjltc1N4cWxTN0JFUVJpOGp0U3BBLVJHV1Q5RjVsLXNpTFFILWZ2VDRwV0tXSUYtOTVBakJ5enpQMTFJZFQ4cHJHQlBGUDN2N3MzY2hESklxZFFtSFkzU21sTDQxRy1lbDRnZVV6VDF0NGdBVUVzMFlFVkxuUzNQanlNZkJwRDF6M19qdFJfb0J5RUxHOWpfTXVuRTdDU1IwemxCZE54S0YxNFRQWi1maG1zRzZrNXNsOHpfVWZiSGZoc1NFSEc3akc4bmJOLW5fdVBR?oc=5",
+    "source": "Legal 500",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "Energy Outlook 2019",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV2ZmU242dXBKLXd0T0lLUTc1T3VmUmUtT2txRlNiLXVYTVB0elhMWS13X1JReTU5SHdoYTNjMmQzYkd4RW4zeTRXdU5Tc3N1dld6MVczUGw0dkNMZ1JOc0l1OTdqQTdIb0plVW5ZbmFTUHI3aXhWVGx2UU54aWhBUTV6ekN0LWVaSzFpNHFlbkdndU0?oc=5",
     "source": "Legal 500",
     "date": "2026-12-30"
    },
@@ -1440,12 +1434,6 @@
     "title": "TT&A, A&O Shearman advise Asian Development Bank on sanctioning $200 million to Power Grid Corporation of India",
     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNY3dEczdyRDhMODRUNVQ1Um1WWGJza083UDctd1p3MTlndGROWUQ2T0FCakhOSGJPX2Y1dU42WjhGQVlFZDA4SHlCYVZqSlBuMHFHZ041anpZSnRYbi0zYlpXVWZrQ3NKYWhvSUpGcXBXc3Q1Zk5DWkhULTVDbzlMVy1kb0w4ZXJNbFZCMW10dGtudGFwdGlfTjZ3eHk4Z01hUTZJbjFJcWdUZlpOYlc0VDcxYmR2T2hWaVUyT1JEbnZuYzluZnZ0TDdzY28zSDdBMXJ6TTZha2lGcHB0c3dOUVpPNm9HTFJsQ2EyZtIB-gFBVV95cUxOVDNUVXNNR1o1TURPX0ZtbXNBdFlrYmVxRzRMTzdlUlp1LWFRRlMtMUtUSFF1bklZOGpLV0h4ODhZbl91cWhtbkpOd1RWWXduSUo2Tmk2Z3RKTkc1UWdkM2UxeWszWDV2c0lnY3lnS2lJbEhINkNGOGxpbk05elZtYjhjNW1PR1dnUEVqTHY0WWlsNVQtb2ZTdXhJd3NaMWpWaUIycjIzUDNGcHpOa05uODJtWFNzUmdJOWY3QldSTHJXaE5XdGRkLXlxdUJrYnFhaTNfY2V3NGxlZDM3czRGR2lkd0xCY1BNUDhvaGcwejNMSG9nbVdKenhn?oc=5",
     "source": "Bar and Bench",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "Clarification And Updating Of The Law Of 2001 On The Circulation Of Securities",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR1hHNHB1YmdIdWtmT2FtZUdqNmdYOUhwaXZWZlFiNzFmN0g2S1gxbE4zMEd2d2UzWWQzeWlMRnB3UDhZcEQ1UGlsYUdWRFc4ZDJqb0dOeDB3czl0TnpmYUhPQTZuVXZSQ2hmN3lUTDAzQVVmUjdGck1fcEdiSzh6bjBYLXl4OGM?oc=5",
-    "source": "JD Supra",
     "date": "2026-12-29"
    }
   ],
@@ -1481,25 +1469,25 @@
     "date": "2026-12-22"
    },
    {
+    "title": "Member State Call-in Powers Can Open The Door To EU Merger Control Review",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMExMWXdNNkhwUXd1ZkRNMmN2dGxGcVo5V1gtenRDTlVsemJlanB6eWczcEhkVGZLOFFxWVpabXc5eXJwLXlsV3p0TUJWZGRDQWk1QkItUFAyclZSdGI2N1pRLUhrZW1WUEdzNnAyOFdxRE5sZlluMkJoSHdRQVdJdnlldlM2VGMxaU9oTlVXSTdDWWtCOHdyLTZxV211b3dPWWdmYWFSYkhJZUo0YTB1WVp0QlB2aF9EczBwUmJDVlpybE0zMGtwd1dqNE5sQlBoWXZVMGgyR2wzVGp3MjFwTi1sYndKRmc?oc=5",
+    "source": "Legal 500",
+    "date": "2026-12-22"
+   },
+   {
     "title": "Member state call-in powers can open the door to EU merger control review",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZEJWcDR3T0xpRjNmaFVlZXlzdGRYMDdocTJ4RV95QkFpS05jc2NPY0xCcjVRb2doVWxTM3pIZ0dXc0pyQldDckFJdDl5eU1CTHhZTkRhNV9wcnNxZnV5RzZ3SktSNEcySm1wQ0V4RE5ONUZWQ1ZlVV8zOUtDVmJ2YVpGWTdqRGNVNUZoTjJtUjV0Q3lDcUdfUzduWllHTkU4amxESGpMLW5paDdmMFk2V19n?oc=5",
     "source": "A&O Shearman",
     "date": "2026-12-21"
    },
    {
-    "title": "A&O Shearman advises Synova on the financing for its acquisition of netIP",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdUZQbHhScWE2MExVTzUtejZQd0tnZ1pVUEhudWxPLU1WZVZnaC1URFE1ZEkzSXBFWTkwc1FDNUFyZWk4dW5vYjdKRno2ZDdiTk1PdXJibzV2S29yM21KQ3RZOW03c09LMUMxX1lSdkw2MHY0UkFwU3owTkY3Sk5jZG9PTllYUnR3TlVpc0NJUEtBbkRhaGxNZ0V0WVVGYXFYWG9xRlNTdi10b2M?oc=5",
-    "source": "A&O Shearman",
-    "date": "2026-12-17"
-   },
-   {
-    "title": "A&O Shearman and KPMG Abogados on FCC’s sale to IFM Investors",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rMEI5ekgxZ1hwa3c2dG5mUlJzUXRvb0hUMnhlMzJvdDFEWEJhd3FJaEllZnppOGM0YmRnUGQ4Qk0wVFZDT3kyQUJETXFrNkxVSFp3eEVzYjM2eWxpMlZKSlVmTm9ITzQ5blZjSmxtWDhHY0doeGg0WjNuaGs?oc=5",
-    "source": "Iberian Lawyer",
-    "date": "2026-12-17"
+    "title": "Selih & Partnerji, Kalo & Associates, Frost & Fire Consulting, and A&O Shearman Advise on NLB's EUR 434.7 Million Acquisition of Tirana Bank",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbHlQRWVDMl9wek1hWkE5X0VZQkk2eHNpMUpLSC1tdVpFY01meHlnb1pmcHhtcXp6TTdTNGtiTGpyM3dMZ3M3VnNra2QwbnJ6WF85NHFuMGRLaTBhMTdsSjJnWmdHck1lMXB0WDVLWGl1UDJoVGtlTVhzSE5BX0JpYnpvdk55OEZfcV9nY0lfeHBLRUJOMkhPTHNqeHFSd2NHT3F3RmFzb3VhaUVuQXBXdTZqc1g3R0xKZUhmYkQzVUNmYmEyMzZXQVQ0VTF5N0d5SUhPQkxnNlBMMVpSeVcxTDdjSW1WRTNFeTBWeWtXSHJLVWEtSXlKZFpTMklHejNwN182MkE1c01rN1E?oc=5",
+    "source": "CEE Legal Matters",
+    "date": "2026-12-18"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "slaughter-and-may": {
   "latest": [
@@ -1516,8 +1504,8 @@
     "date": "2026-12-30"
    },
    {
-    "title": "Significant Investor Visa programme (SIV) impacted by the government Industry Innovation and Competitiveness Agenda",
-    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOUTlvT2l3TEdUSUlTZU1UX3ZkbS1DdmNhd0YyMlJZSzNBb1RHOHVSaGxVbnFieF9rd2NRWFRaNVd2RjcxaVR1ZVNtcEYyLWc1dGkxRjl6YzNRVHZFbXltRXdLZ0xtYUdHQzZzNk5DSHEwRVd5MGZYNm9va3E3UjlTOUV1WDZIelFVZnhTWHNsQlZtUGpuWU9aeV8yeU4xUXNRZFhhMi1idDM0ejBQMDFDeGtGTG9HNGgwcWxiRndONWVwRDV6dDV3ZXRLTjVMOW15bElpVFFhb3laVDR6eDhCM1NVTERnU19mYm5Rb3ZxYW16U0I4UGt3N3djeGNnTUdRUEdZUnFtT2dqSTRzM1hUMXZVSFFoUTY0?oc=5",
+    "title": "Heat Networks In The Housing Sector – Key Risks And Issues: Part II",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVHJZMUtNUzJSX1R1YkN0Q3JZNnJSMktpTXlZZWFCUFhIV3BpbHphOWplZXBvS2dUcmhGVTVnb1YyWWU1Tlg2Zzc2ZVRTdkVST2RwR1FhaHFpWWpjM2ZkcXl4a0NKWFdha3RJaTJhQ0JMems2cC14NkhWQkg4WHVPWFVDMkw4WGhjM21yYWJMbUpWMk1KX1h6Q3A0TmpvUFZlcjRxMmJfaHVzX0VETTVDakVRV0x0aENiVzZfTUpjcTduUWs5b3BiVg?oc=5",
     "source": "Legal 500",
     "date": "2026-12-30"
    },
@@ -1552,12 +1540,6 @@
     "date": "2026-12-28"
    },
    {
-    "title": "Board Oversight And Artificial Intelligence: Key Governance Priorities For 2026",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSVQwajZ4X254WE5NTnVsTGhJVFhzVXpSMlBKdFcwNEZFdEV0c3YxUFZTSDRHWU5OMzJreFVNejRMZS10MUJEZEpXek1wVy02N0VmYXZjTzNrUXJtVl9pMUVwSUNBZmJtd05RdDJlU19aeWxodVg2VGU2UHlWeUotOGNtSEZKalE3TkFYRVpxUnVTRHdZUWlXU1dlUnlySHNhZ185cXUwUmtvdTdoWTFQWjYtVUxUYkxFTVZUNFhHblNlRTM0QWFtT0lxVDc4dmJ3enJSN3RCNkc?oc=5",
-    "source": "Legal 500",
-    "date": "2026-12-26"
-   },
-   {
     "title": "Wholesale Markets: Project Athena And The Tokenisation Roadmap",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNXRQc1pmdDZtZDlZYlpnWWVPaFp6ZnhKcnNRejdNNUpLcnFLWUZ6ZS1QT3JsV0lVTDU0VGJQWmJmQW83aVhKZXlKNWF5bUlJY0IyWjhGNkl6c1FzV3V1M21lWEV3SGE5WGE1MlFSSFpmVEVfSGh0NWxITDM5d0VFaHB0N0VFeXpSX01WSWZEdkw3cFpUbWFEakVYVXJRQjR0eUQyQXpZYWxQZDFIVTE4dUhISFJNbzZsMTRpd0Jua3VGdw?oc=5",
     "source": "Legal 500",
@@ -1565,6 +1547,12 @@
    }
   ],
   "plans": [
+   {
+    "title": "Who Owns Poundstretcher and What Went Wrong?",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MaVprelVUVVFiWUlnbU9ZcHNyVVZWLWxPWlY4N2NKZ09NUFNaaE1IRTI0WHNnbno0bUFLX2U1TG9mY193MTdGMGRnYWZ0N29aRTJVeURpNjgwRmZpYnU1ZGZpN0N1NmxWa2x3ekxpdF9YZw?oc=5",
+    "source": "fish4news.co.uk",
+    "date": "2026-12-28"
+   },
    {
     "title": "Scotland's growing pull on City lawyers",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54a2ZBLXhjSTFLVmIwZGEzSmtsdThqaFFLVi1BUXA4ZzgwZ0U1ZzlzM0NIZERIQUZOYjZrODFvenk2SVFRUURvY19tMVBycS11aWJDU0FYMnRlNDZVLW11UUJ1NFdOVDFwTzRwdklybXcwOEx0MFNFVG53?oc=5",
@@ -1590,10 +1578,10 @@
     "date": "2026-12-18"
    },
    {
-    "title": "Freshfields revenue climbs 9% as US business passes £500m",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LV1E3SnI4NF9ZVGZOVnpaMWdybzAxSHR1U1ZtWUVJOXRDUUFBbHhiOGx6V2syd3kteHpReEhrYnZaUDVUS2xlN3gzS0lTQUNWZElaUzJfY1p2Q1R1SjdKZzFCaWlqSW5XNmZGX0NmNGlYRjZHT0FxUg?oc=5",
-    "source": "Non-Billable",
-    "date": "2026-12-18"
+    "title": "Latham Advises Monzo on US$500 Million Series J Funding Round",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTE91RmpRcDR5blRaOVBiQ2FLeGo4RF9GWHZSdm42YnFmUF9DY2RYS3Q2ZUlwMmZ4ak5oV01NRnRFVVZZem4yR0JJV3pZOTJBOHgtMkRJN3VjdVdHODVfeDdzMW1kNTdleEtsTnoyUHRidnctYzlTaTBxejJVMnFBSXBVamJyNnlaOEphd0hn?oc=5",
+    "source": "Legal Desire",
+    "date": "2026-12-16"
    },
    {
     "title": "Latham Advises Monzo on US$500 Million Series J Funding Round",
@@ -1606,15 +1594,9 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTUtrMXE1RmlTSWJPcWFXTENUSkFodHc0MWRndUU1MmpTYkJYSG9qSE5HU0lvcm9aOWhQX3M2LUllTXQ0enVKbGZkeUFLU1pldXFpV3h2V1RtSnJLZHh3ZmxQd1hKUkJTem5JTE1uN2hNcDljVVFrMzVPaVhMTmtWYXlKWGwtRzlmdjZJNzBTQVE1NnRLRVhGYkhOWE13MWJSTGlyM1h3?oc=5",
     "source": "The Global Legal Post",
     "date": "2026-12-14"
-   },
-   {
-    "title": "Slaughter and May, CMS Lead as BP Makes $3.6B North Sea Exit",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUF9zSVJNTEN1LXJmc09FUGwtNHFTc2hYNTF0MGdsRDgwd3R0QzFiRkxDRm9VaUtKczVndU9sZkE3VlA2WUZkY2dmSjFvRllIRFBZVXlZUXJ4RjZNWUo4ZU16VGluc3dXQnFOTU9acEdSOHNZTE8xTDZOeVNfMFhESXUwSEtmQktxYVNRSDEtZXZLaWxsODEyT015QV9Wb1IxeWpFbnRzLUxYUTkza2txTw?oc=5",
-    "source": "Law.com",
-    "date": "2026-12-14"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "ashurst": {
   "latest": [
@@ -1637,12 +1619,6 @@
     "date": "2026-12-29"
    },
    {
-    "title": "Ashurst Perkins Coie advises Simon Property Group on its acquisition of University Village in Seattle",
-    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPOTA5NVhyOVZjOURTLTNvVzhRSUxSdW51MjZoU0dJNk1FU2U4cXdnRU5obzRTX1FsdTREUW9KR0VkUDdrQXhGR0JJR3AweXVGd09kdVlNX2pvbG5GSXJkZ0xPbG1uUWpicEpWY015WWZZOVBZcVd1Q1diZ1RUcVBYQmpWWWNlRnNFeXRuOUJYN3hJOHVHVXVkNUhFUV8xcHBuVF9rLUlLNE55TjNzcVd5OW9jN2lSRU1UbUtxRUtlX3RqMWJDdmp0aU9UdkZORGd1LUNINWVmMVhmVGdPRkpWdG84Q3BTNXVDdzlQTk45NzFMREdJQlNoS1NFT2Fmd1BHbE8w?oc=5",
-    "source": "Ashurst Perkins Coie",
-    "date": "2026-12-29"
-   },
-   {
     "title": "Ashurst Perkins Coie appoints Ismael Fernández Antón as managing partner of the Madrid office",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVRsVDVmb0h0LVZMZ0tmbVNwM0RfTmJnWW1aQmt0cTNtbldtZi1LcDRtc3BmWTduQmh2cWFZRVZXdTFHN0N0RUlaQXQyU1E0SGF0SHpIVnVJb254emRxM2g3SGxJeWpWNmV4NHpYcTVjNlBGUUlIWl9aVnk5eWt6MUJDM3pJa0dXZGFFUndZQ3A3WWdXVFE0OHdRVnJuQ0ZSUXl0OGJ1SzZlcFFWanBKMXViclVSdTMxRnpxOA?oc=5",
     "source": "Líder Legal",
@@ -1655,8 +1631,8 @@
     "date": "2026-12-29"
    },
    {
-    "title": "Final EU Merger Guidelines: scale, innovation and resilience",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmc4Nk90NTd1TEl4dFl3X3ZDVFh6NkROSU9rd0M3Qmo2R0tJbHlOSl8weGk5Z2pQa2w0NjVxcmN6ZDM2N19oZG1CbGxrTG5kdVpBdVh6TzNQM1hLTV9HeTlqSnB0SXhIaU5ObVg4SWlFa0NGUmxBMk81dFd4N3FtSEZwSDJkTEUydjZoWGlVY1M3Q3BCX2NsUC1qdDNjYnR1RjEwQzlRd1RWQQ?oc=5",
+    "title": "Italian 2027 Budget Law",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QX0o4TEI5SllrczB5UVFIUjc1SFB2ck53RzUzN0MzZEdVTlI1VWJQaFpOSEZ3czV0R1Zid2d0WmZYSlNXWW9OVXgyTjROQUZncDQ2REszYUhLRHYwUXV5dktEcGVVT2lpNUVkSHk0dmxTR3dVaXEtelNrcw?oc=5",
     "source": "Ashurst Perkins Coie",
     "date": "2026-12-29"
    },
@@ -1667,16 +1643,22 @@
     "date": "2026-12-29"
    },
    {
-    "title": "Italian 2027 Budget Law",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QX0o4TEI5SllrczB5UVFIUjc1SFB2ck53RzUzN0MzZEdVTlI1VWJQaFpOSEZ3czV0R1Zid2d0WmZYSlNXWW9OVXgyTjROQUZncDQ2REszYUhLRHYwUXV5dktEcGVVT2lpNUVkSHk0dmxTR3dVaXEtelNrcw?oc=5",
-    "source": "Ashurst Perkins Coie",
-    "date": "2026-12-29"
-   },
-   {
     "title": "Grocery Outlet Qualified For CEQA Class 32 Exemption as Infill Development",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWGs4STQ0bm9lay1hOFNlRm1qLXlXVC00bmJNX1h5THRvWUhpc2Zkb0xnV1lGaUJsc1Y0STZlX3R4OWxaQXhGYTI1SEp4M3o2MkZTdDVOcTZZOGxuM2p4Q1cxQUJ2RnM3QUNaWi0wbXBxdnVpMWlnd3ZqZzR2aTF2alFOU0dTMzdQeEMtLWg2UHRGV0wtYVZDQ0tkYm8zRU5KQmtSZDRKcDJrNkxKLVZTcEstZjJmb0IzRDFCVnlvZw?oc=5",
     "source": "Ashurst Perkins Coie",
     "date": "2026-12-29"
+   },
+   {
+    "title": "Traffic stop on Ashurst Street, Philadelphia PA",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0U5bzBxNzVaUEhXNUU3blRwTnFWNUtHdEs1WFRkdEZTbFhJY0xLT2tMakloWXdNWUpPb081X0s2eGdtQUFjcE5kUllXLVNuSjZGMHVULWNFYWFKTlpxbXllZGR3OWtEcUVwWVEtbmtKeTRzQV9vM0hXWDJoMGlOVXdtNV9GWDRxSHNfd1ltVHFQajhaRzEyTWd1ZEJSVjZlWEV6SEJ4WQ?oc=5",
+    "source": "NewsBreak: Local News & Alerts",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "Fresh hope for village shop after months of uncertainty",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMHY3SWg5eWVPT1JfTVZiekxJNWxGWGZuRkJxSEhDS0VxamNveEVyWkM0QjRtdThTbW14TWRhRmFrb2JPV0VMUnBxcmdqbldyMGQ5bTdpVmNqcE5KZFRXel9mMmh4ekFlUjA4VDVUZEt3Q28ydWdGbGtvaEpyNVVvVVROM2M4SHRYanBr?oc=5",
+    "source": "Daily Echo",
+    "date": "2026-12-28"
    }
   ],
   "plans": [
@@ -1690,12 +1672,6 @@
     "title": "Ashurst Perkins Coie appoints Ismael Fernández Antón as managing partner of the Madrid office",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVRsVDVmb0h0LVZMZ0tmbVNwM0RfTmJnWW1aQmt0cTNtbldtZi1LcDRtc3BmWTduQmh2cWFZRVZXdTFHN0N0RUlaQXQyU1E0SGF0SHpIVnVJb254emRxM2g3SGxJeWpWNmV4NHpYcTVjNlBGUUlIWl9aVnk5eWt6MUJDM3pJa0dXZGFFUndZQ3A3WWdXVFE0OHdRVnJuQ0ZSUXl0OGJ1SzZlcFFWanBKMXViclVSdTMxRnpxOA?oc=5",
     "source": "Líder Legal",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "Ashurst Perkins Coie advises Simon Property Group on its acquisition of University Village in Seattle",
-    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPOTA5NVhyOVZjOURTLTNvVzhRSUxSdW51MjZoU0dJNk1FU2U4cXdnRU5obzRTX1FsdTREUW9KR0VkUDdrQXhGR0JJR3AweXVGd09kdVlNX2pvbG5GSXJkZ0xPbG1uUWpicEpWY015WWZZOVBZcVd1Q1diZ1RUcVBYQmpWWWNlRnNFeXRuOUJYN3hJOHVHVXVkNUhFUV8xcHBuVF9rLUlLNE55TjNzcVd5OW9jN2lSRU1UbUtxRUtlX3RqMWJDdmp0aU9UdkZORGd1LUNINWVmMVhmVGdPRkpWdG84Q3BTNXVDdzlQTk45NzFMREdJQlNoS1NFT2Fmd1BHbE8w?oc=5",
-    "source": "Ashurst Perkins Coie",
     "date": "2026-12-29"
    },
    {
@@ -1727,14 +1703,20 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV1l4R3ZodHVMVERyMVRyMzNyS3k0TEstYWFDbEhOR0pMZFplb29OQ0c1VHZNZ01VLTRKXy1vZndUV2w4c205TTNJSXZIWjBTeVlfU0NKMkRTNjRBTWY0ZFgxazlyTUs0N3hSTUNtT1RwcFVzTUJkYnFVSklJNjBXaU9ja1RzaTNGczA1TGxYVGpUampBUFRmZTVIYlhwdm4yWXdseHFn?oc=5",
     "source": "The National Tribune",
     "date": "2026-12-23"
+   },
+   {
+    "title": "The kids are online – what Australia's Children's Online Privacy Code means for you",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQnUtdVBZYi1wTThNcHZxa2RrR0JlNGZaaUg0bThVZkdJZTlJbFNVcHozTFg1djEwcU44Mmp2bDZtVFNJTmtXbnlOQ0xTcWo3Ymd3ZXNpWEtMWG9BMDBWajNXNnZZYmlUMHRBaGdueXdGemRUbjMtbVVNcDNvVFlxM3RlRXc2ZWZZYnR0LU96bXE2U3h6NWMyYXZBUlF4X1VYVWMydGhsdjYtd2pubUxVVDRocnlOTUQ5WmEzaEJtaXgyNEZxSHc?oc=5",
+    "source": "Ashurst Perkins Coie",
+    "date": "2026-12-21"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "cms": {
   "latest": [],
   "plans": [],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "simmons-simmons": {
   "latest": [
@@ -1748,6 +1730,12 @@
     "title": "Syncona secures £75 mln revolving credit facility with Metro Bank",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc3F3WXhaNG9RUVN2ODFYNjh0S1M1M0xRVFVHZWJrTW02UWhBbEFYS1ZWa2cxV2FYSDN3Q3gzcUIxNHMwUkJlT2M3cGFfWkRXMnZ5WnV1LWdOWXdvZ0ZDOUdjTzVUandsQkYxTGtpUXc1ZFVGNkxibkxEUUxnZ1gxbmZvanJSRUUyUXhHSmFOQ21waVZ2YVFuQkZkT1dzbjEwOWtjaU9qOENvUWtQS1VpMnJhbUVTbW1KVlhrRGZ3?oc=5",
     "source": "Investing.com",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Syncona Limited Secures £75m Revolving Credit Facility with Metro Bank to Boost Portfolio Flexibility",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb0cybFhHRVNMZUczTGdHNEtiM0VPcklwM1QwSDdyb29kRWtndTFJa3FMWDcxR05hd0N6XzJIdzVVNXVFMk9WZTNZb29WcllFcl83bzUtek9Fa3lBSlZQeTZOS29OclNTV29OTW9yNXlKNDBFaFBGZEdNaEFJd2JncXVEU2tOMnp6a0l6QXpSUG1nSkdIZGdPVnA0Ukp5UkwwT1gta0V4LWMwZ1JNS29UZG15c1lqdE9BbnZMbDltMXIwS2kyU2RJVHRQczVjNGtDeGJLOG9TaGY?oc=5",
+    "source": "kalkine.co.uk",
     "date": "2026-12-31"
    },
    {
@@ -1769,28 +1757,22 @@
     "date": "2026-12-29"
    },
    {
-    "title": "Inverness Methodist Church burns down in Christmas Day fire, but church members have faith they can rebuild",
-    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbkZ1NzRvMFptNjZCdTlVQnpZRld4OGpVYlhHLWNvU3ZpSThOUjhSSFVHN2VpMWlzdVhlUllvLW5GRG53cHYwQUI4dlFnYUlqTGxGeFB1bVFfQUtyMWFWckY2aDFKbVFkSVFYN3Rvc0Zjb1JBdUw1VmgwR0ZOVlNzYV9yZldYVUpISlRwY2hjZFlaRUUwbnNncTN4b0N5emp4N2wwSXpXVFpTMGhuSjVsVVNKYnJFUkhxS2RiT01UNHdTd1dOcUNzMGd0X0k1WFdhQTNGc1ZDQTVwc0FqdHVsU1JQUHVEZ1Y1YklzR0Z5QnRmdlVVcTBDMDZSclVZQ1V0NFlDUw?oc=5",
-    "source": "deltanews.tv",
-    "date": "2026-12-27"
+    "title": "London set for emerging manager shake-out amid rush of new buyout firms",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejhGdUxRZnBfTkNjRmVlSHhacFJGMGZidmJLZkZ4Ni1ydjg4ZVRKc0NjeTFqMFRHUWtTWWJEWEFidTEzTkR0d0s3ZXEwcXhHLUhoN3YyNE5uZzRZVFc5NVROWXFGb24wQkY1TWxja09CMDlrTkhJa3JKb0hTTTZzSHR4VjdJdFB5amhsSnJzQnpoMkdydUtUWEp6cnFBbTJ2LVRkVmdrRlZEclRLY3dNQmF4c1Y?oc=5",
+    "source": "Financial News London",
+    "date": "2026-12-29"
    },
    {
-    "title": "Santa Claus wraps up 2026 season at the Greenville Mall",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQzVsTF8wQko3ZkNJR205RU5mODJvOTdscnZxUW8yRi1MUUJ6OUNxaW1LMF84ZmNGSTNFVWY5c3RTT3RUZkp2WHp0b1hUanBBRXU0TzZKNE1HWFZEZmdfZ01rVm1IaUQxZlZkNmdkZ2t5Nm9XaE1reGZXRTF4ell2WXB2SmFFM3ptdUJydDNMUnFOajFjX21Ya3NHcDhna2wtQjFuSEVMMmswMjBkQU9VLWdXVVV5eDdvUllRc1ZYVkc3XzA5MG1WNUJGMUc0YWtm?oc=5",
-    "source": "deltanews.tv",
-    "date": "2026-12-25"
+    "title": "Does Cambridge Silence Students with NDAs?",
+    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5HQUJHdG1KNkN4dklIbHUycjFYZGJHUURGSUJtYlJnMDlMMWNfMDJIeWFKajJTamttbWFzLUljVXhPS0k?oc=5",
+    "source": "21percent.org",
+    "date": "2026-12-28"
    },
    {
-    "title": "Taylor Chiropractic Clinic hosts Toyland Giveaway just in time for Christmas",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZ3dsSkpTdTZaOFVTMFh5cllQWTl6UmRXci1vay1XbzRXZnlwTkZXQjdGRDB6Qmdyd0NaQW8yYTJJbmV5dW5iVmZJNXdQOTlNNmlVWERwRDhCdmlGVUhxajVnc2lsbi1yMmZpMXJPU2ExeXFKY0Z0aS1jc0lRa19SNUF0bndrSEtUZVVSNjIybG1YX1BTdl9WWDNGbWhBRlFId3ZYaXg3bThNMUNSOWtDY0J4cks2UmZzTFVXeW5LTVRIbkVXaUJtV1BkSGQ2OWJlbFNERlphOE5VRG1QOEtyOVFjYW5YNnNwM1pIVw?oc=5",
+    "title": "Turner-Kimbrough sworn-in as Leflore County Justice Court Judge for the Central District",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQM1U0eEZGRnRXSmxaWTJ1a0pkR3lhNXlHY0wySU5oT1p2Qm0telItVVhRc0hYMkdLeUllS0FwdTM2Q0l0Rmh1N2dwTExmVnJGTzlJeUw4N1JienJ2d3F1eVB2YU5rYnJORlJDMXlzekptbWJWQm9reHhYLTFfUExsd01RR3ZOYk0wOFJyRXVJdExPNHdXdm9CUEhScFdXdERZQTJsZmJRcWFFOHF6QXZQMHFQNkNWWlRESmxDQWxnVHR1MDd1QWpoWl9TdWUwaDFfbmZhNnVPNktpY0xRUy0wd0JYM0VvdTZOVUxUQVZUQ25ZVWRDSHA5aFpYOVY?oc=5",
     "source": "deltanews.tv",
-    "date": "2026-12-24"
-   },
-   {
-    "title": "Christmas giveaway in Rosedale honors departed Khloe Lewis, killed in the crossfire of a shooting July",
-    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSDM4ZTRONk9OdF9iRndac2l6amhaRmgta0cyWVAwWmNEQ3FYd3Y2dVIzdGZkYUotSFA3MGRyR2NrRG5jdmFqMVA2WG4yNVE4d2cyYXAyTV9Hb3hIRGRid0RYdzBjNkZQVTRTTm1nVFBSUmlRYmJEekRfaktIbEFXQnBKWXVWaEdNVDEtWnFQZHhLWDVZRXpSemluOUt5TkdQV3lkc0lhcTZwNkhzWkJYdllpdHJzdVBfclA5SU1QM090VG4zeVBUZjdUS09OTC1oSVZzcXBieHMwakpIR0E1a2ZDaktkbnZmQlh6TFVHdEE0ZDZrNWVDeVFzWjRZSXE3QkhLS1NMWQ?oc=5",
-    "source": "deltanews.tv",
-    "date": "2026-12-24"
+    "date": "2026-12-28"
    }
   ],
   "plans": [
@@ -1837,16 +1819,28 @@
     "date": "2026-12-11"
    },
    {
-    "title": "Simmons & Simmons hires projects partner",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT1FIN0Fic2tPZURfb2pWZnZZcjI2YkhKOTB3ckZjWnRyTVdtckpDQnNoWXNBd2F2OTBkRVU1ZGdrRjU3TTdiTnlCQ1d5eXphSEw2Ykl2UTAwTXk3X1phNEFWVXoyb1dDVzZwMVRrbDl6TWJjUHVrMFFCQkhVQkI3NDJQeF8zenJaRGtUVEZ6b2dFc29ZSFE?oc=5",
-    "source": "Partnerships Bulletin",
-    "date": "2026-12-08"
+    "title": "The EU Digital Fairness Act and consumer protection overhaul",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVkJlTTJjQjdYT3dMYTlHZHpEMzJZUklyaE9UODZsSGRfZE1iZUxnb1ZkNHlLWnRDc3B1NUVBNl94dzBmMTBRM1ZheDJpYjQtTFk5Q29tcXpTTFZGcHVoV3hISTdLZDBhZGVOeklma1U1NzFhVzZpMEVkaHMxeWxjb1dtV3lKeXRwbGsxc2g1NXJ0ZHZ2OENWaGVWZ3RqR2hlYjVDVWlwOTdEb2pITGY2SGVybmdFd3dxQ0VFa1ZKTm5udEl2Ym41UDJJblpXRVU?oc=5",
+    "source": "Simmons & Simmons",
+    "date": "2026-12-10"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "bird-bird": {
   "latest": [
+   {
+    "title": "NORTH WEST BYLINES: The digital barrier to rejoin",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wME93MW9WVmpTaWlNb0sydklZak1ZZVM5a2JaajZCcnpfMVdNSnpOVFhUMTJkTTlUQmVxVkRLT3lGMnVTYU9yaUdZMUJtUlprbU1JY25KSGczb3YtMVlaNmRwMjNsTloybkJERnRZcEw5UDdEbll5NENOckc?oc=5",
+    "source": "Bylines Network",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "Fadel Partners Inc. Completes Merger with Fantastic Holdings; AIM Trading Cancellation Scheduled for 4 January 2027",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcW95WU5wOVg5TVBFRTFQRUVuVFJEa1EyQi1oeW9Kb2RWMFFKdmw4UEloeEJkX0Y1NktIOWxHOVBFS3F3czVnVkJRN0c5Y19yeEN5dzVLX2tqV3pKQTVURXB6SHJfaVFnNmkwYmxtRHZWWFptdE5sVmUweGVQMnlPSE04bV9IcVhKVWs5eWMxQlRkZUFGTVZJeTZWNERRWjZnSk56RlpwTGdlUFdMbVdUY1M3bUZFSHFpdERTRmN6Zkk0WFpqTlRaU3M3Q2ctZEVDb3dOR3BvMnBOUy1EdEtibi1PU0VfanJERHlfQkxQbmp0dw?oc=5",
+    "source": "Kalkine Media",
+    "date": "2026-12-30"
+   },
    {
     "title": "Law firms hire for disputes and cross-border work",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU3lBMWFjY25LbmJ2WVFMU2lxb0RYd1RuX3NLMXZpTjNVYmhnVGQ3aExDaXhFOXljaC1XeUZ1cExxS3ZDNjhyODhNaXQxYW5vbE15YWg3RzBGeWdGVmtwb1NMQ2hyejhYVmZweUNUemRrQjBhVHZlckhrRWlMZlVLUGtCbmVJRmt6MGFra2hjNkdfaXZzYnNocTJISV9DdE5aRXZ0NlFESjZVeVNsV1hN?oc=5",
@@ -1855,21 +1849,21 @@
    },
    {
     "title": "Full list of UK business and store closures in 2026 from River Island to Quiz",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX0puSWFtVG80SzF5UjFmcG9iX2dteEUyZUxlNmpyQ1NEZjNJMGdiczRFSG9tOF9zYjdGQ0owd0pXV09hN1ZIaENWczhzcXREZi1MdE5feEkyTXQyQWJzdFlqVmlPQWVoRFl2N3RfOElrcDVGYkZZRG9zVlJOYjY1REpHUVY2TVZtd2RBSFo2MGVjV3doSWdsNFgySlNKRG9ETVd0cy01aw?oc=5",
-    "source": "EDP24",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkt3eW84MmxoZ1p0WmhZSmFEX2lzWE9uN1h3STRzaDFlZ3QzR3RTdm10V0NRZlhBVmdCTWl0VWhocjJQT3BfMzZjUWJtRDh5dFR6T19fNllFOEtnLTQ3SUpFLUFXYmdJcGJieVJFakNONXkwbGY5dWZXRnljX0h5RDB3U0hGWDNYY3VROXBKMHV5V3p3MG9LdF9ZM2dJMEhJTGc?oc=5",
+    "source": "Lancashire Telegraph",
     "date": "2026-12-28"
+   },
+   {
+    "title": "Beloved beauty brand files bankruptcy notice after 57 years",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2J4Z1ZrcTJ0bFdybWFWcW44RnNmdV9kU2p4M0pOb296Rl9VYTBMa2h6MWJvMG5CNkc4MTVPWm1IMWhyb1ZKeGhFT0Jod1JPcTk2V3ZZRDZOODRKaDhPYnlvUWUzdGNxei03XzlpVVdfR2UxZVRHRlFxUERFX3Y1aTFGZEFMV25XaGMzTVNtMFFzakczeTdQaEppb0UyQmFSS0dENDVTZw?oc=5",
+    "source": "TheStreet",
+    "date": "2026-12-26"
    },
    {
     "title": "Bodycare Files New Administration Notice Eight Months After U.K. Store Reopening",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ1k0QUFVSEFVOFJ1QWNnTFJtRVVUQ2tDNzAxXzNqQ0VUMnlzTFY2cnMzRU5ZNkFtS1ZIQTYyYkg0emVMNTNDX0hlbTJ6ZXJUMzMzd0l5VUN3ek9weTVGenZ0LWdSbDQ4VnNCc3k3eXo4Q2kyb0ZZOWJENVppM0hMSXBGYTBOU0VNZjk1ZXNzR2UyTnc?oc=5",
     "source": "gadget.qoo10.co.id",
     "date": "2026-12-26"
-   },
-   {
-    "title": "Global beauty retailer files bankruptcy notice after 57 years",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZTVxRHFpUmtYTDliQTk1V0dBV29kNGxzcXl1TmpkczRDUTBHNkdNZ0RBWWZYUHNLZWd1eWZnbUNsNUszYkg5R1JUcmlwMDZYclM4RGtPYzJ2cjFTQlVzMDA0MS1nZTBFMGIzNWt0UkVBV3FHSFU5T0dLRnhQZWRBc1dQU1JzVHFPUzdmT2N3?oc=5",
-    "source": "AOL.co.uk",
-    "date": "2026-12-24"
    }
   ],
   "plans": [
@@ -1916,13 +1910,13 @@
     "date": "2026-12-14"
    },
    {
-    "title": "Key trends in the UPC litigation market in 2026",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTmM2Y0tCb3hBdDBTM1ozNm1nMDNYOEFNV0hmb3RoYkp5NF92dkYteEZHX3d6Z1Y4NkN6bjlfSkRtaXptMlRuNjFQZjQwUUVxY0NPU29oeklsMjBnM0xQbVk4Q1pKV29IRVJyaXdlcGtnT0dFXzlZb2hwRGoxQzhON3J3ZmpHR096UXRTaTZaWjFHVW1CZDdFaU9yQU8?oc=5",
-    "source": "JUVE Patent",
+    "title": "Don’t assume confidential business info is protected",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmg5S0VNaHo3a21Gc0hJZm5PNXplRVdHdUpLQ1ZjUC1sbzN2U2Z5bzQ5YXZsdlJ2b2ZhdGd2Q3F1OWZQdzcwWERSLUlqNTFOUnBabDk0ZEoybUdFOWdMYmhEbEVZSTBwVXZUWnU5Nm1nMjRMUHFPSHlGTTVfb1FKa0tXU0NtelNWdE5TcFU0RXpCdmxOXzZ1Xy1SMlNPcURncWR3X21tS2VrOEcwaGlySEtn?oc=5",
+    "source": "The Law Society of Ireland",
     "date": "2026-12-14"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "pinsent-masons": {
   "latest": [
@@ -1983,19 +1977,43 @@
     "date": "2026-12-18"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "cyril-amarchand-mangaldas": {
   "latest": [
    {
+    "title": "Cyril Amarchand Mangaldas advised on the INR 1,000 crore public issue of NCDs by Adani Enterprises Limited",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVnBpVWNyTFJLOGlfWTAxbHFqUlF3QTlZOWNoZzBIbXlnUFdlY2dnZmVjMjMzSEx0aXJURmtFaE1yMTdKb3FuRVNrSkFvbEhHSVhvQ2RMY1VrdkxVSHA5cGM2bmJGU1dPZlpTYlNnTnFqN0RjYXNueGZ4T1A2LWY0R1RHbGt3aUJwSHJyTV9KUnd2ZXlDaHZ3YzdpS2ZqT0JNZnhTZmhhemgzNW1DNlE0TElxRFJuYXdIT3FPcVlTeDZuZ2VSRjNoWGFXSklCS25yaURBZGJjVmx6eU9oV3Y4SjdDazI?oc=5",
+    "source": "BW Legal World",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Cyril Amarchand Mangaldas Advises Alta Capital on the sale of its SPV holding the commercial office building 'Tablespace Towers' to EAAA India Alternatives Limited",
+    "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNdTdDdjNLVTQ1UmZiV2lkY01fMEtCSzl1Y01STE5hU01vQzBZWEJDQkY0WHRja19LTWhsZTF0SEwzVF9MMlAyQWlFakxFNERDTE9tSWd0MjZnem0tcDNOU09Sa0wtSHNLUDljOTJXZXNqbGNIVHBnT0llR1JJX1pyQnJrRkV0b3pvTmZpSHlkd1VmcUx6WElkMjFia1JWeUdoblp4RExOcTBMREV6aURWS2I3NUFRUGhfUEZxX0FnWTVOVG4zdWJqSUNFSXdxTHBob0NUOXNFS2F2c1VJdmI2S2V1dkMzSUVUNm9jT2JLZnQ3enA3OXk2aExQVTNKMVRXUTNTOVlLbWNGd0xSYjVwZ1ZlU0FUQlNoTTFoRWlFcHBWU3cxejdkbXZnbGs4Zw?oc=5",
+    "source": "BW Legal World",
+    "date": "2026-12-31"
+   },
+   {
     "title": "Cyril Amarchand Mangaldas acts as Indian legal counsel to Carlsberg India Ltd. on its INR 36,728.03 million IPO",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUx5MnBMM25PcjYtdTJzUVFBR3ItYksxOU5kbnJDNmkzcUoyelJZdldNR2phdG94WHlwYTVVTHFQTFdvdVF6emxnaUpJMUVTRlhIRmZfUmFNa1Rac2RyWHNQMEE2bkpDenZXMUxQQ2didWNRLVcxTzlDQ3UxTTAtRDNpQk5JYkY1U2cyNF9HaC0wWE1hQ1Y5ZnBkZTZpLTVxalhB?oc=5",
     "source": "SCC Online",
     "date": "2026-12-31"
    },
    {
-    "title": "Shardul Amarchand Mangaldas Advises on NDR InvIT IPO | SCC Times",
+    "title": "Shardul Amarchand Mangaldas, Trilegal Advise On Acko's Proposed IPO With Rs.1,250 Crore Fresh Issue",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZWxJYWNPWUpwSUVIb1VnWThwN3o2dDN3ajlJZU9QUnlhYWdlNUs5WktQODFORDBKWV9kSGFrNl9BZjRtOFA0V2JrZ3o2dGZmZ05xVEFyWnVCYlFJWEFiMXZhSjgwczhvTHMxVU9rX0ZmU053SUIwUFZ0X3ZGNlNJcG94ZC1aRkNRMUpQakVmMjQzclk?oc=5",
+    "source": "LawChakra",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Shardul Amarchand Mangaldas & Co advises ICICI Securities, Ambit and Axis Capital on ₹7,500 million IPO by NDR InvIT Trust",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR2p2SmpOU2pwYnQ0RUVRUFc4eHNXMUpHcjF3VW1pTk9xR2Jvc1VmcEtTdWp4bklsU3dHVTB4aFc2R3lFbjFYazI1QWlmcW1yUmhuQXIzZTlKeS1yQllFeGJZQlA2VTJZRU5pcmg3RHNKOU1oOGFFSF92bkVhdV9YcTExUlI4VlkycDBBRTRYQXozc0dnTmE4bzlCUDF5bTlWM0ZSVXVSLWVKZw?oc=5",
+    "source": "SCC Online",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Khaitan & Co. Represents Skechers South Asia in Counterfeit Goods Enforcement Action | SCC Times",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDRuTU5lbDhvOGU5MFVRaXRDRDEwZ3NLTFQ0OURyTVgzOXJrOVU2MHhFaUVXVnNDZTZOV0JJRmd5RlBMdnFmcHZfSjN2VmRIbmJNRi1ObUk0N0oySEtQT1hTZHFxRFc1U0x2THJ3Q1BLNGxRUW45RkFwOUtFLXlkWVdvYnI3cUlURS1HbGs1TXdLYnRodmZfOXlrVzdpWGN6c1J5NVdxaWJJSGQwY0RyTW9LLTZrZw?oc=5",
     "source": "SCC Online",
     "date": "2026-12-31"
    },
@@ -2006,52 +2024,46 @@
     "date": "2026-12-30"
    },
    {
-    "title": "Shardul Amarchand Mangaldas Advises Steadview Capital on Atomberg IPO | SCC Times",
+    "title": "Shardul Amarchand Mangaldas & Co advises Steadview Capital Mauritius Limited on the ₹1,329.56 crore IPO of Atomberg Technologies Limited",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc196UGtPTTBoU0x1eGF4dHpBM2JpUWNDRGtrUy14aGRaam5uQ3lwTW9DQ3FVQUo1cEtJV0hfeVA2OFlPODdCUDM0elZkV1liQkFybUNOTU5UNDJqUmlWRUR5QmlWTi1VTThjbmhlMkJVRXo4RTV4eG4zZndHNUNnLUdHa1A3cjZHdm9fWFRHbzA3TEpxUG5QSVc2NUs1MGdHLU1TRmNuRDN5UlZzZXJEQ0JHR08?oc=5",
     "source": "SCC Online",
     "date": "2026-12-30"
    },
    {
-    "title": "Lex Consult Advises Zeropearl on its Investment in WealthQ, An AI-powered Wealthtech Platform",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbE1ibk96MUpTa1NvOWp2TC1HTzl2bUcxbUZYZ0FLSXUzXzRFbjNaal9wT2c1T0lkRUpJVWgwNVZyNC1wd2tIdUlzN09veUNYNjNNZ1lreWNVdmp2U0xtTk5SRy14czBtYTFIcHhPRDhfX3pYTHlZcGhMeUpmQUt5RHJ5Q0NrRUJVTzl2Qmt6UzhqY1hlMjV1RklZM3p1U2w1ZDg2NEZKZnlYdkNBS0NiMnlQa1kyUG03aFEyamhiVmxUQU5uVjN6YVdmQmNLa2RpQkE?oc=5",
-    "source": "BW Legal World",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "NLU Delhi, mentblue launch Certificate Course on Contract and Commercial Drafting",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdGxBbjhUcEdNS3RQcnBIcnpyQV80bmp0aVZVWmpqcHByZi01REJMX2xXVU1DMXVUZEgzTWlFTUhxdnE2VVNLbW5xZllVeGQtZkh6TFZINjhKYXpiNlVBS3dyZzhGREprZmFlWkRqaFYwUE5QZVBVRFNnY2s1VlNGMHpVUUlHRHdRa1B6TlBkTVhfSkhyN05qWl9hN09mbl9QRloxY1NvMHN0YU4tUE91aThLMUxITVR1OVhreThrRTYzTmR2Q1dMTtIB1gFBVV95cUxNNC1hWGljdEx2RlJWQVNNb2NWTXktQjQxSDJHMjV2SWt6MVR1THM5NnJ6Y3NIb0RsNERVd2ZXRFphcDROd1lWNUdVQTZDSzRzRnJlZlVKTzQ4V09VU2lrMU9CaWRHNVFJSDhuNHY4SEQtMTVfU1NuZFl4RWhLQXpCLXdjTjRCOEl2TGY5OVdBc0piS1U0c2llakVESy1YbV9yM05NcVdmaUNhQnQyRjBLX0tHRDhsVlpXVXVLQjUwNUJQaEJHeVNDczVFVjhRSFlDU0V6N1V3?oc=5",
-    "source": "Bar and Bench",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "SAM advises Transbnk on US$30 Million Series C Funding | SCC Times",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcVNkMmtoQjd0NXNqbk5kcHFiR2R2UGd4MWFMdDRoWkZWYnF1MGpOVVZ1dmRwaHl4aXJ4SENCcVRtN21rVU1IZjk5ZUZ5dkNJMG9yRHlNUXRsVENBTFI0RnpHNUpJVnZjWDlvaHRhc2FBM3QwY2pySGpXa05jcGc2Tm1ma2dSY3JjYlhqTHp1bVBnWkVzWjFvVnppQWpIV3puVzZRcjhwbmVDclhUcU1LUk12MGNWT2c?oc=5",
+    "title": "CHRIST University Organises XVI SLCU-CAM Constitutional Law Moot Court Competition | SCC Times",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQTloNHUxNlZBQ3lvS0NWRV9TeHdDY29xX2g2anhwVElpNmdJT2lSWktIcWVIUXNlSHRHLWVNa1ozS0laaUlzXzhBNmpySGF5Z3E5UVZZR29ZbHFDbWJ0QTNzM2dkSUZ1WEhJYmRHODZqYVRtNFhaWGpjWGU2cjFGUkxfN0VrckllWUlGZ2ZES0JaajU3cVVBOS1rQTBEd2ZZME9GdVZJOXJKdXlwdTJCaUxQdFAwbVEzZ2xaXzY1RHp3LWktY3NN?oc=5",
     "source": "SCC Online",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    {
-    "title": "Cyril Amarchand Mangaldas represents Ananya Birla-led Svatantra Microfin Ltd. on its INR 21,150.00 million IPO",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX3lpSVhPNnZlcmdHQkdocHBuZ2RDaGZMMVMySXJhYnBQM2gzRlNKVllhUGpRUHpXbld3clQteWpaRVFmeWx3Ym96TFQtSWlFUmtGejlITTU4RXBpdnpsbG82MnNuOVlBa01FX3RaaXlXcEZMN0lCbEc1MlhsNDFYVGs3U3EzV2hXUmQ1bXU5Rmg5Z3BPVXZab0F2R2ttQTJsTlQ2NTRjZw?oc=5",
+    "title": "Khaitan & Co. advises on sale of 11% promoter stake in Happiest Minds Technologies to ITC Infotech",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU1RyOEZDbWdLTmp0TjhSQ1lnQ05jQVA3WUJGSWJ5MEFvXy01UmlVeV9JelRvSVpaLXJOY09nTjFWb0pIUUFocTRrVDdzS0RWUlFBM28tVkV5QWNYT2tIcEZoWkM0Q3RRTExvZ0VCd0JKTmowOS0ySUJhSGdQYWIzelNsVTNmdHRCMkVFempqaXlnSEpubDhoci0xQldSMElJZmQ5VHdkZkYzUzR3?oc=5",
     "source": "SCC Online",
-    "date": "2026-12-28"
-   },
-   {
-    "title": "CAM strengthens Mumbai corporate practice with new partner",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02YURWVm01X1M3SUQwaV9SZHlmcmVLSUZ4dXJlN0F2dl9tSGJTQi16dmg3Z3dFQVgzclZ4NE41cUJOSmxTOTRzRE5oeVNOa0U0U01IaGcySXBhdWZQOFQ3WEhzVkxRWUVSMWhmTkxNcnd6Z0cyUHhkNGRucGQxYTA?oc=5",
-    "source": "Law.asia",
-    "date": "2026-12-28"
-   },
-   {
-    "title": "SAM hires general counsel as corporate partner in New Delhi",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoazBJMmVvbHA3OHFDaFUwS2F4V0IwRWdxV3V5QmJjbVZXZW14RXJUN3NhM0RJeDhyU2J6ektCSVZreDJFZ2Q2WDA4Yy05ckhPUGk5UzUtVjJkeFRUc19UMXIxamhXelhEcTUyMVB2NA?oc=5",
-    "source": "Law.asia",
-    "date": "2026-12-28"
+    "date": "2026-12-30"
    }
   ],
   "plans": [
    {
+    "title": "Cyril Amarchand Mangaldas Advises Alta Capital on the sale of its SPV holding the commercial office building 'Tablespace Towers' to EAAA India Alternatives Limited",
+    "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNdTdDdjNLVTQ1UmZiV2lkY01fMEtCSzl1Y01STE5hU01vQzBZWEJDQkY0WHRja19LTWhsZTF0SEwzVF9MMlAyQWlFakxFNERDTE9tSWd0MjZnem0tcDNOU09Sa0wtSHNLUDljOTJXZXNqbGNIVHBnT0llR1JJX1pyQnJrRkV0b3pvTmZpSHlkd1VmcUx6WElkMjFia1JWeUdoblp4RExOcTBMREV6aURWS2I3NUFRUGhfUEZxX0FnWTVOVG4zdWJqSUNFSXdxTHBob0NUOXNFS2F2c1VJdmI2S2V1dkMzSUVUNm9jT2JLZnQ3enA3OXk2aExQVTNKMVRXUTNTOVlLbWNGd0xSYjVwZ1ZlU0FUQlNoTTFoRWlFcHBWU3cxejdkbXZnbGs4Zw?oc=5",
+    "source": "BW Legal World",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Cyril Amarchand Mangaldas advised on the INR 1,000 crore public issue of NCDs by Adani Enterprises Limited",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVnBpVWNyTFJLOGlfWTAxbHFqUlF3QTlZOWNoZzBIbXlnUFdlY2dnZmVjMjMzSEx0aXJURmtFaE1yMTdKb3FuRVNrSkFvbEhHSVhvQ2RMY1VrdkxVSHA5cGM2bmJGU1dPZlpTYlNnTnFqN0RjYXNueGZ4T1A2LWY0R1RHbGt3aUJwSHJyTV9KUnd2ZXlDaHZ3YzdpS2ZqT0JNZnhTZmhhemgzNW1DNlE0TElxRFJuYXdIT3FPcVlTeDZuZ2VSRjNoWGFXSklCS25yaURBZGJjVmx6eU9oV3Y4SjdDazI?oc=5",
+    "source": "BW Legal World",
+    "date": "2026-12-31"
+   },
+   {
     "title": "Cyril Amarchand Mangaldas acts as Indian legal counsel to Carlsberg India Ltd. on its INR 36,728.03 million IPO",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUx5MnBMM25PcjYtdTJzUVFBR3ItYksxOU5kbnJDNmkzcUoyelJZdldNR2phdG94WHlwYTVVTHFQTFdvdVF6emxnaUpJMUVTRlhIRmZfUmFNa1Rac2RyWHNQMEE2bkpDenZXMUxQQ2didWNRLVcxTzlDQ3UxTTAtRDNpQk5JYkY1U2cyNF9HaC0wWE1hQ1Y5ZnBkZTZpLTVxalhB?oc=5",
+    "source": "SCC Online",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Shardul Amarchand Mangaldas & Co advises ICICI Securities, Ambit and Axis Capital on ₹7,500 million IPO by NDR InvIT Trust",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR2p2SmpOU2pwYnQ0RUVRUFc4eHNXMUpHcjF3VW1pTk9xR2Jvc1VmcEtTdWp4bklsU3dHVTB4aFc2R3lFbjFYazI1QWlmcW1yUmhuQXIzZTlKeS1yQllFeGJZQlA2VTJZRU5pcmg3RHNKOU1oOGFFSF92bkVhdV9YcTExUlI4VlkycDBBRTRYQXozc0dnTmE4bzlCUDF5bTlWM0ZSVXVSLWVKZw?oc=5",
     "source": "SCC Online",
     "date": "2026-12-31"
    },
@@ -2062,13 +2074,13 @@
     "date": "2026-12-30"
    },
    {
-    "title": "Shardul Amarchand Mangaldas Advises Steadview Capital on Atomberg IPO | SCC Times",
+    "title": "Shardul Amarchand Mangaldas & Co advises Steadview Capital Mauritius Limited on the ₹1,329.56 crore IPO of Atomberg Technologies Limited",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc196UGtPTTBoU0x1eGF4dHpBM2JpUWNDRGtrUy14aGRaam5uQ3lwTW9DQ3FVQUo1cEtJV0hfeVA2OFlPODdCUDM0elZkV1liQkFybUNOTU5UNDJqUmlWRUR5QmlWTi1VTThjbmhlMkJVRXo4RTV4eG4zZndHNUNnLUdHa1A3cjZHdm9fWFRHbzA3TEpxUG5QSVc2NUs1MGdHLU1TRmNuRDN5UlZzZXJEQ0JHR08?oc=5",
     "source": "SCC Online",
     "date": "2026-12-30"
    },
    {
-    "title": "SAM advises Transbnk on US$30 Million Series C Funding | SCC Times",
+    "title": "Shardul Amarchand Mangaldas & Co advises Transbnk Solutions Private Limited on US$30 million Series C funding round",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcVNkMmtoQjd0NXNqbk5kcHFiR2R2UGd4MWFMdDRoWkZWYnF1MGpOVVZ1dmRwaHl4aXJ4SENCcVRtN21rVU1IZjk5ZUZ5dkNJMG9yRHlNUXRsVENBTFI0RnpHNUpJVnZjWDlvaHRhc2FBM3QwY2pySGpXa05jcGc2Tm1ma2dSY3JjYlhqTHp1bVBnWkVzWjFvVnppQWpIV3puVzZRcjhwbmVDclhUcU1LUk12MGNWT2c?oc=5",
     "source": "SCC Online",
     "date": "2026-12-29"
@@ -2078,34 +2090,22 @@
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbE1ibk96MUpTa1NvOWp2TC1HTzl2bUcxbUZYZ0FLSXUzXzRFbjNaal9wT2c1T0lkRUpJVWgwNVZyNC1wd2tIdUlzN09veUNYNjNNZ1lreWNVdmp2U0xtTk5SRy14czBtYTFIcHhPRDhfX3pYTHlZcGhMeUpmQUt5RHJ5Q0NrRUJVTzl2Qmt6UzhqY1hlMjV1RklZM3p1U2w1ZDg2NEZKZnlYdkNBS0NiMnlQa1kyUG03aFEyamhiVmxUQU5uVjN6YVdmQmNLa2RpQkE?oc=5",
     "source": "BW Legal World",
     "date": "2026-12-29"
-   },
-   {
-    "title": "Cyril Amarchand Mangaldas advises SKF Engineering and Lubrication India on its acquisition of Luberr Pvt. Ltd.",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQm1RS1ZBWGJJYTkzMHByeVo0d1RNY0xFTXh4UTdCV0tCdVQzX1BuNVluc0dtdHdGMXBwRXpuaWljV2VxbVJmUTNjOS15T2lIdTJyLWoxVEtQMXAzdEljcmZnazFXckMzZ2N0cTNJTVJycWV2blN1bzVMbHZJWnR4c3NWOVZmUl96cEV6TmJIbnkxa2dyWXJNcUViR0xpRUxXa25JNmNhZw?oc=5",
-    "source": "SCC Online",
-    "date": "2026-12-28"
-   },
-   {
-    "title": "Cyril Amarchand Mangaldas represents Ananya Birla-led Svatantra Microfin Ltd. on its INR 21,150.00 million IPO",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX3lpSVhPNnZlcmdHQkdocHBuZ2RDaGZMMVMySXJhYnBQM2gzRlNKVllhUGpRUHpXbld3clQteWpaRVFmeWx3Ym96TFQtSWlFUmtGejlITTU4RXBpdnpsbG82MnNuOVlBa01FX3RaaXlXcEZMN0lCbEc1MlhsNDFYVGs3U3EzV2hXUmQ1bXU5Rmg5Z3BPVXZab0F2R2ttQTJsTlQ2NTRjZw?oc=5",
-    "source": "SCC Online",
-    "date": "2026-12-28"
-   },
-   {
-    "title": "CAM strengthens Mumbai corporate practice with new partner",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02YURWVm01X1M3SUQwaV9SZHlmcmVLSUZ4dXJlN0F2dl9tSGJTQi16dmg3Z3dFQVgzclZ4NE41cUJOSmxTOTRzRE5oeVNOa0U0U01IaGcySXBhdWZQOFQ3WEhzVkxRWUVSMWhmTkxNcnd6Z0cyUHhkNGRucGQxYTA?oc=5",
-    "source": "Law.asia",
-    "date": "2026-12-28"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "shardul-amarchand-mangaldas-co": {
   "latest": [
    {
-    "title": "Shardul Amarchand Mangaldas Advises on NDR InvIT IPO | SCC Times",
+    "title": "Shardul Amarchand Mangaldas & Co advises ICICI Securities, Ambit and Axis Capital on ₹7,500 million IPO by NDR InvIT Trust",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR2p2SmpOU2pwYnQ0RUVRUFc4eHNXMUpHcjF3VW1pTk9xR2Jvc1VmcEtTdWp4bklsU3dHVTB4aFc2R3lFbjFYazI1QWlmcW1yUmhuQXIzZTlKeS1yQllFeGJZQlA2VTJZRU5pcmg3RHNKOU1oOGFFSF92bkVhdV9YcTExUlI4VlkycDBBRTRYQXozc0dnTmE4bzlCUDF5bTlWM0ZSVXVSLWVKZw?oc=5",
     "source": "SCC Online",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Shardul Amarchand Mangaldas, Trilegal Advise On Acko's Proposed IPO With Rs.1,250 Crore Fresh Issue",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZWxJYWNPWUpwSUVIb1VnWThwN3o2dDN3ajlJZU9QUnlhYWdlNUs5WktQODFORDBKWV9kSGFrNl9BZjRtOFA0V2JrZ3o2dGZmZ05xVEFyWnVCYlFJWEFiMXZhSjgwczhvTHMxVU9rX0ZmU053SUIwUFZ0X3ZGNlNJcG94ZC1aRkNRMUpQakVmMjQzclk?oc=5",
+    "source": "LawChakra",
     "date": "2026-12-31"
    },
    {
@@ -2121,7 +2121,7 @@
     "date": "2026-12-30"
    },
    {
-    "title": "Shardul Amarchand Mangaldas Advises Steadview Capital on Atomberg IPO | SCC Times",
+    "title": "Shardul Amarchand Mangaldas & Co advises Steadview Capital Mauritius Limited on the ₹1,329.56 crore IPO of Atomberg Technologies Limited",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc196UGtPTTBoU0x1eGF4dHpBM2JpUWNDRGtrUy14aGRaam5uQ3lwTW9DQ3FVQUo1cEtJV0hfeVA2OFlPODdCUDM0elZkV1liQkFybUNOTU5UNDJqUmlWRUR5QmlWTi1VTThjbmhlMkJVRXo4RTV4eG4zZndHNUNnLUdHa1A3cjZHdm9fWFRHbzA3TEpxUG5QSVc2NUs1MGdHLU1TRmNuRDN5UlZzZXJEQ0JHR08?oc=5",
     "source": "SCC Online",
     "date": "2026-12-30"
@@ -2133,7 +2133,7 @@
     "date": "2026-12-30"
    },
    {
-    "title": "SAM advises Transbnk on US$30 Million Series C Funding | SCC Times",
+    "title": "Shardul Amarchand Mangaldas & Co advises Transbnk Solutions Private Limited on US$30 million Series C funding round",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcVNkMmtoQjd0NXNqbk5kcHFiR2R2UGd4MWFMdDRoWkZWYnF1MGpOVVZ1dmRwaHl4aXJ4SENCcVRtN21rVU1IZjk5ZUZ5dkNJMG9yRHlNUXRsVENBTFI0RnpHNUpJVnZjWDlvaHRhc2FBM3QwY2pySGpXa05jcGc2Tm1ma2dSY3JjYlhqTHp1bVBnWkVzWjFvVnppQWpIV3puVzZRcjhwbmVDclhUcU1LUk12MGNWT2c?oc=5",
     "source": "SCC Online",
     "date": "2026-12-29"
@@ -2151,12 +2151,6 @@
     "date": "2026-12-28"
    },
    {
-    "title": "Cyril Amarchand Mangaldas advises SKF Engineering and Lubrication India on its acquisition of Luberr Pvt. Ltd.",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQm1RS1ZBWGJJYTkzMHByeVo0d1RNY0xFTXh4UTdCV0tCdVQzX1BuNVluc0dtdHdGMXBwRXpuaWljV2VxbVJmUTNjOS15T2lIdTJyLWoxVEtQMXAzdEljcmZnazFXckMzZ2N0cTNJTVJycWV2blN1bzVMbHZJWnR4c3NWOVZmUl96cEV6TmJIbnkxa2dyWXJNcUViR0xpRUxXa25JNmNhZw?oc=5",
-    "source": "SCC Online",
-    "date": "2026-12-28"
-   },
-   {
     "title": "Cyril Amarchand Mangaldas represents Ananya Birla-led Svatantra Microfin Ltd. on its INR 21,150.00 million IPO",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX3lpSVhPNnZlcmdHQkdocHBuZ2RDaGZMMVMySXJhYnBQM2gzRlNKVllhUGpRUHpXbld3clQteWpaRVFmeWx3Ym96TFQtSWlFUmtGejlITTU4RXBpdnpsbG82MnNuOVlBa01FX3RaaXlXcEZMN0lCbEc1MlhsNDFYVGs3U3EzV2hXUmQ1bXU5Rmg5Z3BPVXZab0F2R2ttQTJsTlQ2NTRjZw?oc=5",
     "source": "SCC Online",
@@ -2165,7 +2159,7 @@
   ],
   "plans": [
    {
-    "title": "Shardul Amarchand Mangaldas Advises on NDR InvIT IPO | SCC Times",
+    "title": "Shardul Amarchand Mangaldas & Co advises ICICI Securities, Ambit and Axis Capital on ₹7,500 million IPO by NDR InvIT Trust",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR2p2SmpOU2pwYnQ0RUVRUFc4eHNXMUpHcjF3VW1pTk9xR2Jvc1VmcEtTdWp4bklsU3dHVTB4aFc2R3lFbjFYazI1QWlmcW1yUmhuQXIzZTlKeS1yQllFeGJZQlA2VTJZRU5pcmg3RHNKOU1oOGFFSF92bkVhdV9YcTExUlI4VlkycDBBRTRYQXozc0dnTmE4bzlCUDF5bTlWM0ZSVXVSLWVKZw?oc=5",
     "source": "SCC Online",
     "date": "2026-12-31"
@@ -2177,7 +2171,13 @@
     "date": "2026-12-31"
    },
    {
-    "title": "Shardul Amarchand Mangaldas Advises Steadview Capital on Atomberg IPO | SCC Times",
+    "title": "Shardul Amarchand Mangaldas, Trilegal Advise On Acko's Proposed IPO With Rs.1,250 Crore Fresh Issue",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZWxJYWNPWUpwSUVIb1VnWThwN3o2dDN3ajlJZU9QUnlhYWdlNUs5WktQODFORDBKWV9kSGFrNl9BZjRtOFA0V2JrZ3o2dGZmZ05xVEFyWnVCYlFJWEFiMXZhSjgwczhvTHMxVU9rX0ZmU053SUIwUFZ0X3ZGNlNJcG94ZC1aRkNRMUpQakVmMjQzclk?oc=5",
+    "source": "LawChakra",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Shardul Amarchand Mangaldas & Co advises Steadview Capital Mauritius Limited on the ₹1,329.56 crore IPO of Atomberg Technologies Limited",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc196UGtPTTBoU0x1eGF4dHpBM2JpUWNDRGtrUy14aGRaam5uQ3lwTW9DQ3FVQUo1cEtJV0hfeVA2OFlPODdCUDM0elZkV1liQkFybUNOTU5UNDJqUmlWRUR5QmlWTi1VTThjbmhlMkJVRXo4RTV4eG4zZndHNUNnLUdHa1A3cjZHdm9fWFRHbzA3TEpxUG5QSVc2NUs1MGdHLU1TRmNuRDN5UlZzZXJEQ0JHR08?oc=5",
     "source": "SCC Online",
     "date": "2026-12-30"
@@ -2205,15 +2205,9 @@
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3dDbHNyQ2NHZG51N1dnUEhfNnJQOHdvSjhjbVB5MTNYVzR2NTFsQzhsY01Pb0FNcktqV1NXR3Q3ajM4bm1TZ3ZsUnRJRjFyMWFocGpycGxnQW9qbmxOS0FSZDI1eXNQdmk4d3JXS1pNN2x6YnhmSVBnd3BORmJxY3lIOGtVV09SQlhTYmdkSU45UWV5TnQyc0phUG5NMUVzd3FkRnBpTF9WeEVTWmFrT2RaMTFCeHM?oc=5",
     "source": "SCC Online",
     "date": "2026-12-30"
-   },
-   {
-    "title": "SAM advises Transbnk on US$30 Million Series C Funding | SCC Times",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcVNkMmtoQjd0NXNqbk5kcHFiR2R2UGd4MWFMdDRoWkZWYnF1MGpOVVZ1dmRwaHl4aXJ4SENCcVRtN21rVU1IZjk5ZUZ5dkNJMG9yRHlNUXRsVENBTFI0RnpHNUpJVnZjWDlvaHRhc2FBM3QwY2pySGpXa05jcGc2Tm1ma2dSY3JjYlhqTHp1bVBnWkVzWjFvVnppQWpIV3puVzZRcjhwbmVDclhUcU1LUk12MGNWT2c?oc=5",
-    "source": "SCC Online",
-    "date": "2026-12-29"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "azb-partners": {
   "latest": [
@@ -2286,6 +2280,12 @@
     "date": "2026-12-29"
    },
    {
+    "title": "NLU Delhi, mentblue launch Certificate Course on Contract and Commercial Drafting",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdGxBbjhUcEdNS3RQcnBIcnpyQV80bmp0aVZVWmpqcHByZi01REJMX2xXVU1DMXVUZEgzTWlFTUhxdnE2VVNLbW5xZllVeGQtZkh6TFZINjhKYXpiNlVBS3dyZzhGREprZmFlWkRqaFYwUE5QZVBVRFNnY2s1VlNGMHpVUUlHRHdRa1B6TlBkTVhfSkhyN05qWl9hN09mbl9QRloxY1NvMHN0YU4tUE91aThLMUxITVR1OVhreThrRTYzTmR2Q1dMTtIB1gFBVV95cUxNNC1hWGljdEx2RlJWQVNNb2NWTXktQjQxSDJHMjV2SWt6MVR1THM5NnJ6Y3NIb0RsNERVd2ZXRFphcDROd1lWNUdVQTZDSzRzRnJlZlVKTzQ4V09VU2lrMU9CaWRHNVFJSDhuNHY4SEQtMTVfU1NuZFl4RWhLQXpCLXdjTjRCOEl2TGY5OVdBc0piS1U0c2llakVESy1YbV9yM05NcVdmaUNhQnQyRjBLX0tHRDhsVlpXVXVLQjUwNUJQaEJHeVNDczVFVjhRSFlDU0V6N1V3?oc=5",
+    "source": "Bar and Bench",
+    "date": "2026-12-29"
+   },
+   {
     "title": "CCI Unconditionally Approves Cloudnine’s Acquisition Of Apollo’s Cradle And Fertility Businesses",
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYU1pT0QwSVphNnNrbTVPdVlKZjlpWHNVb19CTkdVRTNxSHNZZ3R3WkR0a2JwSEtVbFpJN2hWVHlEWTVhc3FwaXREbm5OZEk4RUZMaFNZelVqMjdqMDgtMXJTaFJ5OWpBeVhIOFZNX1VSbWlta09vUG1ISzZDaVFKUWtGODJkLTNFc1EzS1hmZE1UcmJfZ3FfSlpTTDJ3NWVVdWF4RkNCdU9hUnZremtaWlU4RVJWTVBrSlZPTDZXM05Ickh3Mi1zOTc5dGNnQTZxZW1WbWtGSDd3V2hlcDJUR245LW9oMmdiZU1GYWh4cXNFYnVIWlE?oc=5",
     "source": "Legal 500",
@@ -2310,22 +2310,22 @@
     "date": "2026-12-23"
    },
    {
-    "title": "Khaitan & Co, AZB act on Rafael Advanced Defense Systems - Centum Electronics joint venture",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb3JhUm5oMnJvSHhjU01ZLXJFbU1iSkYyTmJUOU1Vc2NoUk1FZzY4UUxST2Q3MEx3VnFjbDd6XzFRZU5WUklzbGNaTl96ZGlEWk9UYWVUc0toR3ZxaGZoTXQ2NGFyVnJkaVN2YTgwQ2dkSEZwRmdFQlU2VGJWaGZtakdXXzE4aWZ6UWo1M004enpMTUhQaUNqS1hZVUhKbUZCY3RPTzJrekM1R1ZIU002cDVZM0hvU2ttM1pyV0N5UDk3M084cFV5SmwzZERxVXg50gHeAUFVX3lxTFBIbkFvMXlZWnJmTjhnR0x1SlRtdjRjVkNiRUIxVDlvZVktTThQOVd1MldlQm8zbGJlSUpFZnNQMWM5aG50bHJjaDNuWGF2clF2T1hyWHN2UlJqZGVZaFhXbmluMVpGcThzX1ROWUtOUmtyMDZoUnpoVU5wX2NTdTJod2Vya1NDcWl6Q3ZWaUhPaVRQYk92X2JCbUhDbFBFZzVnd1o0N2FDRzl1a1hZal9qZXl5T2FqcHZ2OFFXYU5ZU093NFFmZEhhaTdzMG9EVUpibFRXZ1d3bjl1SVkzdw?oc=5",
+    "title": "Resolüt Partners, AZB act on ixigo's ~$150 million majority acquisition and open offer of Yatra India",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWk50VGQ4OThCU29DUDctNEZWb2hwVDBYbFY3b0I5ZTNYeHc3Ym4wQXRoczJyNFE2Q04yYnRYRkJoa2ZfNGZiVmpOdGYxYVFKbG44VTBFXy05cE4xaWNBZElGTm53dkU2V2s0S3hublNlcjBnVlhpQXpJd1J5enFrbUFqVmhuaV9BOEtLMy0yWjIxOWdSdno0R3JBaGRxc3BKZnNvSlhJbUNNZXlITm80Z3hWZ05yVU56Q0ZVZERUZ2RpTTdzdGlnMFk1WUtqRmNSQUUwUHljenpkejRm0gHqAUFVX3lxTE5UVUNndE9lb1NCQXdTS3BVUThRclRaNWhkX3NQRll0QkxRYUNWendaV2w5QXZMLWtJUld4UGpIS096eVVoNEZzV3BSVTc5M2NNZnVZSl8yUy13OUdUT0tMWkhOU1pEM2lHMVduTXZJeGpTOGxhSWwtN3QwUk8wU3lLampJTGoydTBuZHV0ZGQ2VF9DenFobG8wOGlhS3hzNFRQRUhhVms5Q01reWlkcXJtTUFCRXFwYzBsLXNobDZEbzMwOTZ6SUtlMWNjMkZ2UlFCVmRGejV1a0Z4Ulh6eFMyNFNNZTNkd3ZmUQ?oc=5",
     "source": "Bar and Bench",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "India’s top law firms step up partner hiring by 27% in FY27",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOWFiQVYyZ1VZYjVmOEVCZmNWUFB1WkdSZ2Z3Wm5qTjM3SFR1SjcwNU1YLW5CTzJ5RGdKUmRTSWd0X1czYzBocmEwbWFFTE52SVNVUTgyN2ZlMDhmVVk3dDJVUXh6MHZ3LV94WHhmWXhGemRWekRlWjE0Y1VDampmVDhYSGJyUmE2b2k1Q1Q5QmlicU1YWlNIdFg2QmFEdXMtdGxzTXdkcUJtZFnSAbABQVVfeXFMT2hxbUkwek9UT1F3MU84dG94NmQ5UXRtSF9oSFhQSFdmb09uUjFsTHJ2OFE4RWVzdlVvWDNQUUZjZUpYaWtEX3Z0UDFmNzh3dEJYZEZ4X2VWeU9jdlVmS3Bua0lUNVJPYkFHSHNTM2ktY2hkVkxEYVJQZjZLRGh0WmF5cy1FZ0o2d0JFeG52Wkd4N3oyTnNlZGhoa0NxclJkLUFuVUc4M2tMeTRfODlGVlc?oc=5",
-    "source": "Livemint",
-    "date": "2026-12-22"
+    "date": "2026-12-17"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "khaitan-co": {
   "latest": [
+   {
+    "title": "Khaitan & Co Advises Navi On USD 200 Million Equity Fundraise",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWpLTGJ1b3RKUXEwZ3k1U0VuUEd3Mml1TVdFT1otc21wS0NqdlhWbXJBVldfZU9GM3B0aWt2cmhBSlpUWGlySld2VTNoNVlubWFWMXN6YlZTM19HQzBsd2g3NnZ5bEREelJhSGRiQnVfQU1Vd2R0S1NwYS1iLVBBSWc2aEJhOEpPUzZvODBOcjlkWmlKbEE5ag?oc=5",
+    "source": "LawChakra",
+    "date": "2026-12-31"
+   },
    {
     "title": "Khaitan & Co. Represents Skechers South Asia in Counterfeit Goods Enforcement Action | SCC Times",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDRuTU5lbDhvOGU5MFVRaXRDRDEwZ3NLTFQ0OURyTVgzOXJrOVU2MHhFaUVXVnNDZTZOV0JJRmd5RlBMdnFmcHZfSjN2VmRIbmJNRi1ObUk0N0oySEtQT1hTZHFxRFc1U0x2THJ3Q1BLNGxRUW45RkFwOUtFLXlkWVdvYnI3cUlURS1HbGs1TXdLYnRodmZfOXlrVzdpWGN6c1J5NVdxaWJJSGQwY0RyTW9LLTZrZw?oc=5",
@@ -2333,7 +2333,7 @@
     "date": "2026-12-31"
    },
    {
-    "title": "Shardul Amarchand Mangaldas Advises on NDR InvIT IPO | SCC Times",
+    "title": "Shardul Amarchand Mangaldas & Co advises ICICI Securities, Ambit and Axis Capital on ₹7,500 million IPO by NDR InvIT Trust",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR2p2SmpOU2pwYnQ0RUVRUFc4eHNXMUpHcjF3VW1pTk9xR2Jvc1VmcEtTdWp4bklsU3dHVTB4aFc2R3lFbjFYazI1QWlmcW1yUmhuQXIzZTlKeS1yQllFeGJZQlA2VTJZRU5pcmg3RHNKOU1oOGFFSF92bkVhdV9YcTExUlI4VlkycDBBRTRYQXozc0dnTmE4bzlCUDF5bTlWM0ZSVXVSLWVKZw?oc=5",
     "source": "SCC Online",
     "date": "2026-12-31"
@@ -2357,16 +2357,10 @@
     "date": "2026-12-30"
    },
    {
-    "title": "Shardul Amarchand Mangaldas Advises Steadview Capital on Atomberg IPO | SCC Times",
+    "title": "Shardul Amarchand Mangaldas & Co advises Steadview Capital Mauritius Limited on the ₹1,329.56 crore IPO of Atomberg Technologies Limited",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc196UGtPTTBoU0x1eGF4dHpBM2JpUWNDRGtrUy14aGRaam5uQ3lwTW9DQ3FVQUo1cEtJV0hfeVA2OFlPODdCUDM0elZkV1liQkFybUNOTU5UNDJqUmlWRUR5QmlWTi1VTThjbmhlMkJVRXo4RTV4eG4zZndHNUNnLUdHa1A3cjZHdm9fWFRHbzA3TEpxUG5QSVc2NUs1MGdHLU1TRmNuRDN5UlZzZXJEQ0JHR08?oc=5",
     "source": "SCC Online",
     "date": "2026-12-30"
-   },
-   {
-    "title": "Hogan Lovells Cadwalader, CAM, Khaitan & Co advise on Svatantra Microfin's $230 million IPO",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNmJCMV9yUmdLeGJaTFFtSXV0SFFUTjFBRkNxY0VrbGF3eExlTnZXUVFrNGV3MkRCYnpfbU55dlJNdE00YmxXSy13MndhYmJ4NVdSS21qT2x0MGc3VHM3Yy1tanFCWlJlVkVpSmNYNXZOS3k1X1VSV29Jd0Y1V05Ock11Vk9xUmNwTWtwODA4bHdPWHh1cUdyaG1BLVNONzladHhRdnBLa2lBYkxsa1pRaFRUdko1SlVaQ1hTWExFTmF4cDR5clJmdi1ZUGZCeGxyZHpmRmlfSkFITUFCd09sSHVNc3hoS0dNOFBN0gHwAUFVX3lxTE5nUzd0NjlBTG9HMTNNRFNsMi1ETjUzdGptMHgwVWdnc291bk9yQ0toNV9EMm11UDE5TjhacFNLY2pFX1VDTlVkb09GSTc5SnFhNExLbnZhUzd6LUl4cDZZc0Y5eW82a1Q5OVpvcEFoOHExUHZ4VHd6ajZSa1ZfS0xVd3B0OURYUzhOWWJNN21seDNtUmpZUEFPd3FMZ0xPTW56UF9rUHN3aWR6YWtjdkxZM093STkwaE04QWN0WWVRR2RoV3Z4bzE2S2RURmNXYU9yOXJoZHdEaHhlcGRVWXFMRjdRS1prbDc5dFp3ZGI4Rg?oc=5",
-    "source": "ETLegalWorld",
-    "date": "2026-12-29"
    },
    {
     "title": "Khaitan & Co advises Navi on $200 million equity fundraise",
@@ -2375,19 +2369,25 @@
     "date": "2026-12-29"
    },
    {
-    "title": "Khaitan & Co. advises Swedish company Höganäs AB on acquisition of Industrial Metal Powders (India)",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcWVoVV9JcW8wanQzaUIzWHdPSjFNSVhpZU1YaVRWSEZJZ2xtTlV2MEtYbVJXenA3QUJoYUFINGMwVW5EOUFrUzNWcEJRV2wySWpHRkFsbjh1QldSalYxNlhZdGdVbzhKcVota1BMS1JBSTNwZDV1emhENmJnazVQc3pDTkNNMGl6b1h5MENHVDVWd1Ywdzk4eVhselpNUm9xbVVRTDhYeHBNTWk2ZjkwaA?oc=5",
-    "source": "SCC Online",
+    "title": "Hogan Lovells Cadwalader, CAM, Khaitan & Co advise on Svatantra Microfin's $230 million IPO",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNmJCMV9yUmdLeGJaTFFtSXV0SFFUTjFBRkNxY0VrbGF3eExlTnZXUVFrNGV3MkRCYnpfbU55dlJNdE00YmxXSy13MndhYmJ4NVdSS21qT2x0MGc3VHM3Yy1tanFCWlJlVkVpSmNYNXZOS3k1X1VSV29Jd0Y1V05Ock11Vk9xUmNwTWtwODA4bHdPWHh1cUdyaG1BLVNONzladHhRdnBLa2lBYkxsa1pRaFRUdko1SlVaQ1hTWExFTmF4cDR5clJmdi1ZUGZCeGxyZHpmRmlfSkFITUFCd09sSHVNc3hoS0dNOFBN0gHwAUFVX3lxTE5nUzd0NjlBTG9HMTNNRFNsMi1ETjUzdGptMHgwVWdnc291bk9yQ0toNV9EMm11UDE5TjhacFNLY2pFX1VDTlVkb09GSTc5SnFhNExLbnZhUzd6LUl4cDZZc0Y5eW82a1Q5OVpvcEFoOHExUHZ4VHd6ajZSa1ZfS0xVd3B0OURYUzhOWWJNN21seDNtUmpZUEFPd3FMZ0xPTW56UF9rUHN3aWR6YWtjdkxZM093STkwaE04QWN0WWVRR2RoV3Z4bzE2S2RURmNXYU9yOXJoZHdEaHhlcGRVWXFMRjdRS1prbDc5dFp3ZGI4Rg?oc=5",
+    "source": "ETLegalWorld",
     "date": "2026-12-29"
    },
    {
-    "title": "Khaitan & Co advises Quadria Capital-backed Frontier Investment Holdings on ₹2,830 crore Encube Ethicals IPO",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPel9LZEprLWRveFB6bHk3bjNPei1wY0RtX05mN0ZZdF83ZXFORkpWUXktRUgtRWJzYmlSUURhcV9RQ1hkaUJZRTZvYVpJcDk2QlRSWUNsNE00NzZacW5rRUhVVlBxVnJreTNEVGVJeXNjZkNzYkFGb3NXRHZ0Z28wX2Q1V3A2aDBmTG9OQzVhc2V5bVJBQ1dYTk1JVTRScEZ6SW8tWQ?oc=5",
+    "title": "Shardul Amarchand Mangaldas & Co advises Transbnk Solutions Private Limited on US$30 million Series C funding round",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcVNkMmtoQjd0NXNqbk5kcHFiR2R2UGd4MWFMdDRoWkZWYnF1MGpOVVZ1dmRwaHl4aXJ4SENCcVRtN21rVU1IZjk5ZUZ5dkNJMG9yRHlNUXRsVENBTFI0RnpHNUpJVnZjWDlvaHRhc2FBM3QwY2pySGpXa05jcGc2Tm1ma2dSY3JjYlhqTHp1bVBnWkVzWjFvVnppQWpIV3puVzZRcjhwbmVDclhUcU1LUk12MGNWT2c?oc=5",
     "source": "SCC Online",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
    }
   ],
   "plans": [
+   {
+    "title": "Khaitan & Co Advises Navi On USD 200 Million Equity Fundraise",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWpLTGJ1b3RKUXEwZ3k1U0VuUEd3Mml1TVdFT1otc21wS0NqdlhWbXJBVldfZU9GM3B0aWt2cmhBSlpUWGlySld2VTNoNVlubWFWMXN6YlZTM19HQzBsd2g3NnZ5bEREelJhSGRiQnVfQU1Vd2R0S1NwYS1iLVBBSWc2aEJhOEpPUzZvODBOcjlkWmlKbEE5ag?oc=5",
+    "source": "LawChakra",
+    "date": "2026-12-31"
+   },
    {
     "title": "Khaitan & Co. Represents Skechers South Asia in Counterfeit Goods Enforcement Action | SCC Times",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDRuTU5lbDhvOGU5MFVRaXRDRDEwZ3NLTFQ0OURyTVgzOXJrOVU2MHhFaUVXVnNDZTZOV0JJRmd5RlBMdnFmcHZfSjN2VmRIbmJNRi1ObUk0N0oySEtQT1hTZHFxRFc1U0x2THJ3Q1BLNGxRUW45RkFwOUtFLXlkWVdvYnI3cUlURS1HbGs1TXdLYnRodmZfOXlrVzdpWGN6c1J5NVdxaWJJSGQwY0RyTW9LLTZrZw?oc=5",
@@ -2395,7 +2395,7 @@
     "date": "2026-12-31"
    },
    {
-    "title": "Shardul Amarchand Mangaldas Advises on NDR InvIT IPO | SCC Times",
+    "title": "Shardul Amarchand Mangaldas & Co advises ICICI Securities, Ambit and Axis Capital on ₹7,500 million IPO by NDR InvIT Trust",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR2p2SmpOU2pwYnQ0RUVRUFc4eHNXMUpHcjF3VW1pTk9xR2Jvc1VmcEtTdWp4bklsU3dHVTB4aFc2R3lFbjFYazI1QWlmcW1yUmhuQXIzZTlKeS1yQllFeGJZQlA2VTJZRU5pcmg3RHNKOU1oOGFFSF92bkVhdV9YcTExUlI4VlkycDBBRTRYQXozc0dnTmE4bzlCUDF5bTlWM0ZSVXVSLWVKZw?oc=5",
     "source": "SCC Online",
     "date": "2026-12-31"
@@ -2425,22 +2425,28 @@
     "date": "2026-12-30"
    },
    {
-    "title": "Shardul Amarchand Mangaldas Advises Steadview Capital on Atomberg IPO | SCC Times",
+    "title": "Shardul Amarchand Mangaldas & Co advises Steadview Capital Mauritius Limited on the ₹1,329.56 crore IPO of Atomberg Technologies Limited",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc196UGtPTTBoU0x1eGF4dHpBM2JpUWNDRGtrUy14aGRaam5uQ3lwTW9DQ3FVQUo1cEtJV0hfeVA2OFlPODdCUDM0elZkV1liQkFybUNOTU5UNDJqUmlWRUR5QmlWTi1VTThjbmhlMkJVRXo4RTV4eG4zZndHNUNnLUdHa1A3cjZHdm9fWFRHbzA3TEpxUG5QSVc2NUs1MGdHLU1TRmNuRDN5UlZzZXJEQ0JHR08?oc=5",
     "source": "SCC Online",
     "date": "2026-12-30"
-   },
-   {
-    "title": "Khaitan & Co advises Navi on $200 million equity fundraise",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUllvRGhJR2EtSVV6emtFSjNRaWxnVWxNTkUzTDVGcEpXQXBGV3d5ZW40Q0c3UmRyQ1JyLVNQaDRnWkJPMFBObHh3WXVSdVpjX1lQQWo2MXpQaUZxTmtuS0RSR05ub21Ec0NLdFVoNE4zLUo4OTJZRTlOVFIzTEFNWUJaeU5VSlZXeUN2LTZreS1LNkVZNFp5QjI1YUtHdmNKNUh4bkFoRdIBtAFBVV95cUxOVVJHOU5LSnJlRjhFUUNjT1R3NnY0QXhHdTZ2eFhEMlhOMU4zc2EteFBsdXBBR1ZDQ0dIb1BQSy1KWGVKaEJ1ZFpVdXk5bE82eHE2WFVGWmlBS0Izd3c1ZGYwbDBFZFUwZ29FZWtWZENmRTJxSzVKeFM3NFZObDc0RHFNT09HUTdEN183Q0dIaE1UY2xVNmRPUFpySUFuaTFibkhuS21RV3pTbjhTWWN6enZyVGY?oc=5",
-    "source": "Bar and Bench",
-    "date": "2026-12-29"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "trilegal": {
   "latest": [
+   {
+    "title": "Corporate India builds in-house muscle to handle M&A deals",
+    "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPdTZLRlpfcTBoUHliMFI5QjVpWXpGeHhlQW9TWVZKWHg0Ql9JOURtSmt3WUpDcExoeE5VOG9XaF9XZHJwRGxJMGlMQnpOT19KT2VyYm9xd2lBY21QaTRidXBRSXFkSjRqWVdaU3J0Wk54Y3Z0bm1PVWpwTGU4dXZzY3U5WUFvVHpURkprZ0J6ZDQ5bHEzbE1YTElLSi1MUjR0MHBWb1NCVkpCUWRMcVFGUFpTR1c4SGEzWlFncUJYc2FrbDlLRld5NXRfczJmUVlNSThwQXVXbzZ2X2N0U3dMcnBIaWVIX29GT0k5d2ozanoxY0RrbFRuanZpbzh3MzctRExQMVdKbVRKMWZLMVE2VTdDMTg2OXdpRUR6bTBfeG9TeUNLMXpCaDAycVB0c2V6ajNqUmszYXpQb2_SAcACQVVfeXFMUDdST2s5ZG9LUXdGQnV1T1JGVzNmTk9kTWpUTGxZR19tODB4MU9oWktJNnNOWHFmT2ttX1F6M2VXSWkzYzRWOFlCTm9CUHNfZkdGYk9Cd3hKR0tyMUtKVnRoM3VBTDM1UjVTUF9xUmhIZTlMbWhZN3ZhOUpvVGFNMXNubkFJV1lSY19wVlgxdTUzd2NGS2hoSEQzdTNONGVDeUJkNGxLd1dmN1hUMXlWRjBNU25ERjYtNFlSMmRtOVBVU0JWUURKMEtFZmNQeWxhaHlwZVd4LWtHMERiTU01MUpSYlJFY2xjWHUxbWxnRXNuSEczb19KMHJuV2lVRllySXJncjR2Z3l0LU5zVXNLVlpZZVl0TnUxU3JBZ3M4N0tXSlpybHVOZTdTc1o3MXpMNkpKUTh2bUpqcUtrUHBtclA?oc=5",
+    "source": "The Economic Times",
+    "date": "2027-01-01"
+   },
+   {
+    "title": "Shardul Amarchand Mangaldas, Trilegal Advise On Acko's Proposed IPO With Rs.1,250 Crore Fresh Issue",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZWxJYWNPWUpwSUVIb1VnWThwN3o2dDN3ajlJZU9QUnlhYWdlNUs5WktQODFORDBKWV9kSGFrNl9BZjRtOFA0V2JrZ3o2dGZmZ05xVEFyWnVCYlFJWEFiMXZhSjgwczhvTHMxVU9rX0ZmU053SUIwUFZ0X3ZGNlNJcG94ZC1aRkNRMUpQakVmMjQzclk?oc=5",
+    "source": "LawChakra",
+    "date": "2026-12-31"
+   },
    {
     "title": "NLU Delhi, mentblue launch Certificate Course on Contract and Commercial Drafting",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdGxBbjhUcEdNS3RQcnBIcnpyQV80bmp0aVZVWmpqcHByZi01REJMX2xXVU1DMXVUZEgzTWlFTUhxdnE2VVNLbW5xZllVeGQtZkh6TFZINjhKYXpiNlVBS3dyZzhGREprZmFlWkRqaFYwUE5QZVBVRFNnY2s1VlNGMHpVUUlHRHdRa1B6TlBkTVhfSkhyN05qWl9hN09mbl9QRloxY1NvMHN0YU4tUE91aThLMUxITVR1OVhreThrRTYzTmR2Q1dMTtIB1gFBVV95cUxNNC1hWGljdEx2RlJWQVNNb2NWTXktQjQxSDJHMjV2SWt6MVR1THM5NnJ6Y3NIb0RsNERVd2ZXRFphcDROd1lWNUdVQTZDSzRzRnJlZlVKTzQ4V09VU2lrMU9CaWRHNVFJSDhuNHY4SEQtMTVfU1NuZFl4RWhLQXpCLXdjTjRCOEl2TGY5OVdBc0piS1U0c2llakVESy1YbV9yM05NcVdmaUNhQnQyRjBLX0tHRDhsVlpXVXVLQjUwNUJQaEJHeVNDczVFVjhRSFlDU0V6N1V3?oc=5",
@@ -2492,12 +2498,6 @@
     "date": "2026-12-19"
    },
    {
-    "title": "Trilegal, Khaitan & Co advise on Ajax Engineering's Rs 913-crore acquisition of Veerya Attachments",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPV2hhOURrMEJRNmRkUXpvYzhFcWNRbG5yZ001Uk5rcFlnS3ZNTmZ3TzJjalZCT0o5MHcxWTljTEQtMk12OU11SFV2ME51MHVFTkRwVHpqLTVuS056ZFc4N2FXTzdOc3U1SUlNS3dMeEpRNmpERWlfTHh1Z1JDMjZ1YnFHRjBWV0RLRThlMTBxNTFYdTZrR2hKMXpkTnJjYXpXNlA4UDY0UFh5ZUlBTmhITHBMVTZZN0tMX0dZMXU1RkVud21lUnNkakFOeHhjQXZrX2pfYWFmckpSd0xra0Z3R21OSVU3R0dnWWUwNWR4Z3Y2bC1lMUZjaGswNUpZUXpZ0gGGAkFVX3lxTE9HRG0zWTZVYWFoOVhiUVJ2UVNKVnRzUERONXk2dmZlSGJvV3BDVGVnNncxTHhLVFZJQVF6N2lId1pLSzJDMEUwUlNra204djQ3aHlrbFk2RTRnU1hibUNhbXJkdkhST1ZOTXpiUFM3ajdGaFIwOU40Z3k1R1dwd2x2b190TDRoUDVQRnJXd2JzZ0ZJMUlBeEJlbTVETEpJSk5uTENzV2F4RjdyTGpsUEtxMHZlbXZwdW1IX3NJbXB4R1VlNldVRkRiNmJvTUhEak4zckVNRURPN1lkV1lkWWxOVDA0T2tIT0xrMWRRX05OMWlYcEwzeldGbEJoUmdPdE1TbTJJOFE?oc=5",
-    "source": "ETLegalWorld",
-    "date": "2026-12-17"
-   },
-   {
     "title": "Khaitan & Co, Trilegal, Hogan Lovells Cadwalader Advise On Milestone Gears' Rs.975 Crore IPO",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ3RYWGk3TkItUEo1YjFrTndXNkU1V2lGQ215WU1kQW8wM3pyNTQwaXhXX3otWGFUMEpnMi1MOWEwdHBQYmpDQnItVm9lWUU0Zjg5RmNmc25xbFBTTTlfdE5vU19LZm9pWno2NlE5M3NJdnZPdmFtVk1uU3U1S1hTcFVndXF4eFlZaFRaQ0FiY2RzX2h5S2NTUXlvZVgxWWMtRVB2VjRkeDhBdWpaMnc?oc=5",
     "source": "LawChakra",
@@ -2508,9 +2508,15 @@
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX2t5bXdOWXlpOElhb1lOb1RZVU9TblVRMUd1NzJJUV9sVzlHX0VqWmVJUGVBZTEzdVB0ZExzdVJ3ckVNeWRTYV9jMlJ3a1FHR2hKVnMxTHBQbi00QVdtaGc3R2doNktRaUVkcUxZTDhCMzRlZll5NDZJMHpYT1FXYUFuY1FzQkxTN05DZGF4enRhN1FPMGJBVGQ5Z1NEZE5HTWhQbDZMN19IR0tldVVHV1dMTm5sbzdISmJDc3M0MTQ5QnB2SW1GN0dB0gHXAUFVX3lxTE5vWDFoY2JXNl9sS1BESG5jZzhCbXBfcTQwbGlzckJ6OXZnMUczZ1JMX2xmeXRFWUowSkUybVBiT1NIdmtMVGE4UVg4Qi1IYTJuQWNDTnJ3dDBzVFVZTnQycGwzUGF6Qnp2QWZkN2N5YU1hTEVWWFZyc2ZOc29Gc0ZMMEFNekdqU05IbjUzLVNMYTFpV1p6R3VKVmZ5TVBvcGc4OEg0VEh0X3MtOXM2SzVXVnFyX0lCdnRROHRQSjJ2d0FsUThra056VkVEdU9WME5xbXpYcE0w?oc=5",
     "source": "Bar and Bench",
     "date": "2026-12-17"
+   },
+   {
+    "title": "JSA, Trilegal, ELP, Hogan Lovells Cadwalader act on TravelPlus ₹662 crore IPO",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV2FkZ3BmdVpudjJNcUJmV0cyR3lDM2t4am5qOVZlajU0TDg4eVliT1MzOFhCMm9jOUpvNWpRWVR2OHF0SWQyajFybnMtaTRxc3R0SlJGa0F6VWtRRUUzclM0TWVYRVI0QWVma0wzYjY3WlhNYmE0b3JGaVNjRXBnVlVTY2dLeTBEX0lSc3lSaHZnZU5BZ2F2ZHZibHhsNGJIZU9PSjZsS1A4S0VJM3dUN1paNlpwSjl4QUJxRHNmc9IBzAFBVV95cUxQd0pCaWxXMVgtaFBqd2x6Y3FpdUxncTQ3SVBDVGlGR01DSmVfRlNFU1VzTURRTjBPVTQxanplbXhleFRSaC1fZ1pxNjE1MXREalk1a0d4LUN3TmFiNE85Ul8waGFfTzNTTi1KeHBlUTFMTzZJaDdObzdMMDlEVFlQUUZ1OEpZRHFYaXR0LTREaFBlY2k3Mzk3Nl9XU2wzVndWcS1MMUJrdFJ5d0hMN256LUxGNnN4bFhadDJGRUFEWUZwXzZ5MVRwZmxqRVU?oc=5",
+    "source": "Bar and Bench",
+    "date": "2026-12-15"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "jsa-advocates-solicitors": {
   "latest": [],
@@ -2522,7 +2528,7 @@
     "date": "2026-12-11"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "luthra-and-luthra-law-offices-india": {
   "latest": [],
@@ -2564,19 +2570,19 @@
     "date": "2026-12-16"
    },
    {
+    "title": "Alpha Legal Consultants Advises SentraForge AI on Rs.22,634 Crore Sovereign AI Data Centre Project in Odisha",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYl9MLV9GQ2owWU8yamUxMm8zQXJsNFI4ZHpRQVZYQUZWNlJibnJzc0w2MHNmZHV2OFg5RzhKdTU2SGl2SXVheXE5QUJPMHFFYWJ5ME1BU09IR2tZTHA5cDJMVXRneW1vTUdvcEpBVnBqOFhLTEJfeVV4MDNtZUlxM2FYRm9zRWw0MmJhaUlOcktCYUgxMl9zelVkZEg4bmJYR1FqeVEzZVg?oc=5",
+    "source": "LawChakra",
+    "date": "2026-12-15"
+   },
+   {
     "title": "Bombay Law Chambers Ropes In Gajanand Kirodiwal As Partner To Strengthen Disputes Practice In Delhi",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVE5zY0drdzZXem1lNUVVcmljQ0xMSmRvWk9yWGI5QjFKcFhobkdlT0U1ZHlnSlVNNE8xMUZYWjNRZG03SG1JM3FReWZtRzk5d2VWYU1VajRCVWZhWUduQ0swZ3RxaDlid18yUnNoZFJEanprYXcydzE4WjBQZkE1anNVNEt1QzVvYWdtTGxjbW9KbG51NWhTWUZXcU1Ca0Vk?oc=5",
     "source": "LawChakra",
     "date": "2026-12-10"
-   },
-   {
-    "title": "Höganäs buys India's IMP to add ultra-pure iron and local base",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQmI1UThZb19wQkZDN3dPSmxSTjZSSEJJaDVybkF6MER4NU4yLV9oOGxkdTB6RmJYRUFSTkI2OWRqclBnb3Q4a1lrVnRSMmNKSmFBbGZuVm13U2tMYnlvcjFlSlhGRlc2U1RraVlTQndJNGpKTEticERaRUtUbGhpTEFrWDRSZ2VHNkg3eF9ZVkdzY2Q1WGMySXlEcFM?oc=5",
-    "source": "Dealroom",
-    "date": "2026-12-05"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "induslaw": {
   "latest": [
@@ -2625,6 +2631,12 @@
     "date": "2026-12-22"
    },
    {
+    "title": "Saraf and Partners, CMS INDUSLAW act on August Energy securing $25 million investment from PIDG",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNllxZFZndHdnS0NMMGFfSUpyLVFTMDQwOWZNcmVqMUZUV2JkOWxiWWw2OHdqQklrYlRUbm1QQWF3ZWV1Um1TdzZwNDVXX2NXcWlyTGRwOHo0RnhrTkhoZWlCWGwyTEQyUHd4SXhhdmx4V1JSR0d0dFhtc0hkWi1YWlVCcnlhU2JNUEVuYmhkR05LNWhSUDNucEN5LWdad0JxX2x2TTNpNndta0JkRDFpTHZiM0hxV3owY0I4WFlfWDNoTlVaTmVHVWdVUlVjQdIB2wFBVV95cUxQLUt5S1lqUWVKMVR4akl2RktCa0MySXdaZ0tTRE1ieW1pWUk4eG5kczFZWHlqRnBhaEVLcV9KZXlqT1oyM1A4N0x0R19uZHBPQUs0anRyeFY1c0c1aVRmbmhtSFFrdmRFSDBjWWo2Nm40OUVOYmV1eExwOWlRdDJSa2NwX0hQc0ZRbExma08xdzF0OHl1TWozVVhHR1NkLXlXRVVLYTVXak9vRHdpMVF6VURCYmd5Z0dkaTlRUHFWQ1NYd1ZaM1QxbzN5RDNsUzV3VVhjc1ZSaHM4ek0?oc=5",
+    "source": "Bar and Bench",
+    "date": "2026-12-17"
+   },
+   {
     "title": "SAM, Khaitan & Co, CMS INDUSLAW, Argus Partners Advise On Swara Baby Products' Rs.631.69 Crore IPO",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUxoclB5U3ROa1hldmM1MFljMWk2Z0RlLVhpZkE2R2dOS2wwZzVJLTZfOWhkakVjOHFnQUVKS2phUWNUZ1h5dC1PUkFNSzB5QWZtcklzcFJvVWZwRi04YkpZRG1FemZRMVdhT1g3dFo1VzVBSnQ2TnZudnRsYk9jT19BNDBwUFM1TkNvRmdYNnRsc0Ytd0xoOGlYanZER2xnaFppUw?oc=5",
     "source": "LawChakra",
@@ -2653,15 +2665,9 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3d2d0VnS2JMSzBJZWV4UllUVWgxVU1UN1pqaHEtNnE0Rmd6cDV4SFVXU3M2OEZub2tfdmhmRE1WMGtoaUx3SkM2VTk2YlFlMV9fVFQtdUsxZEF3UHRPT3pBRTk1MnBueFJfNE1jMWJ0VUR6ZXFTVGFwdXRSZGRUT3h2aTlkZEoxblhZYzExTmNXOTBRZ0Z0Slhn0gGnAUFVX3lxTFAzSE5rSTdhOEdOYU9ybzV3SjZKemlwQ0habVpDYkYtODk5Y2QtbV8wQnNCYk05QmVmNEtmeXVmUk9RMk9WbHQ2ZXgydWJuMFZGdHlRcGEybmt0empNc3F0dlNZeWRieGt0Tm53UjAwR3k4WHV4RnRUZmpWcjBGdFNvT0JySXhfUkhFUDYyZWpQVjZHRVFGWVRPczFobHdISXNmWGZPQXZn?oc=5",
     "source": "Bar and Bench",
     "date": "2026-12-07"
-   },
-   {
-    "title": "CMS INDUSLAW advises Flair Writing Industries Limited, its promoters and Nuvama Wealth Management Limited on sale of 3.8 million equity shares",
-    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNUVFEVGtkek9GVGZwWXZKNWc1NHJCSHpjc3czX0tfQy1EZmxSdnNWOHlhdUJBTjFPamNJcWhNQ3VoVDNLX203WXlyOU04MmZKenh3MXA2dHNOdmUtUGxwcW5JeEh5dVZqT3Jpb0pPR09HRUMwOHVHZS1KWEEtUS1nNVVSVmlGekF6dU10b0drb2l5eEtTZVh4OG1YanNoREF2RjU2am8yVWhVZDhReWRlM3g0enZGVWJpN0RWMm9GampIR0lxd0tJeFBfUnhLNjd6TGNQTFFhLXBaRS1fZDZyS2RaSVYyWEdCZFdTbFZOWVhyckZQSEJHYmhhbHVvUC1qcE81QmdCZlFsdmNzSGlNWnV6TQ?oc=5",
-    "source": "BW Legal World",
-    "date": "2026-12-05"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "anand-and-anand": {
   "latest": [
@@ -2700,12 +2706,6 @@
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Cc0w3YTB1Y3B1Zkp6M0llSVFPUm9EQUREbTJZa2VxS25IaHVhVkJnWDNWbVpfVjRsMVRENzFYTWF5RXVXcEFsZ08xOEd4d0o1TmxsamZ0TjdfRHJnQ2t0clptc25sUUd3NDRUbEQyM3Y?oc=5",
     "source": "Law.asia",
     "date": "2026-12-28"
-   },
-   {
-    "title": "Bulk Scotch duty dispute tests India-UK trade agreementScotch on the rocks",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaRnhEcDkzcEhtUW1pc0EwTUJqTWRVYW5PQlNPTGUyNlcyRkMwaDVlWjNOYTdIdEJ1ZkhlVzhfdjZ6V09xV3E3Z2xEbDY4Zw?oc=5",
-    "source": "Law.asia",
-    "date": "2026-12-24"
    }
   ],
   "plans": [
@@ -2758,10 +2758,16 @@
     "date": "2026-12-04"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  },
  "s-r-associates": {
   "latest": [
+   {
+    "title": "Desai & Diwanji Acts On Gujarat Victory Forgings’ Rs.281 Crore IPO",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSlVHZzdVbUtLZ09sa1lYWVRXWXlDVWxaNTV2STQ0SV8xajRZcGo2b2tfcVJnd2J1aHB3V0pRby1aN1g0SnZsT3k5dFowVDVneHU3MGhtN2lfMkl6Ym1FejdETnllNUdKZWEyVmFEWVBBQkhIMkFsbWJkVkUxNlpiR1paSkswZWgzTjFiakk1V2xCVjFNS1ZIUVdDZk9PNFQxY0E?oc=5",
+    "source": "LawChakra",
+    "date": "2026-12-31"
+   },
    {
     "title": "S&R Associates Represents Citigroup in Three Open Offers Linked to RHI Magnesita's Vesuvius Acquisition",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcUI3V1VkcmM4Y3lXbmp4dzRiV2tJYWNlMWs5WmRxN0NmWXY0b0pneUZwXzhKem5RZzhyRnhOcUREODZoRTNWUWlOX1l4akducWhjVGdCZmtabUtEbEhRdVJVQXh2MGJGWl9nVnFHMGdTLThDR25BWldQcVNqQWpKQnBTNzk3YU1FSHZBT2ZZR2xNaGY2aG1XT25iajR0dGtieHYtQkV1c2Vic0NqR3JmcWZ0WGtfeTE2Z3h1cG1rZzBaMEZsNHdTd0dhMFJqTnFzTDZ4Wk1IaUUtaldlQkE?oc=5",
@@ -2775,16 +2781,16 @@
     "date": "2026-12-30"
    },
    {
+    "title": "Key facts: CBRL revenue and earnings beat estimates; Citigroup lifted $52 target, kept Sell",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbkhDNWlZVklrZGZmNE5ISmh4TnM3VWRQd3JoZEZQTEN0bTEtSVlUWEV2Yy1uUTdYMXBNZ0lDMUZ3X0hoU3cxLWlVUC1Oc1NlZlNRUm9oOXJoRTBYdjhxSnpud1NYRktWLUY2bkRsOWdraUZybjJqbU5PQ3BUWjJ5VmRqRkF2UGZfa0VqaFdzQU13RnZwX1kzSVFxekRGNThCMk8zdmlsaWZfVnc0N29QbGlMR3U0UWxFTnRMSDF5RmsxR1VQN0RpU0kyZUZpcmRlMFIxczY1elllREFiS0xQWUpZUQ?oc=5",
+    "source": "TradingView",
+    "date": "2026-12-30"
+   },
+   {
     "title": "NLU Delhi, mentblue launch Certificate Course on Contract and Commercial Drafting",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdGxBbjhUcEdNS3RQcnBIcnpyQV80bmp0aVZVWmpqcHByZi01REJMX2xXVU1DMXVUZEgzTWlFTUhxdnE2VVNLbW5xZllVeGQtZkh6TFZINjhKYXpiNlVBS3dyZzhGREprZmFlWkRqaFYwUE5QZVBVRFNnY2s1VlNGMHpVUUlHRHdRa1B6TlBkTVhfSkhyN05qWl9hN09mbl9QRloxY1NvMHN0YU4tUE91aThLMUxITVR1OVhreThrRTYzTmR2Q1dMTtIB1gFBVV95cUxNNC1hWGljdEx2RlJWQVNNb2NWTXktQjQxSDJHMjV2SWt6MVR1THM5NnJ6Y3NIb0RsNERVd2ZXRFphcDROd1lWNUdVQTZDSzRzRnJlZlVKTzQ4V09VU2lrMU9CaWRHNVFJSDhuNHY4SEQtMTVfU1NuZFl4RWhLQXpCLXdjTjRCOEl2TGY5OVdBc0piS1U0c2llakVESy1YbV9yM05NcVdmaUNhQnQyRjBLX0tHRDhsVlpXVXVLQjUwNUJQaEJHeVNDczVFVjhRSFlDU0V6N1V3?oc=5",
     "source": "Bar and Bench",
     "date": "2026-12-29"
-   },
-   {
-    "title": "Shardul Amarchand Mangaldas & Co advises ICICI Prudential Office Yield Optimiser Fund — AIF II in connection with its ₹1,370 crore acquisition of Intellion Square IT Park, Mumbai",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ0Z1MHJ3eXVmX0oxdzZ1OVdTLWM2ckRCeXIyR2p3ejQyVHRSa3hCZUR2S01UVVJKQlR1Y2dLV1BFdmRwNDE5RDhNUEdUU1EtUUloNTBXQmsyTTJNWHFNdXNHZWtGWVJ5VEFmVVM3TEVDazdIUVM2NDVPZS13UHd4ZWFYUUNoTkFuY2I4d3VHb1dqdDVBb0xlOVBlcE8xX2VCZ2lZdDNobXh0VFBFcjNOaFJGUEU5c1ZJTjN2ZUJR?oc=5",
-    "source": "SCC Online",
-    "date": "2026-12-26"
    },
    {
     "title": "S&R Associates Represents Citigroup in Three RHI Magnesita Open Offers in India | SCC Times",
@@ -2797,12 +2803,6 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWVY3UWdEUWNpamdjQ2FRUXgwbVBsWUhaT1dfVHNJT2pUTjMxRkMyMnpoZ3hiTzlZSkxoM3lyWUN6VVE0dmxxOXprbzZnNldZSUo2X3lDUHpNTDBOYXVjc0FfellmTW1yLTdlZ3FuN0hlM0t4RUt6SDlTeUlkQVhVWHJMTklfX2RGODdhZmxlNE9od3lpVlhuU01ncXBYSHM?oc=5",
     "source": "SCC Online",
     "date": "2026-12-25"
-   },
-   {
-    "title": "Shardul Amarchand Mangaldas, Khaitan & Co, S&R Associates act on Oravel Stays ₹3,350 crore IPO",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT181cjdJZk54YWFkbXZfRnZ6VmFPdlF0c1RVd3o0NzRHajI3bldHd0gzM1VkVUpVZW01aU1acXFlTDJGelZWRFNsTlR3ZUoySU1YSnRtRlJnVW1NQzVkVXN6NFlOa2xhT1hKSzJkMTBDVnI0WHZNMmdRU05yeHVCNE9VdHJid2hlNGtMWTlOUTF1UkhWQk1zWTdhRUFadUtwSDdacEo3SG5kV25tSDRYT2l5T1RTQmxMdy10RzJfQldZZkt3b0lTMUtwWEl5X09LdWfSAd8BQVVfeXFMTXQzanR6RlpsSFpLdUl0c3Q4OURDWFFsOEtEbVd3aFc3a0hOdHNSdFZXQjQ1bHFMN0pjS1pnbnk4X2hRUHNkTWxUNWxWMjBvSGN6Z213UEpnNkJlTUJwV3pXQ1ZIV1k3UmNLT1FmbGdKR3V0VjgwTDJjbHhnSWZHam8yNDJRNFZkRlFCQVBLMVRpM1hRY3hDaW1qb1o0WVIyOF9uNndFaHJxcTFnZ2hSLWtHVUlDcEVtcm1RRjFjYWUyaGJzV1NldzVtNkotX0NQWlJqaWdoU19QdGxab042MA?oc=5",
-    "source": "Bar and Bench",
-    "date": "2026-12-24"
    }
   ],
   "plans": [
@@ -2831,20 +2831,8 @@
     "date": "2026-12-23"
    },
    {
-    "title": "S&R Associates Assists in Legislative Drafting of Keralam Senior Citizens’ (Care and Protection of Rights) Act, 2026",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQY0h2NmYwUHZkR2hmeHVNR1NpSUQxbmtBeW1MX3I4MlNHbjVWa1htSTVVWnEtajVJTkF0WGdvYk5WdldkanozdG9PUktlSWExUGlrR0FMaW1TQ3B5Wk9QOEhwWGE3M2Y5MUFQZWM3aHhtcW9rNzNWX2ctSWszcmtHR1QwMF81TDdVVUtUeVRfd3hRVjlJWjh5cGFyWU1BZUtGRmVVVERVWXZrT0t5TWVuYWV6UlY0OE5aSjdiZGZzUDgybnpybmFDTmRIUEZCR3dCUXFzYVFMZlozc2pZWWVxSnprdFNZS01IdjZWYQ?oc=5",
-    "source": "BW Legal World",
-    "date": "2026-12-23"
-   },
-   {
     "title": "S&R Associates Advises Book Running Lead Managers On Fibe's Rs.1,418 Crore IPO",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV2pOQmJtcVJIYW82SHlFUDVlamYyMUwyX0lWa09iVkFQTlFVQklYY3ZRajFGbWVTUERUeWRtNGRRc0k0QmlwYkRrWUxHLTFVSUlFYW9mSTM2TWt4ZHdzTGJuMVRuT3NYUTlDc3k0R2JGRkxMNWN4TmxWUFRIMkt0UGhuSnltUWJjVWdaTnlTOFpTMWFKY09jTnBpZWk4dw?oc=5",
-    "source": "LawChakra",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "Anagram Partners, S&R Associates Advise On Kwality Wall’s Rs.429.75 Crore Acquisition of Majority Stake in Go Zero",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMGJSVGdCazVTN1J4bjY1OE9xblZpOEFRWlI4a0lXVmJJdUtKTzhKdk1rWGo1M2lmSWNnQkJ6emZwYll4elBFT2ZxLVktUmJ3VDRFMFZjb3J3b0gxaGY5VGdHbFZkVlg2VXhsNTMzbEl6VGlOODFXY0hSQUdSQkVzQ3hTbkM1YkpGNGpYTVhHMlFxV0I1Mkc5bldaNDFHSU1PSGdMVWhxMDBjdw?oc=5",
     "source": "LawChakra",
     "date": "2026-12-22"
    },
@@ -2853,8 +2841,20 @@
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR05PMHZoS29iVlVSemFDWUt3SVMzci1jN1NqUmJ4RWp3YWw4TV9leWJJb1ZpeHF3STdnYlRudUxWMXk5a1ZVSjNzZmRsV0lmd0lnakl6bmc3SC1acUJvNHlJYzRCczNHZVQ2TDRRRXEtTlREb3BNWlpRVGNqaHh3aERrbklIVklhVnI4dklNSUxqd3ZXcFBISVhUanhNd1FTU3lYbFE4ZGxrdU04WjFCaERySjFmR1gyYksteEpkZEpwREZETmF3eNIB1gFBVV95cUxQOWstTWE1OG1DOVFtekdfRktIcVNkdFJYZkRWQzZVWGxpbU9xVGpXMi12Rk1PWVFDWHR5LVFzdjF4QzJmbWl0dU01a3dRYm9taEJPSnhIVjlreEJDT0pzT0ZBSmt6SDJrTml6Mi1QanBhTXoyTEFBaEZydDhJTmhPVGx4VGQ1RjlyR2lWeFBCdDhhaGhFQUV0MlFMSTIwTWFIenk1WjRxOS1RYVVYUjFGc1drdjU0N196dHhfUmN1b0pwd0dna1JPeWd0a1BZdjVGMzFuTVFR?oc=5",
     "source": "Bar and Bench",
     "date": "2026-12-22"
+   },
+   {
+    "title": "Kwality Wall’s scoops up 63.7% majority stake in Go Zero; Anagram Partners, S&R Associates advise",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ3JFTHNGaXVsREpWSVJ6d3lVcVhnTFBzb3Z6dzc3WnlodnJIbUZHRC1PVnZ2YjJxUFZHbmhxZk5UaDlZRDRyNW9MZk4xQjdiMFNTaHdaaFJrUzVxZldKbFNPUDF4U0RGX21zSjRVa0tKT0lPM2JiV2p2VEFhZ3l0eVIyMnJOYlJ5OW1HOGVPZFk1LUFiU0s2Ul9SOV9rMXVPeEJKSmFWZ1RScDNuWFQxOEVXajhCcGh2VUEyUzBSWnl5S2hYZWNrdHBjakZHUjl4eHFsVnRuY9IB5AFBVV95cUxOQ2hKVUtqdFNUUjdyZEhIYXhxUXVUNUwyaUNoMldxWm9HNmFpSWQ4cVlGRmJzRHJFTWdxY05NTnVrQWcxaHF3Mlp6RkpDNVFwcHdKVnB2UTQwaEJqSS1KaF9iYlEtR2d4RmlQTmFMZXR6RllGWTdUTWZ5aVFUel9rWTBlWE91U05RYldHWGZlZHc3OWJYVXNXV3hscmx3NnMxNGJQbTF0OEhTWWNlS2w2QmhiR1lDQWpwSVQ1aDVIRGxFX09xeTZRUG5rQk9uSGhpVWlMa0hqQUFEMncyTlBjR1N5MnM?oc=5",
+    "source": "Bar and Bench",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "S&R Associates Advises SKYY Desserts (Go Zero) on Proposed INR 4.29 Billion Acquisition by Kwality Wall’s (India)",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMk8xMXhmMVZ6Ukpndm9VV0pMa19HM2VMaXU3R01oa1ZlQ3ZjUFRobklGMTZQSTM1M1JCWTk1M2czRE1aVnltR2gxeHpQRDZSRGUzNmh3LXRlS19FS2ZoV0R2VUdsSy1xYTFtSHowRHRKeE96cGJiV2dVSklqaHc0UzBueF93WWdRWUJyRXhUbXQ4SlVJTFhCZE1nNWRsOFZ0ZDdxTlVR?oc=5",
+    "source": "SCC Online",
+    "date": "2026-12-19"
    }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
  }
 }
