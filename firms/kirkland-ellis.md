@@ -18,8 +18,8 @@
 | 2026-12-23 | [Kirkland & Ellis Hires Avōq to Lobby on Congressional Oversight](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ORXd4SXo1QnBVYWZzemJTQjlWNzAzb1g3d1N1Z09jclVpTlk5VFhKb3o1cjJZTDhwNmlWZmF6LUdhLTI0aGU2N09VVjVIOXh4M1VHdjhPQ0s4SWthbGVsSlpvVXpEUUxOR1lrU0FaQlBVTVVtV0lv?oc=5) | Legis1 |
 | 2026-12-22 | [Latham & Watkins Salary 2026: Associate Pay, Bonuses, London NQ and Partner Profits](https://news.google.com/rss/articles/CBMiWkFVX3lxTE40dC1ZbzZ0Z2xFN2tYbzRUMmZGTk9UTU0yblU4QVpyT3RXY0xmUFV0dUpsNVFDaW8tc2k3STNyRFZOcml3SnZ3Q2JtMnBFdXlZc2ZySmpyRGpVQQ?oc=5) | Legal Desire |
 | 2026-12-19 | [Wachtell Lipton Salary 2026: Associate Pay, Bonuses and $12.15m Partner Profits](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KZXhaZGJzZWs2YVFJNElxWEhISGJHRHM3bVRPbjRSeFZfckc4YXVHb2k5Zk9YUnVVU0c2MUpuMVc3XzFmMEtlZlBYS2xjaFJabzRFWVJid2ZRS1E?oc=5) | Legal Desire |
-| 2026-12-18 | [Where Weil’s lawyers are landing after law firm’s collapse](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOHpLa2dCbWtnQkVhdzgyVWVqa2Jrd1pKU3VvVENHZTNOMHF1RzJzdE96TWVQQ204WWxwREJZS3I1Qm9TYWdCNXJkelp2LVRCMEhpSkJlV0ZOdG5EZVB0blJ1OUc1d2lrTXprR0dIaUtoQmhKZEZsOWZST0pOVnF3QmpLX1JXUElybllrVGhIN2tSbzZHRWlXcHRxUFVlT2tSWDFZNnIzVWUyOVk0RVBvLUFn?oc=5) | Reuters |
 | 2026-12-17 | [Kirkland & Ellis funds partner exits for Ropes & Gray](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbUFVaWZyYVVmVml0aUJuVnIyR0tRR2tQQ3F2R1hNTkVtLTA1anh5NkNoOHViUDBRX3phbFhKYTM4d1VXYzdfVHJVOWRBc1hNZnpHU2FaM0VWSTU0dWVhMHZvWlhJQkhoZVRYdDN5ZmNHcGdwZ1VYclJMV2FoWjdRblBtbGdJRkNwRVM2TEMyUVBkT0FZU3gw?oc=5) | Financial News London |
+| 2026-12-17 | [Ropes & Gray Nabs Kirkland Funds Partner](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSzNzbjFSOWR2VFRENVF4TlM1bWJMVUYzd0J2czZYQXduSl9CdGpua2QzRjZGbG1lMmhCaFpTVThHX3RDaEs4Tk5ZWW51Vm91RjJtX1o0UlpIdkN2S1JjcTl0WGhjem9wX2tsWEI5WnRaNEt2SzVZd1o1dXE0WXNLV2llc2w5LVZ1dk92SzVIa1hpNFFSTE5KRw?oc=5) | Law.com |
 
 ## 📰 Latest news (last 7 days)
 
