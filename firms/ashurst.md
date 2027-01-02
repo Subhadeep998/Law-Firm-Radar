@@ -12,7 +12,6 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
-| 2026-12-31 | [New Year Honours 2027: Which Lawyers Made the List?](https://news.google.com/rss/articles/CBMiakFVX3lxTFBBUTZ0N2Yzc3VBZ0pWaU1ub2hNWW1JNDAtQkc5ZXgyd3FzVndYRmRUeUZZa1h4dkg2Q2JkRFFJQzZ4MWtCeVFfVEJJNkNUeHNDdzVNdDZuZkJ6M0hYSk83eHlPRW5UcHZXdnc?oc=5) | Solicitor News |
 | 2026-12-29 | [Ismael Fernández Antón named managing partner at Ashurst Perkins Coie](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ1IzbHhrQXU4b3hMMXB2cS12ZEpPTlJGUk9qczdzTkpMZ2JMUV9yVVMyMmxYRzZXYnFxX3NGUDJxNkFrcmZvQXNJWUEwdkVWYkR1YjRFTWRFenlzZmgxVXFJeG5fckRpNHkwZUpjMkZUbU4wamxiUWluMWtLZElRZnUycFdwclRoZnZuX1FKUHlLR21X?oc=5) | Iberian Lawyer |
 | 2026-12-29 | [Ashurst Perkins Coie appoints Ismael Fernández Antón as managing partner of the Madrid office](https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVRsVDVmb0h0LVZMZ0tmbVNwM0RfTmJnWW1aQmt0cTNtbldtZi1LcDRtc3BmWTduQmh2cWFZRVZXdTFHN0N0RUlaQXQyU1E0SGF0SHpIVnVJb254emRxM2g3SGxJeWpWNmV4NHpYcTVjNlBGUUlIWl9aVnk5eWt6MUJDM3pJa0dXZGFFUndZQ3A3WWdXVFE0OHdRVnJuQ0ZSUXl0OGJ1SzZlcFFWanBKMXViclVSdTMxRnpxOA?oc=5) | Líder Legal |
 | 2026-12-29 | [Wrap It Before They Copy It: Lessons For Protecting Product Design](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMlBWVHRXSHM3ekJuQ21xWW1iUmd2aWRid01HYmR3b2dwbHVVQnRLZktmZkhnY2s1aFVJdlF1LXZCMzFRTWVFSWstd1lpWlBlM0ZZSUNDU2RMQ1RTRWdxNXhTMWxxZmlGSzl3aE40YjRlUV9jeU04REM4YnJWalpiWENPT1BKYUJRWEE?oc=5) | JD Supra |
@@ -20,6 +19,7 @@
 | 2026-12-28 | [Fresh hope for village shop after months of uncertainty](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMHY3SWg5eWVPT1JfTVZiekxJNWxGWGZuRkJxSEhDS0VxamNveEVyWkM0QjRtdThTbW14TWRhRmFrb2JPV0VMUnBxcmdqbldyMGQ5bTdpVmNqcE5KZFRXel9mMmh4ekFlUjA4VDVUZEt3Q28ydWdGbGtvaEpyNVVvVVROM2M4SHRYanBr?oc=5) | Daily Echo |
 | 2026-12-24 | [Western Australia to Acquire Arc Infrastructure for A$3.1B](https://news.google.com/rss/articles/CBMiiwFBVV95cUxONHEzSUtWZzRKQ1RjbDNvZFdiLUttZEpFcFlaNWN5NVlnQW9VZDZJV09fN2V1c0llMkxvUGVGZnYzZTBxLWVqVE1KR0UydDgwXzZUMWZqdmFoX3EwSlBpTzBiZDNRRHAzdXhsVk9JZmhtbDdBM1pMUE1EbHBwb2FhU1lVeWRKeUttS2d3?oc=5) | Mirage News |
 | 2026-12-23 | [Ashurst Perkins Coie advises EngTek on US$27m ADB equity investment](https://news.google.com/rss/articles/CBMipgFBVV95cUxOV1l4R3ZodHVMVERyMVRyMzNyS3k0TEstYWFDbEhOR0pMZFplb29OQ0c1VHZNZ01VLTRKXy1vZndUV2w4c205TTNJSXZIWjBTeVlfU0NKMkRTNjRBTWY0ZFgxazlyTUs0N3hSTUNtT1RwcFVzTUJkYnFVSklJNjBXaU9ja1RzaTNGczA1TGxYVGpUampBUFRmZTVIYlhwdm4yWXdseHFn?oc=5) | The National Tribune |
+| 2026-12-22 | [Ashurst, Perkins Coie Advise on €584M Mainova WebHouse Financing](https://news.google.com/rss/articles/CBMihwFBVV95cUxPczlfNlpwOVd1d0hfbGcyTl92YjlrVUVnaEpOcFlIeEo0WVdxYnFKUFR4T2lWN2tUdXAtMzExTVE1SWlEQ2Y1Wl9zQTdfRFNBdlB2YXJFcmQwTnhZWHBHVTcySEkzUElqSWNMT3ZaZDZzYjh5MlV4VFFIZW5Eb2xucWtvMEliRjA?oc=5) | Mirage News |
 
 ## 📰 Latest news (last 7 days)
 
