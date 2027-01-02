@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-01.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-02.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -26,15 +26,15 @@
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2027-01-01 | [White & Case - International Commercial Law](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qbzFXRmV5ZC15eWh3NGtackZPcWExSjlGSGFwV3J2NXU2cmNvdnZJVnRhZlZKQldRQzBYcWNwUlZYMkV5djVzVl9R?oc=5) | yespress.io |
+| 2027-01-01 | [New York Cases To Watch In 2027](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcHhRWFdreHpoQjdFdXg2OGJ5V2M4aXZ4Znh6TE9QQ1NMSUhkcnZaM1A3Yl91WTdpN3UwN2JfX0ljcVVPY2VxWWFXQ294S2FDQ1BKQnlHN0kxR1hKZjRoTTFRYUNIaFBObXhNN0FJUExNQUdHMEFJYnRHcEFDQ1d6UEViWWVTc1Q0WE5J0gFWQVVfeXFMTmZSM1JSVVJUbThFd0N0cFBpQlJyb1lWOUh2S1BwcVpNZlJfRlJWOUVjZGtfdHFPYTJ2VVZJVUpfaWlfT0Vfc0l2NlFvTkVRMlhaZ3lSUnc?oc=5) | Law360 |
+| 2027-01-01 | [JunHe - Cross-Border Commercial Law](https://news.google.com/rss/articles/CBMiPkFVX3lxTFBtc2J6ZG1XVG5XdFl0bDdkaDZTc3FpdDdqWFNFVzNZYVBjN3p5VTF2WWdtQXFGTk1rVGdNTTVn?oc=5) | yespress.io |
+| 2027-01-01 | [Weil, Gotshal & Manges: The $2 billion law firm that ran out of partners](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KVXdzUGZ3emhJUmZ0ZmRLZEtPekJiNVh2NGdkbHdYeFVLUGt1U1gxM1NBV1I5cWJrSlZiNjhkR0tSTF8zUXBBN3B5cHhkSkZubTNCNDJR?oc=5) | yespress.io |
+| 2027-01-01 | [Ortoli Rosenstadt LLP - Cross-border law boutique](https://news.google.com/rss/articles/CBMiP0FVX3lxTFBSYUFiZGYwYTJYODZnRjNOQ2NPWmgzWWNWY1VyUFR1di1TQXhfLVN6b2MwM0pTZTdNTTNzSDhpYw?oc=5) | yespress.io |
 | 2026-12-31 | [Chicago Law Firm Office: Each Floor A Chicago Chapter](https://news.google.com/rss/articles/CBMibkFVX3lxTE4teUJvWkFrV0l1VURLTGpPZFZoNjZOcDZISFdCR0hHdjQ5d05uMDZPTFFveU1KX3NDc3o3R3kwdHZMMFVwZjI0SnRMd2NfSFdDZWFzX3dwdmR3SmdPNDFjWktDbEJENGNwWWJJWlF3?oc=5) | freeyork |
 | 2026-12-31 | [Mexico publishes its General Foreign Trade Rules for 2027](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTB5MWRNeS1zdjYyNk1oaEZLZlZ0cmY5M20zLWs3N3J4WjlvWFMzYU04Q05ma2xOaVFRWG84cmZCMzV6c2ZNQU5BVXdZRlkzUkMzNjQtb3FXUWsxOGNDaDNfa3ExeXlBcXhVYzExc0hQYmgxdUYxdXhtZHBZVVM3OHBuQUEzQ3BaM2VtLVRzRGw1VWhLa3lSQQ?oc=5) | White & Case LLP |
 | 2026-12-30 | [White & Case advises on Play’s PLN 600 million sustainability-linked bond issuance](https://news.google.com/rss/articles/CBMivgFBVV95cUxORFY5bjlleG1fUUJzUjgxM1pReWZSbFR0U01NQ0o1Z19wVUZGZm5QbEJFamliUHl2c0xqZ2ExTUhscVVWaTFkcWhMb09rOHR6TjQ0VzlReHhyd015cGVRMTBqS0RaYXd0Qm1VVzRKU25WUGZnbmF1VDdEbzlpRk0wWk9LVjR2NHIxVmlPMXFTWE9IYi1fcXZ0ay1zcm5Hc1I4U0FMSklPSWNxUVRUVnhUOWYzbHhDbEZxMnJyMS1n?oc=5) | White & Case LLP |
 | 2026-12-30 | [ROAR brings neuroscience design, spatial rhythm and chicago heritage to law office](https://news.google.com/rss/articles/CBMijwFBVV95cUxPbVIydjJQb1YtWmROYWM4ZjRqMVh3ZVRONG1CX1ZqeG9TdmVQM0I1OWZzRURZck5iM0pkNlNlcXNPVWdheU9ONVJoU3NTcDFYczgwZUVIU0c3VmUzWW9zM1JPaU0xS3JSOVJMVFBreWQxTktiNjl1LUppOXplUWhWNHB5SlBhcUVKcDZqVS1Paw?oc=5) | Designboom |
 | 2026-12-30 | [Clifford Chance strengthens class actions capability with hire of Alexandra Diehl and 14 strong team in Germany](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVEdfclFOYV9TNTNzcW1yS0lhdHJ2Rndxejh1SUt6OTdpVGxmQ3c5YmItcVVrRy1Ic0RGQzJjZXlSbEJHY0x0a3dNUU5ha090eWxLYm4tcVJNdXFsdHU4aUR4LXZzMDZsRDFYQ21NbldRRHhJNktEQmdBaVdQYUZmb1U2c3haSVhGVG1NVDJEbktkQXQ3cEFmODROSS1UQzNrZndWRFdfQ3U5c01oVDE1QXgxbWxUMlRVanpGTFk0d284dEsyT29KZ3VtOS1WemNJdUpoYThwWjF2RExFN3lOYURCck9OMWV3SmV3ei0tWmZHZWdRTy1zdw?oc=5) | Clifford Chance |
-| 2026-12-30 | [Data Privacy enforcement heating up across states](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWjlRRml6cll3YnlrWEh3RVpjcXBuVHVGeGRtZWR6ZkpTTTc4dXQybmpkVGxXd2tVdWhwbFlOVmJIb2tBMGk3NzhQbi1nWHpUWXE3bjZNLUhaUVVfWlp5QTF2dGVJOFZNbXJ2M24zSENTTGdONkdWTk1WVU53VUd2dnJsR3psdkVEMTBzcWNhdw?oc=5) | White & Case LLP |
-| 2026-12-29 | [White & Case advises WhiteFiber on US$300 million term loan credit facility for North Carolina data center](https://news.google.com/rss/articles/CBMivAFBVV95cUxOLWcwSm1PQWlNOXp2amJiMmZxWFQtSnBoanNVZUxFY3hDdU9FWHhCZ1MwbGZsaWxuN3NxaEMxck40ZWFYTnJGTTZWc3I3SlZodkRGZzFXYVlROWplT1VONnpqM29GR0Q1ZGhwRlNNUTROMjc0eUhHaElEUzVqT2Q2ZURNQjBqemNBZ21HN3hJYzkzeS1kejBaUHZydklpbkczR1ZBaHJjQnpvS3BPTUtxaHBfNklHSEd1SmFvMg?oc=5) | White & Case LLP |
-| 2026-12-29 | [1MDB’s bid to appeal White & Case ruling set for Feb 16](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ad3JuY3VWVzBFdkFOR1ZCeUQ4V1RqX3FEMEVLQVNEOUJsSmdBY2xSajltX1p2Rl8yaGVyc1RXOFJQY2pEN3hGYUdxMFUzeG9NdTJONHl6RlhTVkJfQ2E1QUxMLUlpM1drVVJEM3B2QjdQbHRqUTg3RFFBYkNsQQ?oc=5) | The Sun Malaysia |
-| 2026-12-29 | [Savi Hebbur to Join ArcelorMittal as Group General Counsel](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTWZQelNMOU03Vjlod3FSMnB0bTNGay1na0NiTjZxNE9BejJzUzNzaHAyUV8xV1dZbHo4eHhHMTNCQnBJUUdHYUkzMmRxSmEyRWxsYTl4dWxEVVVzUHlsTkFVc1U4ZEtfOWsza3pVYVM1VVZjSXJUb2YxNTZlYVhPd3hsdlE?oc=5) | https://hrtoday.in/ |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

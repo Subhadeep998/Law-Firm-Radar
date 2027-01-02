@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-01.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-02.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -17,9 +17,9 @@
 | 2026-12-15 | [SAM, Khaitan & Co, CMS INDUSLAW, Argus Partners Advise On Swara Baby Products' Rs.631.69 Crore IPO](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUxoclB5U3ROa1hldmM1MFljMWk2Z0RlLVhpZkE2R2dOS2wwZzVJLTZfOWhkakVjOHFnQUVKS2phUWNUZ1h5dC1PUkFNSzB5QWZtcklzcFJvVWZwRi04YkpZRG1FemZRMVdhT1g3dFo1VzVBSnQ2TnZudnRsYk9jT19BNDBwUFM1TkNvRmdYNnRsc0Ytd0xoOGlYanZER2xnaFppUw?oc=5) | LawChakra |
 | 2026-12-11 | [CMS INDUSLAW, JSA, Cooley Advise On Sky Gold And Diamonds' Rs.1,701 Crore QIP](https://news.google.com/rss/articles/CBMijAFBVV95cUxQVklsUHhXUGdiVE1VRUlXM1dnWnM4VEJmUmQ1VmplUUJBQ2FvakdfejVKWDJMV3VDOUdYTGREQmdJMXdVRjRJREJxY0RMYnhyZjhONWw2OVdhdWhMY2FXN1BNWjNEeTBLeFFHMHNuMHE4WGctVGpaSUI5TGZjU05wNFF2bUxzMEF4Ym9zbw?oc=5) | LawChakra |
 | 2026-12-11 | [CMS INDUSLAW, JSA, Cooley act on Sky Gold and Diamonds ₹1,701 crore QIP](https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUhDZkJncExLbGxxc2RkODV2NmZIaVY4X256N1JlODhBSG51VGRvM0FWTmhYbmFHbVVKSW5rUGRGU2p3UVhlZlNQOGI3VXdDS2VEc29sanFOTTBUN1VlNGM3ekdYRnJMSlk0UUJPQldJT25tRS1FdGlhNGdyd1Ffa1JUWEExOXRGdDFQYTZacTlOel96YUh1YnhvYTZKd2ZtSWFaX2l5R1FTcm5WVi1DVm56b3hSTjTSAcQBQVVfeXFMTUpWbURoM3lhbUtrcjBYVTJZZkZRSmppbmdQYU9Bc1JqdnpGY2wxZ0EyeXdtSTBnd3VMODRvV3VUejJrWmZUOFlTZkl0ZVVGbFhjQjNvWllMUmlhUXBsVE5VSGN4cmx1ZGtvenl5NjVYd2VWTVQtdzhPc3BVMF80eFBlWVZnQzJIMG5RdHdESEJBbEtYbWFsNlhoaGtqamRTaG50U3U4cHlSMFg3LXFINnNBM01wSWI4QUJ4Tlh4ZGhuY1RIZA?oc=5) | Bar and Bench |
+| 2026-12-10 | [CMS INDUSLAW Adds GE Vernova's Mehak Oberoi As Partner To Lead Its Construction Practice In Delhi & NCR](https://news.google.com/rss/articles/CBMilAFBVV95cUxQeGFBQ2NrcGRtTDZfbkFzMXhSd2VQSmhCZkJ5VUFXbG9qdlk1VkRPNEh6UjYtMFRuZnB2S1BWZkpkdnNGVnF2VjFlWENxS3R6VEhsTExNdUVEcHh5d2lJOEdDRFIxUG1XbnVVd0ZsYlBDMEhXMXVsZmpvVG9GQlE2NjhYYV9aVjJjV1FkRkN3aURGdGhF?oc=5) | LawChakra |
 | 2026-12-10 | [CMS INDUSLAW Adds ELP's Abhishek Sanyal As Partner In Its Delhi & NCR Transactions Practice](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUmdnZmJkcGN5NDJzRXBMSXMtWF9VM1BJaTFweUlfWDkxUDNvWTNBdkRkZUVsQ00yRGFYcWhBcWZIdkpvTGZUNzlqM3dodTlTbEZiM3JRQmF3QjQxMDUxalpxLXhhNVhoNURlUXE2bldicmxjZUdUQTRkel9tenhLNVpQMW1JZTc1THFjUVZBRzRVeU0?oc=5) | LawChakra |
 | 2026-12-07 | [CMS INDUSLAW advises Flair on bulk share sale](https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3d2d0VnS2JMSzBJZWV4UllUVWgxVU1UN1pqaHEtNnE0Rmd6cDV4SFVXU3M2OEZub2tfdmhmRE1WMGtoaUx3SkM2VTk2YlFlMV9fVFQtdUsxZEF3UHRPT3pBRTk1MnBueFJfNE1jMWJ0VUR6ZXFTVGFwdXRSZGRUT3h2aTlkZEoxblhZYzExTmNXOTBRZ0Z0Slhn0gGnAUFVX3lxTFAzSE5rSTdhOEdOYU9ybzV3SjZKemlwQ0habVpDYkYtODk5Y2QtbV8wQnNCYk05QmVmNEtmeXVmUk9RMk9WbHQ2ZXgydWJuMFZGdHlRcGEybmt0empNc3F0dlNZeWRieGt0Tm53UjAwR3k4WHV4RnRUZmpWcjBGdFNvT0JySXhfUkhFUDYyZWpQVjZHRVFGWVRPczFobHdISXNmWGZPQXZn?oc=5) | Bar and Bench |
-| 2026-12-05 | [CMS INDUSLAW advises Flair Writing Industries Limited, its promoters and Nuvama Wealth Management Limited on sale of 3.8 million equity shares](https://news.google.com/rss/articles/CBMikwJBVV95cUxNUVFEVGtkek9GVGZwWXZKNWc1NHJCSHpjc3czX0tfQy1EZmxSdnNWOHlhdUJBTjFPamNJcWhNQ3VoVDNLX203WXlyOU04MmZKenh3MXA2dHNOdmUtUGxwcW5JeEh5dVZqT3Jpb0pPR09HRUMwOHVHZS1KWEEtUS1nNVVSVmlGekF6dU10b0drb2l5eEtTZVh4OG1YanNoREF2RjU2am8yVWhVZDhReWRlM3g0enZGVWJpN0RWMm9GampIR0lxd0tJeFBfUnhLNjd6TGNQTFFhLXBaRS1fZDZyS2RaSVYyWEdCZFdTbFZOWVhyckZQSEJHYmhhbHVvUC1qcE81QmdCZlFsdmNzSGlNWnV6TQ?oc=5) | BW Legal World |
 
 ## 📰 Latest news (last 7 days)
 

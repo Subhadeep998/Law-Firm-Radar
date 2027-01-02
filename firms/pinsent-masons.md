@@ -12,7 +12,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-01.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-02.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -29,6 +29,7 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2027-01-01 | [Martin Brundle Named Two Favourite Grid Walk Interviews Including Two-Time F1 Champion](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMzRZRFM5YlQ1M1JRcTBuRVNpeXJxYzhVMS1ZLUxYdUVxd1dySllqdE5kOTYtNzFVRjhQVjAxcUhkazkxOTBUaUoyRnp6MWNmdkRodmhLbFVDUDR2Vk9tWDVnaFVXdHFHbE9qRm5EckE5YUZIMzFYRllsX0lRNXgwcmlXWW5LVGFPUGQ5R2FwVQ?oc=5) | GiveMeSport |
 | 2026-12-29 | [Pinsent Masons advises Shore Capital on BK Holding Group plc’s IPO](https://news.google.com/rss/articles/CBMiugFBVV95cUxQS3hweVp3eVJBXzVtWWU4ZEdMREJRamFWT3BVX3NwY0Y2MWRhYVB3LVBFOGExTmdGd1dmSFFhOUxocFVYMFJTR3dmSWFzQmFUUWl6YnhCSHJiQzRwMmJwQkZlYTN0c0pGYS03cGwyR2ZvSkN3eS01RTd1VHFHY1FtbGJXenY2QzlXNmEtVjdWa1VwclFKbEUxLTVreHdHMGV0TUxUcXR3WHNOSTFtUUVPbUQxbUNuMjlzZGc?oc=5) | Pinsent Masons |
 
 ---

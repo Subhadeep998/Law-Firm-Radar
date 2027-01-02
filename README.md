@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/Subhadeep998/Law-Firm-Radar/actions/workflows/daily.yml"><img src="https://img.shields.io/github/actions/workflow/status/Subhadeep998/Law-Firm-Radar/daily.yml?style=flat-square&label=daily%20news&labelColor=0D0F12" alt="Daily news"></a>
   <img src="https://img.shields.io/badge/firms-30-F2463A?style=flat-square&labelColor=0D0F12" alt="30 firms">
-  <img src="https://img.shields.io/badge/updated-01 Jan 2027-00CCBB?style=flat-square&labelColor=0D0F12" alt="Last updated">
+  <img src="https://img.shields.io/badge/updated-02 Jan 2027-00CCBB?style=flat-square&labelColor=0D0F12" alt="Last updated">
   <a href="https://github.com/Subhadeep998/Law-Firm-Radar/stargazers"><img src="https://img.shields.io/github/stars/Subhadeep998/Law-Firm-Radar?style=flat-square&color=E6B85C&labelColor=0D0F12" alt="Stars"></a>
 </p>
 
@@ -28,16 +28,16 @@
 
 | Date | Firm | Headline |
 |:--|:--|:--|
-| 2027-01-01 | [**Kirkland & Ellis**](firms/kirkland-ellis.md) | [EDGAR Filing Documents for 0001213900-26-134591](https://news.google.com/rss/articles/CBMimwFBVV95cUxPckdWMjFBZ0U5YWRtVDZGdnh4ejlnUzFSMDZ3ZDVVS1NHVVRZQ1ZFb1ppLVd5TUQyN19Rd1pUQTVSSFRoYnJtOVhmZEMtUEFqb21mRm1xZ1hBbXpubllHc0JUUmlBSGpfam5hMi1ORnMtdXFyajREbHR4YW1oNXBaMTE3MS1pVTFtM2J3UWZxZzV5czQ2Q3JaYVBCMA?oc=5) |
+| 2027-01-02 | [**Cravath, Swaine & Moore**](firms/cravath-swaine-moore.md) | [Caspar Hobbs - Co-founder and original CEO, Mergermarket](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5SUEdzTUxQajRFV0JSUFBRSy1weDdXOU9XMUpMS2FQbkVLUDFhX20wOVlFTU5uQkFHMFJOLWdMZ254STdJdmJJ?oc=5) |
+| 2027-01-01 | [**Kirkland & Ellis**](firms/kirkland-ellis.md) | [Weil partners vote to formally wind down Wall Street firm as Sidley in talks to mop up 200 staff](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEdqSWRZS0ZqTlNCMC1WTWljblA4djl4ajhyVkFqckpvUHFLcWhiamdrN3VTS1E0ZGNzcWVmRmJDVXg1YS02U2xJUFZBYjVWU2ZXUHJxN2l2NzZ6S2p3NzFoUU45YjhwVjFySUZUMVFWQXFfd2x5aWtPNHFzbm5vUXE1SF9ncjdIbGc1VnhmRFMtb2FuRXNlZERWbGU1MGVBVC1JWFoxS181dnc?oc=5) |
 | 2027-01-01 | [**Latham & Watkins**](firms/latham-watkins.md) | [Weil trainees rescued as Gibson Dunn prepares to hire dozens of lawyers](https://news.google.com/rss/articles/CBMivgFBVV95cUxQSnNMQ2xnQ19LY2kxSHhOT2lrQWk1Y0p3RWlXSlVpRUNIX2FrRF93UG5yRHBvVEVCNmZJUDhSV3lpQXpadGtqSEZ3S2ExS1hRc21FRFQ3cEd2LTVMTm52Wlg2ekdXZGwyc1hTc01LZ0FvUVczS0ZXUkljSTNucF8xRmxxQnhGeTFxSHZRTFhtek8tTlpWS0Y2dmNSUlQzVzFKWllFaGtVSFJPQmExcEdJODBwenBja2xxUWY2Rmhn?oc=5) |
-| 2027-01-01 | [**Cravath, Swaine & Moore**](firms/cravath-swaine-moore.md) | [Cravath, Swaine & Moore LLP](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QVmVNZ2RXSUc1ZE9EOGdpcVhSVXNUdk5fNlJFbXhSV05yeHNnWmJRRF9VanRDZzdERjI2VFg1Z0NvZWRSb1dnczE2d1Ezak5aOUpaVjk0UQ?oc=5) |
+| 2027-01-01 | [**Skadden**](firms/skadden.md) | [Skadden, Arps, Slate, Meagher & Flom LLP and Affiliates](https://news.google.com/rss/articles/CBMif0FVX3lxTE1lazJCdGFCUEFkUGNuZFk5al9VU0VvTHJNcmRJMDY1clZESlZ2QXdyS2tER2dDazBicGE2UGljZDNkMzNJWkNMbFpDTUFjQk5URUM0MzhHN3gweDE3M05CRmFCWUFzTmhkcS1SUVJ4bG1UZ2lmSjZ5ZnozRVloWDg?oc=5) |
+| 2027-01-01 | [**Sullivan & Cromwell**](firms/sullivan-cromwell.md) | [Weil partners vote to formally wind down Wall Street firm as Sidley in talks to mop up 200 staff](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEdqSWRZS0ZqTlNCMC1WTWljblA4djl4ajhyVkFqckpvUHFLcWhiamdrN3VTS1E0ZGNzcWVmRmJDVXg1YS02U2xJUFZBYjVWU2ZXUHJxN2l2NzZ6S2p3NzFoUU45YjhwVjFySUZUMVFWQXFfd2x5aWtPNHFzbm5vUXE1SF9ncjdIbGc1VnhmRFMtb2FuRXNlZERWbGU1MGVBVC1JWFoxS181dnc?oc=5) |
 | 2027-01-01 | [**Gibson, Dunn & Crutcher**](firms/gibson-dunn-crutcher.md) | [Weil trainees rescued as Gibson Dunn prepares to hire dozens of lawyers](https://news.google.com/rss/articles/CBMivgFBVV95cUxQSnNMQ2xnQ19LY2kxSHhOT2lrQWk1Y0p3RWlXSlVpRUNIX2FrRF93UG5yRHBvVEVCNmZJUDhSV3lpQXpadGtqSEZ3S2ExS1hRc21FRFQ3cEd2LTVMTm52Wlg2ekdXZGwyc1hTc01LZ0FvUVczS0ZXUkljSTNucF8xRmxxQnhGeTFxSHZRTFhtek8tTlpWS0Y2dmNSUlQzVzFKWllFaGtVSFJPQmExcEdJODBwenBja2xxUWY2Rmhn?oc=5) |
+| 2027-01-01 | [**Sidley Austin**](firms/sidley-austin.md) | [Weil partners vote to formally wind down Wall Street firm as Sidley in talks to mop up 200 staff](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEdqSWRZS0ZqTlNCMC1WTWljblA4djl4ajhyVkFqckpvUHFLcWhiamdrN3VTS1E0ZGNzcWVmRmJDVXg1YS02U2xJUFZBYjVWU2ZXUHJxN2l2NzZ6S2p3NzFoUU45YjhwVjFySUZUMVFWQXFfd2x5aWtPNHFzbm5vUXE1SF9ncjdIbGc1VnhmRFMtb2FuRXNlZERWbGU1MGVBVC1JWFoxS181dnc?oc=5) |
 | 2027-01-01 | [**White & Case**](firms/white-case.md) | [White & Case - International Commercial Law](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qbzFXRmV5ZC15eWh3NGtackZPcWExSjlGSGFwV3J2NXU2cmNvdnZJVnRhZlZKQldRQzBYcWNwUlZYMkV5djVzVl9R?oc=5) |
-| 2027-01-01 | [**A&O Shearman**](firms/a-o-shearman.md) | [District Of New Jersey Dismisses Putative Securities Class Action Against Pharmaceutical Company](https://news.google.com/rss/articles/CBMigwJBVV95cUxOVjNHcmtOdzBnb2hZcDVrUFVmemp4M08wUmV0VjdaU1FFWDlvZE9vQU5xM19mTkxMMXJqcDVnaUg4OURRbHhVRVIwSk1heDNMNzNiaDFINWRJajF0UGFnODNLVFhfMzFRZ1ZMT1dmZTZPXzNhbW9NNnlaYlFfUm5kZVROYzNxNC1uclJSMXZDbVZuUC1UcUlQaVY5YmNYYWpsZ1hxd3c4Y0ctTTRoUTI5a2NFb2pjSk5ac2p4QXFvaWJmamp5V083M1VkbEJYd0VRa1VSSmxld2hxT2RsemJpbFJOZmdxRzRVZ1EtVTZMT3o2bFFQTEdjWlBlNFVIbU1GVmRv?oc=5) |
-| 2027-01-01 | [**Ashurst**](firms/ashurst.md) | [New law raises amount in controversy requirement for federal court diversity jurisdiction](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUVY3Z19MWFFzVzhfVkxNa0xsTWl6Q1pfMWNleFc2N1BjbjI5NFlxU0ZaYVA0QXM2SmVybm1TaThzaVE4eUxDM19WWExiSVk1R3lGSUo5UDhycHAwdnluNDM1ZG5nNEpRUnk0Y3lTQ2hWeUFvMkpXbnF1TnZzdmRuS2d1UlRfNmpvWWVlbWhjVE4zSWk5NGRSTjFLd3NuUE0zb2I2R1dKckFxeUk1clV4M1A2N1dqeHRYVHF0Wm9rTTZLMGhBNk0zU0FiZHRidm1WM0l4Yw?oc=5) |
-| 2027-01-01 | [**Simmons & Simmons**](firms/simmons-simmons.md) | [Simmons & Simmons Adds Florian Wessel As Private Equity Partner In Munich](https://news.google.com/rss/articles/CBMilgFBVV95cUxOOEdIM3pfWjlpQ2otQWg0VlZMSFBtLWIxc093TklPcEN5eEc1bi1zd0Z2WDVLV1hqLWtoUTV6Umd0azZIaGsyclZ6UjFpRmdCWFlPNmJvTURsZ3RYcUh3NVBQUlRPUUZ3U2hvY01NZFBGei13RW9Bc1FHQ3ROeVJpb0FlSlM2Wl8wVDlFMEk0aGg1TG5pN2c?oc=5) |
-| 2027-01-01 | [**Bird & Bird**](firms/bird-bird.md) | [Getty v. Stability AI: UK Court on AI Model weights and copyright\| SCC Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxONmFPZElIWnBDVUdtelZ2TWl4ZEFGYmg0cVltQktIWm1jZlljWGVtdXlwZUtsVXBQdFkwR2JUdUxFVHVPTFBCOFdWeTd4Qm9LRW5IZUxUY05CQUZhM1JCV0RNRUtuTG9MeU8yS25ERlM5OTZyX2F2TmFuNFFqcnpla1RnWWNkYkJpUFpSay1hakZqRC1YampFNVdqVUFQbFh1RWhQLQ?oc=5) |
-| 2027-01-01 | [**Cyril Amarchand Mangaldas**](firms/cyril-amarchand-mangaldas.md) | [Motor Vehicles (Amendment) Bill, 2026 proposes new traffic violation points system, revised licensing, permits, and accident compensation norms](https://news.google.com/rss/articles/CBMiigFBVV95cUxOeXIxWHBSdURCc003NFR0SjhmaDZ0WXZBWVE3WHZJcFdqV2l6WjNmQ2IxcGFCQ3UwcUZDOWhSeXZVM1ZOMXdjd1hPY3AzQmNNZVFoZ19GbVFGSXJnMWpkUElaTXBucktsOUNLdjRWN2IycG5xbEpIbFNGWXp0MXJ6eW8wTmtDVDRmUkE?oc=5) |
+| 2027-01-01 | [**Ropes & Gray**](firms/ropes-gray.md) | [Ropes & Gray - Global Business Law Firm](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9EdmRNVzFITWFaY1dDbE9jWjVPenZGclJyNkZIOTMtNlFYXzdZbjVQUGE1TC1YNjlRRjNjM0FuaE9zQzAyeUVQU0VR?oc=5) |
+| 2027-01-01 | [**Cooley**](firms/cooley.md) | [Cooley](https://news.google.com/rss/articles/CBMiP0FVX3lxTE54MEduMUZ5S1BocjZQWmVrc3hZa1pNOVFBTXRTVEpSQ0tyLW50MVQwc2NBRHN5M0Q0NUlJQ3VjZw?oc=5) |
 
 <p align="right"><a href="NEWS.md"><b>Full daily digest →</b></a></p>
 
@@ -62,10 +62,10 @@
 |:--|:--|:--|--:|
 | [**Kirkland & Ellis**](https://www.kirkland.com) | Corporate, private equity | [Open →](firms/kirkland-ellis.md) | 10 |
 | [**Latham & Watkins**](https://www.lw.com) | Corporate, litigation | [Open →](firms/latham-watkins.md) | 10 |
-| [**Skadden**](https://www.skadden.com) | M&A, securities | [Open →](firms/skadden.md) | 8 |
-| [**Cravath, Swaine & Moore**](https://www.cravath.com) | Corporate law, litigation | [Open →](firms/cravath-swaine-moore.md) | 9 |
+| [**Skadden**](https://www.skadden.com) | M&A, securities | [Open →](firms/skadden.md) | 10 |
+| [**Cravath, Swaine & Moore**](https://www.cravath.com) | Corporate law, litigation | [Open →](firms/cravath-swaine-moore.md) | 10 |
 | [**Sullivan & Cromwell**](https://www.sullcrom.com) | Corporate, financial regulation | [Open →](firms/sullivan-cromwell.md) | 8 |
-| [**Gibson, Dunn & Crutcher**](https://www.gibsondunn.com) | Litigation, corporate law | [Open →](firms/gibson-dunn-crutcher.md) | 8 |
+| [**Gibson, Dunn & Crutcher**](https://www.gibsondunn.com) | Litigation, corporate law | [Open →](firms/gibson-dunn-crutcher.md) | 7 |
 | [**Sidley Austin**](https://www.sidley.com) | Healthcare, regulatory, corporate | [Open →](firms/sidley-austin.md) | 10 |
 | [**White & Case**](https://www.whitecase.com) | International transactions | [Open →](firms/white-case.md) | 10 |
 | [**Ropes & Gray**](https://www.ropesgray.com) | Life sciences, private equity | [Open →](firms/ropes-gray.md) | 9 |
@@ -83,8 +83,8 @@
 | [**Ashurst**](https://www.ashurst.com) | Corporate, infrastructure | [Open →](firms/ashurst.md) | 10 |
 | [**CMS**](https://cms.law) | Commercial, technology law | [Open →](firms/cms.md) | — |
 | [**Simmons & Simmons**](https://www.simmons-simmons.com) | Life sciences, financial services | [Open →](firms/simmons-simmons.md) | 9 |
-| [**Bird & Bird**](https://www.twobirds.com) | IP, technology law | [Open →](firms/bird-bird.md) | 7 |
-| [**Pinsent Masons**](https://www.pinsentmasons.com) | Technology, infrastructure law | [Open →](firms/pinsent-masons.md) | 1 |
+| [**Bird & Bird**](https://www.twobirds.com) | IP, technology law | [Open →](firms/bird-bird.md) | 6 |
+| [**Pinsent Masons**](https://www.pinsentmasons.com) | Technology, infrastructure law | [Open →](firms/pinsent-masons.md) | 2 |
 
 ### 🇮🇳 India · Law Firms
 

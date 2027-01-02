@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-01.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-02.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,6 +25,7 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2027-01-01 | [UAE telecom regulator TDRA is now the NCA](https://news.google.com/rss/articles/CBMiekFVX3lxTFBHMFNkZmtZV2tsSGtKWjdRc1FsODBFWndGV3dPbnZQTjhfZXJmVlpXTEU3T2hxNW1PcGtCU19va2EtTHE3WkNBZWw1N05GeVdTUjRGSjFPRFdxZ1k4TGxsUnI0WHNuanoyY0VnZHQyTnA1S2M5RWtkcXNn?oc=5) | عرب هاردوير |
 | 2026-12-31 | [Clifford Chance’s best-paid partner takes home £8m](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUWlmV2ZTSXpnc2FGM1dHWVFjMkN4NnBuMlY5Tmt2SC1FSnNqMURlYmYyZ3dzYi1obURBb3hxTEFxYjNFS0R0Vnk4cEpqZ003bTlKQjZhZzZpckVhQ0dPcDlTVW14VkRta2lJVUVNNnN1WkN4RHJmLXUwMC14bEhGS3lmeW9IeGFGMTVLT3dQMVp4SFIzOXlhVkpFRmVYeWFHcDdnLQ?oc=5) | Financial News London |
 | 2026-12-31 | [Clifford Chance Partner Pay: Top Profit Share Hits £8M](https://news.google.com/rss/articles/CBMic0FVX3lxTE9faU5vY3F2QlktdjJyZk9CYXQ4VTJ0cXdBdnlrNEFMdXlOd1BIVktxMkhvLUltN1cwUWt3OGVNRm82UHNtcFVNZTlxbXpRSUFoeG9qS3hYVmw4VU9ENk1qTDN5ckMwUHRlV1VHTm1QeXl1Znc?oc=5) | JDJournal.com |
 | 2026-12-30 | [Clifford Chance strengthens class actions capability with hire of Alexandra Diehl and 14 strong team in Germany](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVEdfclFOYV9TNTNzcW1yS0lhdHJ2Rndxejh1SUt6OTdpVGxmQ3c5YmItcVVrRy1Ic0RGQzJjZXlSbEJHY0x0a3dNUU5ha090eWxLYm4tcVJNdXFsdHU4aUR4LXZzMDZsRDFYQ21NbldRRHhJNktEQmdBaVdQYUZmb1U2c3haSVhGVG1NVDJEbktkQXQ3cEFmODROSS1UQzNrZndWRFdfQ3U5c01oVDE1QXgxbWxUMlRVanpGTFk0d284dEsyT29KZ3VtOS1WemNJdUpoYThwWjF2RExFN3lOYURCck9OMWV3SmV3ei0tWmZHZWdRTy1zdw?oc=5) | Clifford Chance |
@@ -33,7 +34,6 @@
 | 2026-12-29 | [Clifford Chance advises Huahong Group on RMB8.27 billion semiconductor transaction](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ1lRbmRWUUQyOU5fQzVhemNYUFBDVDBoQ3BTUWM1eDJwY0pyWHl4VkYtazdseEI5NWtxLUNrc2RDYVZwa3Frdkp2ZEpYRXFBeDZTcE42b256RGx1dkpMNWllY1IybFh6X05oQlRwd0xmS0xPTVdWQnlpWUJzaktqX0RpeUlDNnU0NDk3Q3R1Qi1qVkh6ek1GSmtBSmVEWWo3LW9XNHI4NGY1T2czTmNzaVRMVW1URFlQdmsxaTZWNDMxZ082Y0ZWR1JkQTU4cm1k?oc=5) | Clifford Chance |
 | 2026-12-28 | [Clifford Chance has advised ABSG on the acquisition of a majority stake in River Academy](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZE95UnpmR0xwbUt1alB2bmFtOUVnSk1jOVV3X1VmYjB2djB4Mml0VWZHU3pLTzFGSTEwVFYzd3JERVJCM1RIZEZQeHR1aVZVN01ETnppRlUzbjdobXhHN3lQMndpY2ExaXRsUlVVRl9LNWotanE5NDF0UHU5WG14Skl1LUZaSE93MkdwbjAzdVAyckx0ODFSQnF3MV9obDduZzJTV24xOFplcVkyZ2duU2FPTmlaLTRnaHFYN3VkUGNRR1J6WVNmR2N0U01ubUJoWGRad2hOOHp3dw?oc=5) | Clifford Chance |
 | 2026-12-28 | [Clifford Chance advises consortium on acquisition of Bunge's Wormerveer site](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb0tQdkk4SlR2T25pSXVEbUJCNllkVVZFbzZlc2xtdDVDUFZsZGluZ0Rwa3p4cmszbU9yUTBRSVJCSTJhMmUzNzRzYkMzY1o2WTIzNFZnajAzSnoxYW9xV0RlR2JPQ2NfandoY1BvNUM3dFFlTDJKazUwaFUtWGFyNkxWSVBNSkxvbkhtdWNVVnNWUFdwaFJ1dUMzZmc3YVBuV0tkbXNrVG1DRjEtVWMtRVJPbjNGbUtRVVp1ZC1faExoWmt5bVR1Zg?oc=5) | Clifford Chance |
-| 2026-12-26 | [Europe lost the AI race - can quantum be its second chance?](https://news.google.com/rss/articles/CBMingFBVV95cUxPVmU1eWtCR3lPbEgyeFNtVzFDS24wenVlR1R5U1NvSVlTOFRqdUFVWVFMcTl3Wi1acmprQzl5X0xQWGJiczlXeFdnU05nNHg3RGUwSlRNdm41ZjFFRWlIdEc3UUJJei1GZjRFellkVmI2UVgtNkYxd2VWbnhjS0tJVnRvb1V0T04xSnZETlVjSjdXYTFHMjk5bXp3VXlhdw?oc=5) | Newswav |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

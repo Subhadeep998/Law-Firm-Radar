@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-01.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-02.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,10 +25,10 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2027-01-01 | [AI To Top Compliance Risks for Financial Sector In 2027](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZng4ZGlWc0VQSmJpYmdOSG94UTNOMDNjTkVMNF9HUjNVeE9NZk9ubjl5SERBNTBocjB4S0dKM1gwei1BaFR0UFJzU0lFZEhSNjM3UHU3cGh3SEhDaVFiQTNtdlVBZnZqblFQbC1fQzZsX1RzUVhlSHlvR25rMlViQ2dORVVGaXU2ZGt2NVRjMUZnbnJrbjJrd0ktSdIBVkFVX3lxTE1PakxkYk5EcmNZT1YxcllpX2NLQUQ0YWFHLTdOTWd5b2NuNzJvY2Nqc1ZmLWx6NjBnNFpVcXBLYlJOQ2o1RXhlUVlGS0ZjWFp0LTgtaDlB?oc=5) | Law360 |
 | 2027-01-01 | [Simmons & Simmons Adds Florian Wessel As Private Equity Partner In Munich](https://news.google.com/rss/articles/CBMilgFBVV95cUxOOEdIM3pfWjlpQ2otQWg0VlZMSFBtLWIxc093TklPcEN5eEc1bi1zd0Z2WDVLV1hqLWtoUTV6Umd0azZIaGsyclZ6UjFpRmdCWFlPNmJvTURsZ3RYcUh3NVBQUlRPUUZ3U2hvY01NZFBGei13RW9Bc1FHQ3ROeVJpb0FlSlM2Wl8wVDlFMEk0aGg1TG5pN2c?oc=5) | Pulse 2.0 |
 | 2027-01-01 | [From Butterful & Creamorous to Big JJ and Molly Tea, is originality becoming too expensive?](https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXZfcGVmZnRNc2pzZWVZR0tUb3FKYW1wSVc1elp3aktkWnNsTHg1YkNucGM2U0VBUzdGZkdkUmd0V2p3NlFxQWpaMVlpSFMzWGVxcTU3a0ZaVWxvMmpOUkhSQTNMWEphbE56WXROOUlCQ25yREhqWTg4ZERkNjVMUDluSnphWWV1RkFrTl9Ra2ZLdTNWeXpmbThnaTh1QUUzTUhDUjRyWTBzYk90V2lMMnd5OVVpdw?oc=5) | Dimsum Daily |
 | 2026-12-31 | [Syncona secures £75M credit facility from Metro Bank](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQi1jN1NoYmZiNWU4SnB3MWxBWnRFVElqenVpX1ZUZWxUMzhmSmExODJ5ZXJkNC1TLUZRakhIcWNOZVJYc1QwX2N5Nk9qZTN5bkstcHpZcXRkcnVGd09BbFdDSV82Y19XX3NadnhoTHBXcldvQ25hQlhxeXdLOF8wa1FUeWNBamxwd0lOTUpB?oc=5) | Dealroom |
-| 2026-12-31 | [Syncona secures £75 mln revolving credit facility with Metro Bank](https://news.google.com/rss/articles/CBMivgFBVV95cUxPc3F3WXhaNG9RUVN2ODFYNjh0S1M1M0xRVFVHZWJrTW02UWhBbEFYS1ZWa2cxV2FYSDN3Q3gzcUIxNHMwUkJlT2M3cGFfWkRXMnZ5WnV1LWdOWXdvZ0ZDOUdjTzVUandsQkYxTGtpUXc1ZFVGNkxibkxEUUxnZ1gxbmZvanJSRUUyUXhHSmFOQ21waVZ2YVFuQkZkT1dzbjEwOWtjaU9qOENvUWtQS1VpMnJhbUVTbW1KVlhrRGZ3?oc=5) | Investing.com |
 | 2026-12-31 | [Syncona Limited Secures £75m Revolving Credit Facility with Metro Bank to Boost Portfolio Flexibility](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb0cybFhHRVNMZUczTGdHNEtiM0VPcklwM1QwSDdyb29kRWtndTFJa3FMWDcxR05hd0N6XzJIdzVVNXVFMk9WZTNZb29WcllFcl83bzUtek9Fa3lBSlZQeTZOS29OclNTV29OTW9yNXlKNDBFaFBGZEdNaEFJd2JncXVEU2tOMnp6a0l6QXpSUG1nSkdIZGdPVnA0Ukp5UkwwT1gta0V4LWMwZ1JNS29UZG15c1lqdE9BbnZMbDltMXIwS2kyU2RJVHRQczVjNGtDeGJLOG9TaGY?oc=5) | kalkine.co.uk |
 | 2026-12-30 | [FN’s biggest legal scoops in 2026](https://news.google.com/rss/articles/CBMigAFBVV95cUxPR0FIQjU2d1ZXSWE5dEpvSEpyM2NnYzFkeEVKcFNaRWhzaWthOVUtQ0pYT0Q5R1RtRjJWX05nX0dmWUVqNG92UFBWWkFJUTUzNFpRQ0ZvVzZmWWhlaTEyMVBxTkZHdExZaF9pR0dleW5uWlBTNlhlLUViNkJoVDIxeQ?oc=5) | Financial News London |
 | 2026-12-30 | [Seven crypto firms approach FCA for authorisation ahead of new digital assets regime](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMlAzLXhVNUNQeXZLZkxyX0hETUMtSVZRcHpYcU5IcUdhNXUta3V1akprOHVPdlZsUnk4X0xMbHJJMWFzMWNMb0R3OXk0OGlndTM2UFNzNm5NVHIwckxHRnZVLWUxV0RnZ0JzTWNQNHE5Ymt2U0hIRlFXS3dVY0drQ2Ffel92STY4bkZlU0lNSHBLbWxGVVJkeEUtby1wc3RieXZDTXNSeVBObVY4Z2JiWlFWLUltLXhwUU1Ib1FQaF9SZ2RScEE?oc=5) | Financial News London |

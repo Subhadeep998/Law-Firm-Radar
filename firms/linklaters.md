@@ -8,10 +8,11 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-01.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-02.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2027-01-01 | [JunHe - Cross-Border Commercial Law](https://news.google.com/rss/articles/CBMiPkFVX3lxTFBtc2J6ZG1XVG5XdFl0bDdkaDZTc3FpdDdqWFNFVzNZYVBjN3p5VTF2WWdtQXFGTk1rVGdNTTVn?oc=5) | yespress.io |
 | 2026-12-28 | [DLA Piper advises Argentina´s Province of Río Negro on the issuance of treasury bills](https://news.google.com/rss/articles/CBMirgFBVV95cUxQTFJrR1BwLTBCcXRPaVItTmZKMWhJaksyS2xyS1ExTFhOaVltUWNoS010SGVsQ2llcG1lY2FEWWZDdnItdjd4bjYyTUJPUUFCRDk5bWE4MTJvQzRLd3ZFcTVuSGVGeFlSQUpqbktGc1NCNjAzRGZ0bjlMbjlLbmZNejNBU3dMNHpXaXZ0WHJQZ0pKMnZWODUteW94VWgwQ0g3a0QxUWFHY25NTWgxc3c?oc=5) | Legal Desire |
 | 2026-12-28 | [Sidley Advises on Veritas Finance’s US$130 Million Initial Public Offering](https://news.google.com/rss/articles/CBMingFBVV95cUxPWE8zUlBGams2WlVoZ1ljOVBwWm9sSWtJQk42bHkyZmxoT3ZieUt4NFBUX1JOcVIwX2ctb0lCYXFybExoZnQ2VGVCc0phel9UVXU5LWxLZTdXZ1dUOFFSeTF3bnZNUkxVRTdnOEFab0pNVU5SX1B0OXQ5V0R6U2RaTnlRbHU5X0hNci1lNmZpYlZfcVVUZ2FhaEtoRlhsdw?oc=5) | Legal Desire |
 | 2026-12-24 | [Linklaters Americas and Asia Revenue Growth Outpaces UK](https://news.google.com/rss/articles/CBMifkFVX3lxTE9TcWpSaWM1dzE1d0dPU0F6eHhnNEQyaWhiSHpmLTc4QnowSW4tVUNEeGU1dnhhdkdDZFVFUW5JOGZtcFlveFRCb3hyM0FzNWExLUlSWnA0R3YyM1NEMVkzZUFPWlVMd2szYzFfZGlsamhqdGppU2Y2SlJ3c0VpUQ?oc=5) | Solicitor News |
@@ -19,7 +20,6 @@
 | 2026-12-23 | [CAM, S&R, Linklaters advise on Integris Medtech USD120m IPO](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TeG51a2FoMnNCMjBMZzZVMWxuczFsSW5yajl6ZzV1a3J3T2EycDNsNndYOWdsMlVCMm1vdm9SWTVBaWdNMk5pRi1zYlJEbmQ2N0ZaWjM0bw?oc=5) | Law.asia |
 | 2026-12-23 | [Gómez-Acebo & Pombo advises Belrise on AE Group](https://news.google.com/rss/articles/CBMifEFVX3lxTE95WVpkNm0yN212SFZQdUxFcnRab0U4MjZTRmswUS12dEZaVzZ2LVpPakF3aW1QVnBuS09vMUlDWEU2S3JwUE8zbnp0NjZtbTVlUC1RNU9YM1gtRVJiUmtEVS1xLW5VOHR6NzRQbGp1UWVyUS0tQTRQckUyVTg?oc=5) | Iberian Lawyer |
 | 2026-12-22 | [Linklaters’ Americas and Asia revenues grow three times faster than UK as profits soar](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFBDa0gzTnhlLWl5U0hYdmJJWmJGUUppNURRT0taUlJGVTJ4YXBnLWJqZ2VRYVdpQTVhRXo2dmN6OGY4bWs4VGVzeTEyMEEyTkdZZ3doUi1NU084d0RIZXF2TzY0NHRtVENVUThEdG5lOUxIaWlzRkNlMWFuSjRTWmc5TElLSGVXdVlWY0xBSTdhalZtSXFyemRxY3poU2hjS1FNbjlCYzVENm9DZFNwTmZLV0RvaVI0WnFsd0FQNmtxUUJoWlhr?oc=5) | Legal Business |
-| 2026-12-20 | [Khaitan & Co, Trilegal, Linklaters act on InCred Holding ₹1,494 crore IPO](https://news.google.com/rss/articles/CBMitwFBVV95cUxObmJIcUx2WEVGbWxZLW1vSUJ3WDhIQzU4MDk5cXd1U0x0Sy1iS1BJZlduUVdXSFZ0RlU3b0djM2NBU2FtdldKU1hmcU1rb2c1UUg4NG5mWktYZm4zWU1JU3l3NWYxSDJZU3hzNzFpT0lVT21HZEo1VVRPSmdCZHNCNW1MbEdBUy1VTm02LTRjdGhJMzhvbGRJSEN1WG5wVzVVYmhkWHJnaG9mYTVZa0JIYmZ6Nm8xZWPSAcQBQVVfeXFMTXdZQzlNX09MczhVSmhPQ01tSTJTWnE0WjVjT0Fwb1k0V01jY1R2R1pYWWtYSU9pVWtKcFZ4WFFFYjNPTWh4aThHVnJYZFV4MEdnMzY3X3lVbkVEOGdrdDhidml1NkVETE5OUG5CRU5sWEc5WndEcmFPSTBkcER4T0x3ZUhfVG5MbkpyRHFuay1vN2Y5YkU4TFNJRXNaM0ZvMEdwUFpySlplN1FoUFBYMXVxSTRjOG9IeHhWOTRoeWhEdFdJTg?oc=5) | Bar and Bench |
 
 ## 📰 Latest news (last 7 days)
 

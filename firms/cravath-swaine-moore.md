@@ -8,30 +8,31 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-01.</sub>
-
-| Date | Headline | Source |
-|:--|:--|:--|
-| 2027-01-01 | [Cravath, Swaine & Moore LLP](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QVmVNZ2RXSUc1ZE9EOGdpcVhSVXNUdk5fNlJFbXhSV05yeHNnWmJRRF9VanRDZzdERjI2VFg1Z0NvZWRSb1dnczE2d1Ezak5aOUpaVjk0UQ?oc=5) | yespress.io |
-| 2027-01-01 | [Cleary Gottlieb Salary 2027: $235,000 to $455,000 Scale, $155,000 Bonuses and London NQ Pay](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vOHgxc0FJV1ZaX0xVTmsySGUzTG9hUWMwTUJ4VWV1WkNnVnU1ZUtrS1VoS1ZxZG1XQ0xfdjRXZ3MxSFRNenp2VEJEVmcwMGU5N3UyYlpBeUl1UTg?oc=5) | Legal Desire |
-| 2026-12-29 | [Top Lateral Moves of 2026 in a Year of Unprecedented Migration](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaV9Fam53T0U0OTVFSzRJZVpFbEw2YWc0b1R5U2dJR0lZejg0T0tzM2VybnJiaENwYnJIYjFSZTF5YWNXNEtpTWxsWm5zNE1KTG5KUU1zd1RMQnR6bUZJQmFvU1ZCbUdVWVc3bmhmUnp2QldWUTJiSmo4ei16YXNmekQ1azdtZEl3THFVRjUxdTd0a1BaUmIxdDkwTXFKbUxPWmlqSHNlU2ZqQ2RHS2p3VGNPV04?oc=5) | Bloomberg Law News |
-| 2026-12-28 | [Milbank Salary 2026: $235,000 to $455,000 Scale, Bonuses and Partner Pay](https://news.google.com/rss/articles/CBMiUEFVX3lxTE96QU9JTmI2cjRhYlBlTUthdkdGcXVnU1J3NTlta3B3bHQtRlFTN1B0NGxuRDdrTG1oOVE4UDNEZGNjdklVRHNkejY3cDdjOFRS?oc=5) | Legal Desire |
-| 2026-12-27 | [White & Case Salary: $235,000 to $455,000 From 2027, Plus 2026 Bonuses](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hMnczT3NwZElGYzZWTnRNb00ydE9MM2I3WmRqTXhra1JvUlJsUHJlbTJXd2VnTVZSc1d3ZTk0eUZjMmVjQ2dDR3UzNU5USF9PVFE1Yg?oc=5) | Legal Desire |
-| 2026-12-25 | [Sullivan & Cromwell Salary 2026: Associate Pay, $155,000 Bonuses and $7.57m Partner Profits](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RY2VUWTlmTDVhQUp3ODEya3JJMlcxbzBRVTBqWWdDNkxuR0RFZm5nRDRyRjRvMlVWMlNWVF9oMjkycUM3dS0tS3JLc0R5dE5PNnZJSGcxMTdCNmJaMGc?oc=5) | Legal Desire |
-| 2026-12-20 | [Boutique Law Firm Bonuses Hit $275,000 as Cravath Outgunned](https://news.google.com/rss/articles/CBMiigFBVV95cUxORW9YQWxSbE5lUV9mVjRGaTk4T08ta29FR1ZNTENpUTBJM1RsQWptUUg2YXN1T2J0SGdWWFhOVlhGbzlEcXV5VDJHaV83SDd1T1dLeXBwM0o0SGZZUXBsZzhXNk5GSUhqQlFfd0FFY05qMi11Z2ctRnhLejd6X3ZFWU5qVHVVdGdPamc?oc=5) | LawFuel |
-| 2026-12-20 | [Skadden Salary 2026: Associate Pay, Bonuses and $7.01m Partner Profits](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aaEtycm1ycFBzaE42eFJ4SnFVeEdvUl9DOWc3WDgzVjJ5UmtaSkpvY2xqWHJaYzIzOHdhRUZIZFFYOXU2dUlJUFFXZmVRTWVC?oc=5) | Legal Desire |
-
-## 📰 Latest news (last 7 days)
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-02.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2027-01-01 | [Cravath, Swaine & Moore LLP](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QVmVNZ2RXSUc1ZE9EOGdpcVhSVXNUdk5fNlJFbXhSV05yeHNnWmJRRF9VanRDZzdERjI2VFg1Z0NvZWRSb1dnczE2d1Ezak5aOUpaVjk0UQ?oc=5) | yespress.io |
 | 2027-01-01 | [Cleary Gottlieb Salary 2027: $235,000 to $455,000 Scale, $155,000 Bonuses and London NQ Pay](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vOHgxc0FJV1ZaX0xVTmsySGUzTG9hUWMwTUJ4VWV1WkNnVnU1ZUtrS1VoS1ZxZG1XQ0xfdjRXZ3MxSFRNenp2VEJEVmcwMGU5N3UyYlpBeUl1UTg?oc=5) | Legal Desire |
 | 2026-12-31 | [Gibson Dunn Salary 2027: $235,000 to $455,000 Scale, $155,000 Bonuses and London NQ Pay](https://news.google.com/rss/articles/CBMiVkFVX3lxTE92VUM1ZDVwZUZMTklVRDVCOWtrdWZBdHdzSG1UYXJGSGZ0OXczak1veVR6bUxWejM4dGJtckFtdTQtYUVBSTV4QmFwS1hudk1RNEZ0STdB?oc=5) | Legal Desire |
-| 2026-12-30 | [Paul Weiss Salary 2027: $235,000 to $455,000, $155,000 Bonuses and London NQ Pay](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HVFRad21meHRXV2Y0WUtvTWRzSVdrSjlpNHZ6amlHdzFCazRpQ21kQ0dfNFVkR2pKMF9MNWlBckNNaDdvZUJkWkxlc1ZVVzRzV1hZWQ?oc=5) | Legal Desire |
 | 2026-12-29 | [Top Lateral Moves of 2026 in a Year of Unprecedented Migration](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaV9Fam53T0U0OTVFSzRJZVpFbEw2YWc0b1R5U2dJR0lZejg0T0tzM2VybnJiaENwYnJIYjFSZTF5YWNXNEtpTWxsWm5zNE1KTG5KUU1zd1RMQnR6bUZJQmFvU1ZCbUdVWVc3bmhmUnp2QldWUTJiSmo4ei16YXNmekQ1azdtZEl3THFVRjUxdTd0a1BaUmIxdDkwTXFKbUxPWmlqSHNlU2ZqQ2RHS2p3VGNPV04?oc=5) | Bloomberg Law News |
 | 2026-12-28 | [Milbank Salary 2026: $235,000 to $455,000 Scale, Bonuses and Partner Pay](https://news.google.com/rss/articles/CBMiUEFVX3lxTE96QU9JTmI2cjRhYlBlTUthdkdGcXVnU1J3NTlta3B3bHQtRlFTN1B0NGxuRDdrTG1oOVE4UDNEZGNjdklVRHNkejY3cDdjOFRS?oc=5) | Legal Desire |
-| 2026-12-28 | [BigLaw Bonuses 2026: How Susman Godfrey’s $320,000 Compares With Rival Law Firms](https://news.google.com/rss/articles/CBMic0FVX3lxTE4tajEybHVfOERyVVViMV8xTjFFUjMwZU1vOUhCcl8yNGM3Ukg1cG8tTGt6c1RRbk54SU53WFQtbFVncXVsNmVjRWdXd3NqOEdzbjcydElzUXloTkdlWHZtQzR3U0JHdVM0OGpQYmZoRVRYUFE?oc=5) | Lawyer Monthly |
+| 2026-12-25 | [Sullivan & Cromwell Salary 2026: Associate Pay, $155,000 Bonuses and $7.57m Partner Profits](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RY2VUWTlmTDVhQUp3ODEya3JJMlcxbzBRVTBqWWdDNkxuR0RFZm5nRDRyRjRvMlVWMlNWVF9oMjkycUM3dS0tS3JLc0R5dE5PNnZJSGcxMTdCNmJaMGc?oc=5) | Legal Desire |
+| 2026-12-20 | [Boutique Law Firm Bonuses Hit $275,000 as Cravath Outgunned](https://news.google.com/rss/articles/CBMiigFBVV95cUxORW9YQWxSbE5lUV9mVjRGaTk4T08ta29FR1ZNTENpUTBJM1RsQWptUUg2YXN1T2J0SGdWWFhOVlhGbzlEcXV5VDJHaV83SDd1T1dLeXBwM0o0SGZZUXBsZzhXNk5GSUhqQlFfd0FFY05qMi11Z2ctRnhLejd6X3ZFWU5qVHVVdGdPamc?oc=5) | LawFuel.com |
+| 2026-12-20 | [Skadden Salary 2026: Associate Pay, Bonuses and $7.01m Partner Profits](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aaEtycm1ycFBzaE42eFJ4SnFVeEdvUl9DOWc3WDgzVjJ5UmtaSkpvY2xqWHJaYzIzOHdhRUZIZFFYOXU2dUlJUFFXZmVRTWVC?oc=5) | Legal Desire |
+
+## 📰 Latest news (last 7 days)
+
+| Date | Headline | Source |
+|:--|:--|:--|
+| 2027-01-02 | [Caspar Hobbs - Co-founder and original CEO, Mergermarket](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5SUEdzTUxQajRFV0JSUFBRSy1weDdXOU9XMUpMS2FQbkVLUDFhX20wOVlFTU5uQkFHMFJOLWdMZ254STdJdmJJ?oc=5) | yespress.io |
+| 2027-01-02 | [Darren Fultz - Co-founder and former CEO, Dorilton](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZVFNmYXU2NmwzZmFTMjZxTVBNbUJrV1RaemdwR0tOb3cwTUcyRkZxb0NZQlNCSnQ1LXJTRmRORTRTeUY4VFpN?oc=5) | yespress.io |
+| 2027-01-01 | [Cravath, Swaine & Moore LLP](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QVmVNZ2RXSUc1ZE9EOGdpcVhSVXNUdk5fNlJFbXhSV05yeHNnWmJRRF9VanRDZzdERjI2VFg1Z0NvZWRSb1dnczE2d1Ezak5aOUpaVjk0UQ?oc=5) | yespress.io |
+| 2027-01-01 | [Cleary Gottlieb Salary 2027: $235,000 to $455,000 Scale, $155,000 Bonuses and London NQ Pay](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vOHgxc0FJV1ZaX0xVTmsySGUzTG9hUWMwTUJ4VWV1WkNnVnU1ZUtrS1VoS1ZxZG1XQ0xfdjRXZ3MxSFRNenp2VEJEVmcwMGU5N3UyYlpBeUl1UTg?oc=5) | Legal Desire |
+| 2027-01-01 | [JunHe - Cross-Border Commercial Law](https://news.google.com/rss/articles/CBMiPkFVX3lxTFBtc2J6ZG1XVG5XdFl0bDdkaDZTc3FpdDdqWFNFVzNZYVBjN3p5VTF2WWdtQXFGTk1rVGdNTTVn?oc=5) | yespress.io |
+| 2026-12-31 | [Gibson Dunn Salary 2027: $235,000 to $455,000 Scale, $155,000 Bonuses and London NQ Pay](https://news.google.com/rss/articles/CBMiVkFVX3lxTE92VUM1ZDVwZUZMTklVRDVCOWtrdWZBdHdzSG1UYXJGSGZ0OXczak1veVR6bUxWejM4dGJtckFtdTQtYUVBSTV4QmFwS1hudk1RNEZ0STdB?oc=5) | Legal Desire |
+| 2026-12-30 | [Paul Weiss Salary 2027: $235,000 to $455,000, $155,000 Bonuses and London NQ Pay](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HVFRad21meHRXV2Y0WUtvTWRzSVdrSjlpNHZ6amlHdzFCazRpQ21kQ0dfNFVkR2pKMF9MNWlBckNNaDdvZUJkWkxlc1ZVVzRzV1hZWQ?oc=5) | Legal Desire |
+| 2026-12-28 | [Milbank Salary 2026: $235,000 to $455,000 Scale, Bonuses and Partner Pay](https://news.google.com/rss/articles/CBMiUEFVX3lxTE96QU9JTmI2cjRhYlBlTUthdkdGcXVnU1J3NTlta3B3bHQtRlFTN1B0NGxuRDdrTG1oOVE4UDNEZGNjdklVRHNkejY3cDdjOFRS?oc=5) | Legal Desire |
 | 2026-12-28 | [Kirkland & Ellis Salary 2026: Associate Pay, Bonuses, London NQ and Partner Profits](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ta0FmS0MyUmxUX0Z3WWthMk82SnpRbkpURU5lQ3FJeGc3MGJCZGo5STQ0eW9iTTFfN3RLamcxTFd3VllaTlRpYktYeTFZWk1fdGg2ckJhLWpZUQ?oc=5) | Legal Desire |
 | 2026-12-27 | [White & Case Salary: $235,000 to $455,000 From 2027, Plus 2026 Bonuses](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hMnczT3NwZElGYzZWTnRNb00ydE9MM2I3WmRqTXhra1JvUlJsUHJlbTJXd2VnTVZSc1d3ZTk0eUZjMmVjQ2dDR3UzNU5USF9PVFE1Yg?oc=5) | Legal Desire |
 

@@ -8,7 +8,7 @@
 
 ## 🔭 Deals, mandates, expansion & strategy (last 30 days)
 
-<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-01.</sub>
+<sub>Headlines on deals advised, new offices, lateral hires, mergers, practice launches and strategy. Updated 2027-01-02.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -19,7 +19,7 @@
 | 2026-12-19 | [Trilegal advises Circulate Capital on $31 million equity investment commitment in Sree Sumangala](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRnFtQ0VzeEhsQjYtT19xUmlpZTVPekdVX1dGTDQyZHFQNkFkRUtWSHJQc1RNUXhSUkd1TzV3ZnE5eVBDemdKQnRhTzFGWC15MU54WTROb25Ia296bUpTbXRnbkpQaUNPNGd1aXg4ckxHeFBYM0pyTVVTeVNmZ0RYNGtwYUtxNWZMYm5VQlJqS2VPdDY5MGNtbG1JdEExOTV5SU5wcjVCTEV5R19mdjE0RDlSbE9Qc1NaTmR0ekUtMGUwV2ZZdG5hZ0UtZUk0bzlIY0haQWJ3UThadFVz0gHqAUFVX3lxTFA2eDZJOTQzSW1wcUlHbVpmR1hTOWFUQVNvbW1BQVFHWng4cVMyeDVEVjk0SkMzNjZ6cS1SbG84T1JuWnFjbE5IMzNPQUFWZWVHbGZtVUJ1bEdnUDM0TzVUNGJFNjFfVXlNWXZ3SWkxRjhJcFNHS0JBX3d3TTlpVjh6WmF0RGxST1pLd1NRSWIyYk9LZE13MlNwSDVRbHdVQm10SEczdXl0NU1qRDI4QzFiLWhRZW1FVWR1VkZNVnA4aFdtX05qTmZZNWR5RFl2QzVIWTlmLVBJOXNfRVlrdGpJYTN0bFluWUl0UQ?oc=5) | Bar and Bench |
 | 2026-12-17 | [Khaitan & Co, Trilegal, Hogan Lovells Cadwalader Advise On Milestone Gears' Rs.975 Crore IPO](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ3RYWGk3TkItUEo1YjFrTndXNkU1V2lGQ215WU1kQW8wM3pyNTQwaXhXX3otWGFUMEpnMi1MOWEwdHBQYmpDQnItVm9lWUU0Zjg5RmNmc25xbFBTTTlfdE5vU19LZm9pWno2NlE5M3NJdnZPdmFtVk1uU3U1S1hTcFVndXF4eFlZaFRaQ0FiY2RzX2h5S2NTUXlvZVgxWWMtRVB2VjRkeDhBdWpaMnc?oc=5) | LawChakra |
 | 2026-12-17 | [Khaitan & Co, Trilegal, Hogan Lovells Cadwalader act on Milestone Gears ₹975 crore IPO](https://news.google.com/rss/articles/CBMiygFBVV95cUxQX2t5bXdOWXlpOElhb1lOb1RZVU9TblVRMUd1NzJJUV9sVzlHX0VqWmVJUGVBZTEzdVB0ZExzdVJ3ckVNeWRTYV9jMlJ3a1FHR2hKVnMxTHBQbi00QVdtaGc3R2doNktRaUVkcUxZTDhCMzRlZll5NDZJMHpYT1FXYUFuY1FzQkxTN05DZGF4enRhN1FPMGJBVGQ5Z1NEZE5HTWhQbDZMN19IR0tldVVHV1dMTm5sbzdISmJDc3M0MTQ5QnB2SW1GN0dB0gHXAUFVX3lxTE5vWDFoY2JXNl9sS1BESG5jZzhCbXBfcTQwbGlzckJ6OXZnMUczZ1JMX2xmeXRFWUowSkUybVBiT1NIdmtMVGE4UVg4Qi1IYTJuQWNDTnJ3dDBzVFVZTnQycGwzUGF6Qnp2QWZkN2N5YU1hTEVWWFZyc2ZOc29Gc0ZMMEFNekdqU05IbjUzLVNMYTFpV1p6R3VKVmZ5TVBvcGc4OEg0VEh0X3MtOXM2SzVXVnFyX0lCdnRROHRQSjJ2d0FsUThra056VkVEdU9WME5xbXpYcE0w?oc=5) | Bar and Bench |
-| 2026-12-15 | [JSA, Trilegal, ELP, Hogan Lovells Cadwalader act on TravelPlus ₹662 crore IPO](https://news.google.com/rss/articles/CBMivwFBVV95cUxQV2FkZ3BmdVpudjJNcUJmV0cyR3lDM2t4am5qOVZlajU0TDg4eVliT1MzOFhCMm9jOUpvNWpRWVR2OHF0SWQyajFybnMtaTRxc3R0SlJGa0F6VWtRRUUzclM0TWVYRVI0QWVma0wzYjY3WlhNYmE0b3JGaVNjRXBnVlVTY2dLeTBEX0lSc3lSaHZnZU5BZ2F2ZHZibHhsNGJIZU9PSjZsS1A4S0VJM3dUN1paNlpwSjl4QUJxRHNmc9IBzAFBVV95cUxQd0pCaWxXMVgtaFBqd2x6Y3FpdUxncTQ3SVBDVGlGR01DSmVfRlNFU1VzTURRTjBPVTQxanplbXhleFRSaC1fZ1pxNjE1MXREalk1a0d4LUN3TmFiNE85Ul8waGFfTzNTTi1KeHBlUTFMTzZJaDdObzdMMDlEVFlQUUZ1OEpZRHFYaXR0LTREaFBlY2k3Mzk3Nl9XU2wzVndWcS1MMUJrdFJ5d0hMN256LUxGNnN4bFhadDJGRUFEWUZwXzZ5MVRwZmxqRVU?oc=5) | Bar and Bench |
+| 2026-12-15 | [JSA, Trilegal, ELP, Hogan Lovells Cadwalader Advise On TravelPlus’ Rs.662.65 Crore IPO](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBsVlluTlBKSldrUVUyb3V5MFZ0a3FteFlKdUZ3N2djaTZoOWtpNUtnVXQ3U2FycU9pNDZ6N0NoMjg5bHdoQ0p1bGZ1a3ROZVNTZUl6U0tUeXZ3dFY5aEVtbm9NSFlKZnRBZmIwZ3JzV2sxSEZ0V1BkWWNsVDN0SnBmSU5WdTNuSEw4N1JhSGFjdXF6RDZxOGhfQWZjZ29fRW5YTHVhaw?oc=5) | LawChakra |
 
 ## 📰 Latest news (last 7 days)
 
